@@ -6,7 +6,7 @@
      derive from the code (layout, dependency lists) does not. -->
 
 ## Project
-<One or two sentences: what this is, what it produces, what it deliberately is not.>
+Edmonton's budget history: approved operating budgets, in-year adjustments and actual spending for as many years as sources allow, each year carrying an uncertainty note. It explains the big picture and how each spending category changed over time. It is deliberately smaller than the owner's other projects and may fold into or link to one later; it is not a line-item audit.
 
 ## Key Files
 - `TODO.md` — living backlog and **the source of truth for progress**. Read it first to know what to work on; update it in place as items open/close. Session summaries narrate *what happened*; TODO.md owns *what's left*. Never redo a closed item without asking — its `## Done` section lists every closed item in one line each. Conversely, an *open* item can be stale — reproduce the symptom and re-measure the stated cause before acting on it. **When an item closes, move its body to `docs/TODO_archive.md` and leave a `## Done` line** (`python tools/todo_archive.py` does it in bulk) — this file is read every session, so it must hold live work, not history.
