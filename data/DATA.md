@@ -17,10 +17,20 @@ while the guard stays green.
 
 ## Sources
 
-### <source name>
-- **Publisher / URL:**
-- **Dataset id:**
-- **Retrieved:** <date> — **publisher last-updated:** <date>
-- **Rows / columns:**
-- **CRS (if spatial):**
-- **Quirks:**
+Source plan (2026-12-15). Nothing downloaded yet; fill in vintage fields on first pull.
+
+### Approved operating budget (open data)
+- **Publisher / URL:** City of Edmonton, data.edmonton.ca
+- **Dataset id:** `da9s-v9j8` (expenses), `m84q-ghmu` (revenues)
+- **Coverage:** budget years 2017–2026; expenses have 702–755 rows per year (checked 2026-12-15 via `$group=budget_year`).
+- **Columns:** budget_year, fund_type, department, branch, program, category, account_type, budget
+- **Quirks:** approved budget only, reportedly a single snapshot (unverified), so no in-year change and no actuals. Department names follow the current structure; check whether the 2020 reorganization was restated across years.
+- Capital budget open data covers only 2015 (`pdmi-3qjb`, `r993-376i`; unverified).
+
+### Actual spending: audited annual reports
+- Consolidated financial statements give expenses by function; each report's multi-year review reaches years before 2017.
+- Text comes from `civic-docs-index` (private repo `civic-docs-index-data`, `edmonton-annual-report-<year>`). Requested 2026-12-15: every year edmonton.ca has.
+
+### Budget vs actual by department: year-end operating reports (eSCRIBE)
+- One per year, 2016–2025: DocumentIds 18785, 13991, 8991, 4190, 84631, 136570 (+136571), 178633, 215333, 252516, 291513. Requested from civic-docs-index 2026-12-15; the owner downloads them by hand (this box gets 403 from eSCRIBE).
+- Later batches: Capital Financial Updates (Dec 31 2019–2025) and Spring/Fall Supplemental Operating/Capital Budget Adjustments.

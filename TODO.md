@@ -25,7 +25,11 @@ the lines that pass.
 
 ## Open work
 
-- [ ] <first item — what, why, how you'll know it's done>
+- [ ] **T-1. Pull the approved operating budget.** Download `da9s-v9j8` and `m84q-ghmu` with row counts checked against the server, and record vintage in `data/DATA.md`. Done when every year's rows reconcile to the live count.
+- [ ] **T-2. Ingest actuals.** Read the annual reports and year-end operating reports as civic-docs-index delivers them (requested 2026-12-15). Done when each year has total and per-category actual spending, or a recorded reason why it doesn't.
+- [ ] **T-3. Category crosswalk across years.** Department and branch names change over time (the 2020 reorganization). Map them to stable categories and record each unmapped or ambiguous line, with no silent drops.
+- [ ] **T-4. Per-year uncertainty note.** For each year, record which sources exist, whether budget and actual reconcile, and what is missing or estimated.
+- [ ] **T-5. Second document batch.** Capital Financial Updates and Spring/Fall supplemental adjustments, after T-2 shows what the first batch lacks.
 
 ### Waiting on the owner
 

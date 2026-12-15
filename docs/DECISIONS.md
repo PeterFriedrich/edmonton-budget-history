@@ -19,3 +19,4 @@ locks, add a row; when one is superseded, strike it (`~~...~~`) or mark it
 
 | When | Decision | Full reasoning |
 |------|----------|----------------|
+| 2026-12-15 | Scope: as many years as sources allow, each with an uncertainty note. First output is the big picture plus how each spending category changed over time. Sources are the open-data approved budget, audited annual reports and year-end operating reports; supplemental adjustments come later. [unverifiable] | `data/DATA.md` (Sources) |
