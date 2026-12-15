@@ -29,7 +29,9 @@ Source plan (2026-12-15). Nothing downloaded yet; fill in vintage fields on firs
 
 ### Actual spending: audited annual reports
 - Consolidated financial statements give expenses by function; each report's multi-year review reaches years before 2017.
-- Text comes from `civic-docs-index` (private repo `civic-docs-index-data`, `edmonton-annual-report-<year>`). Requested 2026-12-15: every year edmonton.ca has.
+- Text comes from `civic-docs-index` (private repo `civic-docs-index-data` at commit dbfc36f, `text/edmonton-annual-report-<year>.txt`; on this box `~/civic-docs-index/data/raw/private/text/`).
+- **Held (2026-12-15):** 2007, 2009, 2013–2025. **Not found:** 2008, 2010–2012 (not in the Wayback index of edmonton.ca's public files; no further search yet). Prior-year comparatives and multi-year reviews in neighbouring reports may fill some of these gaps.
+- **Quirks:** 2007 has a "Consolidated Statement of Financial Activities", not a "Statement of Operations" (the older reporting format), so check comparability before joining it to later years. 2013's file is named "2014-COE-Annual-Report-2013…", but its cover says 2013. From 2019 the report is titled "Financial Annual Report". The City Auditor's separate "Annual Report" (2015–2019) is a different document and was not ingested.
 
 ### Budget vs actual by department: year-end operating reports (eSCRIBE)
 - One per year, 2016–2025: DocumentIds 18785, 13991, 8991, 4190, 84631, 136570 (+136571), 178633, 215333, 252516, 291513. Requested from civic-docs-index 2026-12-15; the owner downloads them by hand (this box gets 403 from eSCRIBE).
