@@ -1,0 +1,1455 @@
+fiscal_year,measure,table,level,group,function,amount_thousands,report_year,page,latest,includes_amortization
+2005,actual,five_year_review,group,Transportation services,,255097,2009,72,true,false
+2005,actual,five_year_review,group,Protective services,,323057,2009,72,true,false
+2005,actual,five_year_review,group,Community services,,197292,2009,72,true,false
+2005,actual,five_year_review,group,"Corporate administration, general municipal and other",,169326,2009,72,true,false
+2005,actual,five_year_review,group,Utility and enterprise services,,94147,2009,72,true,false
+2005,actual,five_year_review,group,Waste management,,57459,2009,72,true,false
+2005,actual,five_year_review,total,,,1096378,2009,72,true,false
+2006,actual,five_year_review,group,Transportation services,,292434,2009,72,true,false
+2006,actual,five_year_review,group,Protective services,,342901,2009,72,true,false
+2006,actual,five_year_review,group,Community services,,229717,2009,72,true,false
+2006,actual,five_year_review,group,"Corporate administration, general municipal and other",,163911,2009,72,true,false
+2006,actual,five_year_review,group,Utility and enterprise services,,88777,2009,72,true,false
+2006,actual,five_year_review,group,Waste management,,60469,2009,72,true,false
+2006,actual,five_year_review,total,,,1178209,2009,72,true,false
+2007,actual,five_year_review,group,Transportation services,,322683,2009,72,true,false
+2007,actual,five_year_review,group,Protective services,,379313,2009,72,true,false
+2007,actual,five_year_review,group,Community services,,246532,2009,72,true,false
+2007,actual,five_year_review,group,"Corporate administration, general municipal and other",,170168,2009,72,true,false
+2007,actual,five_year_review,group,Utility and enterprise services,,107414,2009,72,true,false
+2007,actual,five_year_review,group,Waste management,,66402,2009,72,true,false
+2007,actual,five_year_review,total,,,1292512,2009,72,true,false
+2008,actual,five_year_review,group,Transportation services,,547944,2009,72,true,true
+2008,actual,five_year_review,group,Protective services,,433190,2009,72,true,true
+2008,actual,five_year_review,group,Community services,,298088,2009,72,true,true
+2008,actual,five_year_review,group,"Corporate administration, general municipal and other",,269304,2009,72,true,true
+2008,actual,five_year_review,group,Utility and enterprise services,,186597,2009,72,true,true
+2008,actual,five_year_review,group,Waste management,,86470,2009,72,true,true
+2008,actual,five_year_review,total,,,1821593,2009,72,true,true
+2008,actual,statement,function,Protective services,Police,245938,2009,39,true,true
+2008,actual,statement,function,Protective services,Bylaw enforcement,13303,2009,39,true,true
+2008,actual,statement,function,Protective services,Emergency response,173949,2009,39,true,true
+2008,actual,statement,group,Protective services,,433190,2009,39,true,true
+2008,actual,statement,function,Transportation services,Bus and light rail transit,251647,2009,39,true,true
+2008,actual,statement,function,Transportation services,Roadway and parking,296297,2009,39,true,true
+2008,actual,statement,group,Transportation services,,547944,2009,39,true,true
+2008,actual,statement,function,Community services,Parks and recreation,124058,2009,39,true,true
+2008,actual,statement,function,Community services,Community and family,43995,2009,39,true,true
+2008,actual,statement,function,Community services,Edmonton Public Library Board,41923,2009,39,true,true
+2008,actual,statement,function,Community services,Planning,25450,2009,39,true,true
+2008,actual,statement,function,Community services,Convention and tourism,34893,2009,39,true,true
+2008,actual,statement,function,Community services,Public housing,27769,2009,39,true,true
+2008,actual,statement,group,Community services,,298088,2009,39,true,true
+2008,actual,statement,function,Utility and enterprise services,Drainage Services,106799,2009,39,true,true
+2008,actual,statement,function,Utility and enterprise services,Fleet services,57070,2009,39,true,true
+2008,actual,statement,function,Utility and enterprise services,Land,22728,2009,39,true,true
+2008,actual,statement,group,Utility and enterprise services,,186597,2009,39,true,true
+2008,actual,statement,function,,Waste management,86470,2009,39,true,true
+2008,actual,statement,function,,Corporate administration,156436,2009,39,true,true
+2008,actual,statement,function,,General municipal,98269,2009,39,true,true
+2008,actual,statement,function,,Tax appeals and allowances,10027,2009,39,true,true
+2008,actual,statement,function,,Pension adjustments and other,4572,2009,39,true,true
+2008,actual,statement,total,,,1821593,2009,39,true,true
+2009,actual,five_year_review,group,Transportation services,,569337,2009,72,false,true
+2009,actual,five_year_review,group,Protective services,,430217,2009,72,false,true
+2009,actual,five_year_review,group,Community services,,306781,2009,72,false,true
+2009,actual,five_year_review,group,"Corporate administration, general municipal and other",,306694,2009,72,false,true
+2009,actual,five_year_review,group,Utility and enterprise services,,257867,2009,72,false,true
+2009,actual,five_year_review,total,,,1870896,2009,72,false,true
+2009,actual,five_year_review,group,Transportation services,,569337,2013,86,true,true
+2009,actual,five_year_review,group,Protective services,,430217,2013,86,true,true
+2009,actual,five_year_review,group,Community services,,304337,2013,86,true,true
+2009,actual,five_year_review,group,Utility and enterprise services,,257867,2013,86,true,true
+2009,actual,five_year_review,group,"Corporate administration, general municipal and other",,312440,2013,86,true,true
+2009,actual,five_year_review,total,,,1874198,2013,86,true,true
+2009,actual,statement,function,Protective services,Police,258340,2009,39,true,true
+2009,actual,statement,function,Protective services,Bylaw enforcement,20112,2009,39,true,true
+2009,actual,statement,function,Protective services,Emergency response,151765,2009,39,true,true
+2009,actual,statement,group,Protective services,,430217,2009,39,true,true
+2009,actual,statement,function,Transportation services,Bus and light rail transit,285183,2009,39,true,true
+2009,actual,statement,function,Transportation services,Roadway and parking,284154,2009,39,true,true
+2009,actual,statement,group,Transportation services,,569337,2009,39,true,true
+2009,actual,statement,function,Community services,Parks and recreation,126974,2009,39,true,true
+2009,actual,statement,function,Community services,Community and family,41512,2009,39,true,true
+2009,actual,statement,function,Community services,Edmonton Public Library Board,41778,2009,39,true,true
+2009,actual,statement,function,Community services,Planning,27673,2009,39,true,true
+2009,actual,statement,function,Community services,Convention and tourism,35015,2009,39,true,true
+2009,actual,statement,function,Community services,Public housing,33829,2009,39,true,true
+2009,actual,statement,group,Community services,,306781,2009,39,true,true
+2009,actual,statement,function,Utility and enterprise services,Drainage Services,86481,2009,39,true,true
+2009,actual,statement,function,Utility and enterprise services,Waste management,109705,2009,39,true,true
+2009,actual,statement,function,Utility and enterprise services,Fleet services,54446,2009,39,true,true
+2009,actual,statement,function,Utility and enterprise services,Land,7235,2009,39,true,true
+2009,actual,statement,group,Utility and enterprise services,,257867,2009,39,true,true
+2009,actual,statement,function,,Corporate administration,168929,2009,39,true,true
+2009,actual,statement,function,,General municipal,108235,2009,39,true,true
+2009,actual,statement,function,,Tax appeals and allowances,22120,2009,39,true,true
+2009,actual,statement,function,,Pension adjustments and other,7410,2009,39,true,true
+2009,actual,statement,total,,,1870896,2009,39,true,true
+2009,budget,statement,function,Protective services,Police,249466,2009,39,true,false
+2009,budget,statement,function,Protective services,Bylaw enforcement,16268,2009,39,true,false
+2009,budget,statement,function,Protective services,Emergency response,149656,2009,39,true,false
+2009,budget,statement,group,Protective services,,415390,2009,39,true,false
+2009,budget,statement,function,Transportation services,Bus and light rail transit,265013,2009,39,true,false
+2009,budget,statement,function,Transportation services,Roadway and parking,157783,2009,39,true,false
+2009,budget,statement,group,Transportation services,,422796,2009,39,true,false
+2009,budget,statement,function,Community services,Parks and recreation,117459,2009,39,true,false
+2009,budget,statement,function,Community services,Community and family,44387,2009,39,true,false
+2009,budget,statement,function,Community services,Edmonton Public Library Board,39905,2009,39,true,false
+2009,budget,statement,function,Community services,Planning,30718,2009,39,true,false
+2009,budget,statement,function,Community services,Convention and tourism,30592,2009,39,true,false
+2009,budget,statement,function,Community services,Public housing,49951,2009,39,true,false
+2009,budget,statement,group,Community services,,313012,2009,39,true,false
+2009,budget,statement,function,Utility and enterprise services,Drainage Services,96590,2009,39,true,false
+2009,budget,statement,function,Utility and enterprise services,Waste management,113424,2009,39,true,false
+2009,budget,statement,function,Utility and enterprise services,Fleet services,46549,2009,39,true,false
+2009,budget,statement,function,Utility and enterprise services,Land,27262,2009,39,true,false
+2009,budget,statement,group,Utility and enterprise services,,283825,2009,39,true,false
+2009,budget,statement,function,,Corporate administration,149433,2009,39,true,false
+2009,budget,statement,function,,General municipal,98929,2009,39,true,false
+2009,budget,statement,function,,Tax appeals and allowances,20588,2009,39,true,false
+2009,budget,statement,function,,Pension adjustments and other,706,2009,39,true,false
+2009,budget,statement,total,,,1704679,2009,39,true,false
+2010,actual,five_year_review,group,Transportation services,,624577,2013,86,false,true
+2010,actual,five_year_review,group,Protective services,,475772,2013,86,false,true
+2010,actual,five_year_review,group,Community services,,337774,2013,86,false,true
+2010,actual,five_year_review,group,Utility and enterprise services,,289484,2013,86,false,true
+2010,actual,five_year_review,group,"Corporate administration, general municipal and other",,288764,2013,86,false,true
+2010,actual,five_year_review,total,,,2016371,2013,86,false,true
+2010,actual,five_year_review,group,Transportation services,,624577,2014,84,true,true
+2010,actual,five_year_review,group,Protective services,,475772,2014,84,true,true
+2010,actual,five_year_review,group,Community services,,337774,2014,84,true,true
+2010,actual,five_year_review,group,Utility and enterprise services,,289484,2014,84,true,true
+2010,actual,five_year_review,group,"Corporate administration, general municipal and other",,288764,2014,84,true,true
+2010,actual,five_year_review,total,,,2016371,2014,84,true,true
+2011,actual,five_year_review,group,Transportation services,,689946,2013,86,false,true
+2011,actual,five_year_review,group,Protective services,,500887,2013,86,false,true
+2011,actual,five_year_review,group,Community services,,378287,2013,86,false,true
+2011,actual,five_year_review,group,Utility and enterprise services,,312865,2013,86,false,true
+2011,actual,five_year_review,group,"Corporate administration, general municipal and other",,296362,2013,86,false,true
+2011,actual,five_year_review,total,,,2178347,2013,86,false,true
+2011,actual,five_year_review,group,Transportation services,,689946,2014,84,false,true
+2011,actual,five_year_review,group,Protective services,,500887,2014,84,false,true
+2011,actual,five_year_review,group,Community services,,378287,2014,84,false,true
+2011,actual,five_year_review,group,Utility and enterprise services,,312865,2014,84,false,true
+2011,actual,five_year_review,group,"Corporate administration, general municipal and other",,296362,2014,84,false,true
+2011,actual,five_year_review,total,,,2178347,2014,84,false,true
+2011,actual,five_year_review,group,Transportation services,,689946,2015,96,true,true
+2011,actual,five_year_review,group,Protective services,,500887,2015,96,true,true
+2011,actual,five_year_review,group,Community services,,378287,2015,96,true,true
+2011,actual,five_year_review,group,Utility and enterprise services,,256661,2015,96,true,true
+2011,actual,five_year_review,group,"Corporate administration, general municipal and other",,296362,2015,96,true,true
+2011,actual,five_year_review,group,Fleet services,,56204,2015,96,true,true
+2011,actual,five_year_review,total,,,2178347,2015,96,true,true
+2012,actual,five_year_review,group,Transportation services,,695084,2013,86,false,true
+2012,actual,five_year_review,group,Protective services,,528007,2013,86,false,true
+2012,actual,five_year_review,group,Community services,,407314,2013,86,false,true
+2012,actual,five_year_review,group,Utility and enterprise services,,313525,2013,86,false,true
+2012,actual,five_year_review,group,"Corporate administration, general municipal and other",,295560,2013,86,false,true
+2012,actual,five_year_review,total,,,2239490,2013,86,false,true
+2012,actual,five_year_review,group,Transportation services,,695084,2014,84,false,true
+2012,actual,five_year_review,group,Protective services,,528007,2014,84,false,true
+2012,actual,five_year_review,group,Community services,,407314,2014,84,false,true
+2012,actual,five_year_review,group,Utility and enterprise services,,313525,2014,84,false,true
+2012,actual,five_year_review,group,"Corporate administration, general municipal and other",,295560,2014,84,false,true
+2012,actual,five_year_review,total,,,2239490,2014,84,false,true
+2012,actual,five_year_review,group,Transportation services,,695084,2015,96,false,true
+2012,actual,five_year_review,group,Protective services,,528007,2015,96,false,true
+2012,actual,five_year_review,group,Community services,,407314,2015,96,false,true
+2012,actual,five_year_review,group,Utility and enterprise services,,278105,2015,96,false,true
+2012,actual,five_year_review,group,"Corporate administration, general municipal and other",,295560,2015,96,false,true
+2012,actual,five_year_review,group,Fleet services,,35420,2015,96,false,true
+2012,actual,five_year_review,total,,,2239490,2015,96,false,true
+2012,actual,five_year_review,group,Transportation services,,695084,2016,100,true,true
+2012,actual,five_year_review,group,Protective services,,528007,2016,100,true,true
+2012,actual,five_year_review,group,Community services,,407314,2016,100,true,true
+2012,actual,five_year_review,group,Utility and enterprise services,,278105,2016,100,true,true
+2012,actual,five_year_review,group,"Corporate administration, general municipal and other",,287502,2016,100,true,true
+2012,actual,five_year_review,group,Fleet services,,35420,2016,100,true,true
+2012,actual,five_year_review,total,,,2231432,2016,100,true,true
+2012,actual,statement,function,Transportation services,Bus and light rail transit,365960,2013,47,true,true
+2012,actual,statement,function,Transportation services,Roadway and parking,329124,2013,47,true,true
+2012,actual,statement,group,Transportation services,,695084,2013,47,true,true
+2012,actual,statement,function,Protective services,Police,329656,2013,47,true,true
+2012,actual,statement,function,Protective services,Fire rescue,166632,2013,47,true,true
+2012,actual,statement,function,Protective services,Bylaw enforcement,31719,2013,47,true,true
+2012,actual,statement,group,Protective services,,528007,2013,47,true,true
+2012,actual,statement,function,Community services,Parks and recreation,178707,2013,47,true,true
+2012,actual,statement,function,Community services,Planning,68222,2013,47,true,true
+2012,actual,statement,function,Community services,Edmonton Public Library Board,46882,2013,47,true,true
+2012,actual,statement,function,Community services,Community and family,42773,2013,47,true,true
+2012,actual,statement,function,Community services,Convention and tourism,35482,2013,47,true,true
+2012,actual,statement,function,Community services,Public housing,35248,2013,47,true,true
+2012,actual,statement,group,Community services,,407314,2013,47,true,true
+2012,actual,statement,function,Utility and enterprise services,Waste management,141994,2013,47,true,true
+2012,actual,statement,function,Utility and enterprise services,Drainage Services,109849,2013,47,true,true
+2012,actual,statement,function,Utility and enterprise services,Land Enterprise,26262,2013,47,true,true
+2012,actual,statement,function,Utility and enterprise services,Fleet services,35420,2013,47,true,true
+2012,actual,statement,group,Utility and enterprise services,,313525,2013,47,true,true
+2012,actual,statement,function,,Corporate administration,149678,2013,47,true,true
+2012,actual,statement,function,,General municipal,116010,2013,47,true,true
+2012,actual,statement,function,,Tax appeals and allowances,8058,2013,47,true,true
+2012,actual,statement,function,,Pension adjustments and other,21814,2013,47,true,true
+2012,actual,statement,total,,,2239490,2013,47,true,true
+2013,actual,five_year_review,group,Transportation services,,754412,2013,86,false,true
+2013,actual,five_year_review,group,Protective services,,556435,2013,86,false,true
+2013,actual,five_year_review,group,Community services,,426116,2013,86,false,true
+2013,actual,five_year_review,group,Utility and enterprise services,,361419,2013,86,false,true
+2013,actual,five_year_review,group,"Corporate administration, general municipal and other",,332797,2013,86,false,true
+2013,actual,five_year_review,total,,,2431179,2013,86,false,true
+2013,actual,five_year_review,group,Transportation services,,754412,2014,84,false,true
+2013,actual,five_year_review,group,Protective services,,556435,2014,84,false,true
+2013,actual,five_year_review,group,Community services,,426116,2014,84,false,true
+2013,actual,five_year_review,group,Utility and enterprise services,,361419,2014,84,false,true
+2013,actual,five_year_review,group,"Corporate administration, general municipal and other",,332797,2014,84,false,true
+2013,actual,five_year_review,total,,,2431179,2014,84,false,true
+2013,actual,five_year_review,group,Transportation services,,754412,2015,96,false,true
+2013,actual,five_year_review,group,Protective services,,556435,2015,96,false,true
+2013,actual,five_year_review,group,Community services,,426116,2015,96,false,true
+2013,actual,five_year_review,group,Utility and enterprise services,,324891,2015,96,false,true
+2013,actual,five_year_review,group,"Corporate administration, general municipal and other",,332797,2015,96,false,true
+2013,actual,five_year_review,group,Fleet services,,36528,2015,96,false,true
+2013,actual,five_year_review,total,,,2431179,2015,96,false,true
+2013,actual,five_year_review,group,Transportation services,,754412,2016,100,false,true
+2013,actual,five_year_review,group,Protective services,,556435,2016,100,false,true
+2013,actual,five_year_review,group,Community services,,426116,2016,100,false,true
+2013,actual,five_year_review,group,Utility and enterprise services,,324891,2016,100,false,true
+2013,actual,five_year_review,group,"Corporate administration, general municipal and other",,321946,2016,100,false,true
+2013,actual,five_year_review,group,Fleet services,,36528,2016,100,false,true
+2013,actual,five_year_review,total,,,2420328,2016,100,false,true
+2013,actual,five_year_review,group,Transportation services,,754412,2017,102,true,true
+2013,actual,five_year_review,group,Protective services,,556435,2017,102,true,true
+2013,actual,five_year_review,group,Community services,,426116,2017,102,true,true
+2013,actual,five_year_review,group,Utility and enterprise services,,324891,2017,102,true,true
+2013,actual,five_year_review,group,"Corporate administration, general municipal and other",,321946,2017,102,true,true
+2013,actual,five_year_review,group,Fleet services,,36528,2017,102,true,true
+2013,actual,five_year_review,total,,,2420328,2017,102,true,true
+2013,actual,statement,function,Transportation services,Bus and light rail transit,380994,2013,47,false,true
+2013,actual,statement,function,Transportation services,Roadway and parking,373418,2013,47,false,true
+2013,actual,statement,group,Transportation services,,754412,2013,47,false,true
+2013,actual,statement,function,Protective services,Police,347760,2013,47,false,true
+2013,actual,statement,function,Protective services,Fire rescue,174184,2013,47,false,true
+2013,actual,statement,function,Protective services,Bylaw enforcement,34491,2013,47,false,true
+2013,actual,statement,group,Protective services,,556435,2013,47,false,true
+2013,actual,statement,function,Community services,Parks and recreation,208843,2013,47,false,true
+2013,actual,statement,function,Community services,Planning,74754,2013,47,false,true
+2013,actual,statement,function,Community services,Edmonton Public Library Board,49613,2013,47,false,true
+2013,actual,statement,function,Community services,Community and family,37555,2013,47,false,true
+2013,actual,statement,function,Community services,Convention and tourism,31137,2013,47,false,true
+2013,actual,statement,function,Community services,Public housing,24214,2013,47,false,true
+2013,actual,statement,group,Community services,,426116,2013,47,false,true
+2013,actual,statement,function,Utility and enterprise services,Waste management,151400,2013,47,false,true
+2013,actual,statement,function,Utility and enterprise services,Drainage Services,129280,2013,47,false,true
+2013,actual,statement,function,Utility and enterprise services,Land Enterprise,44211,2013,47,false,true
+2013,actual,statement,function,Utility and enterprise services,Fleet services,36528,2013,47,false,true
+2013,actual,statement,group,Utility and enterprise services,,361419,2013,47,false,true
+2013,actual,statement,function,,Corporate administration,172258,2013,47,false,true
+2013,actual,statement,function,,General municipal,137933,2013,47,false,true
+2013,actual,statement,function,,Tax appeals and allowances,10851,2013,47,false,true
+2013,actual,statement,function,,Pension adjustments and other,11755,2013,47,false,true
+2013,actual,statement,total,,,2431179,2013,47,false,true
+2013,actual,statement,function,Transportation services,Roadway and parking,373418,2014,47,true,true
+2013,actual,statement,function,Transportation services,Bus and light rail transit,380994,2014,47,true,true
+2013,actual,statement,group,Transportation services,,754412,2014,47,true,true
+2013,actual,statement,function,Protective services,Police,347760,2014,47,true,true
+2013,actual,statement,function,Protective services,Fire rescue,174184,2014,47,true,true
+2013,actual,statement,function,Protective services,Bylaw enforcement,34491,2014,47,true,true
+2013,actual,statement,group,Protective services,,556435,2014,47,true,true
+2013,actual,statement,function,Community services,Parks and recreation,208843,2014,47,true,true
+2013,actual,statement,function,Community services,Planning,74754,2014,47,true,true
+2013,actual,statement,function,Community services,Edmonton Public Library Board,49613,2014,47,true,true
+2013,actual,statement,function,Community services,Convention and tourism,31137,2014,47,true,true
+2013,actual,statement,function,Community services,Community and family,37555,2014,47,true,true
+2013,actual,statement,function,Community services,Public housing,24214,2014,47,true,true
+2013,actual,statement,group,Community services,,426116,2014,47,true,true
+2013,actual,statement,function,Utility and enterprise services,Waste management,151400,2014,47,true,true
+2013,actual,statement,function,Utility and enterprise services,Drainage Services,129280,2014,47,true,true
+2013,actual,statement,function,Utility and enterprise services,Fleet services,36528,2014,47,true,true
+2013,actual,statement,function,Utility and enterprise services,Land Enterprise,44211,2014,47,true,true
+2013,actual,statement,group,Utility and enterprise services,,361419,2014,47,true,true
+2013,actual,statement,function,,Corporate administration,172258,2014,47,true,true
+2013,actual,statement,function,,General municipal,137933,2014,47,true,true
+2013,actual,statement,function,,Pension adjustments and other,11755,2014,47,true,true
+2013,actual,statement,function,,Tax appeals and allowances,10851,2014,47,true,true
+2013,actual,statement,total,,,2431179,2014,47,true,true
+2013,budget,statement,function,Transportation services,Bus and light rail transit,383616,2013,47,true,true
+2013,budget,statement,function,Transportation services,Roadway and parking,388882,2013,47,true,true
+2013,budget,statement,group,Transportation services,,772498,2013,47,true,true
+2013,budget,statement,function,Protective services,Police,354299,2013,47,true,true
+2013,budget,statement,function,Protective services,Fire rescue,173512,2013,47,true,true
+2013,budget,statement,function,Protective services,Bylaw enforcement,34318,2013,47,true,true
+2013,budget,statement,group,Protective services,,562129,2013,47,true,true
+2013,budget,statement,function,Community services,Parks and recreation,189465,2013,47,true,true
+2013,budget,statement,function,Community services,Planning,75781,2013,47,true,true
+2013,budget,statement,function,Community services,Edmonton Public Library Board,50329,2013,47,true,true
+2013,budget,statement,function,Community services,Community and family,43858,2013,47,true,true
+2013,budget,statement,function,Community services,Convention and tourism,31201,2013,47,true,true
+2013,budget,statement,function,Community services,Public housing,39191,2013,47,true,true
+2013,budget,statement,group,Community services,,429825,2013,47,true,true
+2013,budget,statement,function,Utility and enterprise services,Waste management,152900,2013,47,true,true
+2013,budget,statement,function,Utility and enterprise services,Drainage Services,129947,2013,47,true,true
+2013,budget,statement,function,Utility and enterprise services,Land Enterprise,33928,2013,47,true,true
+2013,budget,statement,function,Utility and enterprise services,Fleet services,10281,2013,47,true,true
+2013,budget,statement,group,Utility and enterprise services,,327056,2013,47,true,true
+2013,budget,statement,function,,Corporate administration,183713,2013,47,true,true
+2013,budget,statement,function,,General municipal,143566,2013,47,true,true
+2013,budget,statement,function,,Tax appeals and allowances,8478,2013,47,true,true
+2013,budget,statement,function,,Pension adjustments and other,6793,2013,47,true,true
+2013,budget,statement,total,,,2434058,2013,47,true,true
+2014,actual,five_year_review,group,Transportation services,,786116,2014,84,false,true
+2014,actual,five_year_review,group,Protective services,,582322,2014,84,false,true
+2014,actual,five_year_review,group,Community services,,479448,2014,84,false,true
+2014,actual,five_year_review,group,Utility and enterprise services,,407798,2014,84,false,true
+2014,actual,five_year_review,group,"Corporate administration, general municipal and other",,356697,2014,84,false,true
+2014,actual,five_year_review,total,,,2612381,2014,84,false,true
+2014,actual,five_year_review,group,Transportation services,,786116,2015,96,false,true
+2014,actual,five_year_review,group,Protective services,,582322,2015,96,false,true
+2014,actual,five_year_review,group,Community services,,479448,2015,96,false,true
+2014,actual,five_year_review,group,Utility and enterprise services,,326639,2015,96,false,true
+2014,actual,five_year_review,group,"Corporate administration, general municipal and other",,356697,2015,96,false,true
+2014,actual,five_year_review,group,Fleet services,,81159,2015,96,false,true
+2014,actual,five_year_review,total,,,2612381,2015,96,false,true
+2014,actual,five_year_review,group,Transportation services,,786116,2016,100,false,true
+2014,actual,five_year_review,group,Protective services,,582322,2016,100,false,true
+2014,actual,five_year_review,group,Community services,,479448,2016,100,false,true
+2014,actual,five_year_review,group,Utility and enterprise services,,326639,2016,100,false,true
+2014,actual,five_year_review,group,"Corporate administration, general municipal and other",,349098,2016,100,false,true
+2014,actual,five_year_review,group,Fleet services,,81159,2016,100,false,true
+2014,actual,five_year_review,total,,,2604782,2016,100,false,true
+2014,actual,five_year_review,group,Transportation services,,786116,2017,102,false,true
+2014,actual,five_year_review,group,Protective services,,582322,2017,102,false,true
+2014,actual,five_year_review,group,Community services,,479448,2017,102,false,true
+2014,actual,five_year_review,group,Utility and enterprise services,,326639,2017,102,false,true
+2014,actual,five_year_review,group,"Corporate administration, general municipal and other",,349098,2017,102,false,true
+2014,actual,five_year_review,group,Fleet services,,81159,2017,102,false,true
+2014,actual,five_year_review,total,,,2604782,2017,102,false,true
+2014,actual,five_year_review,group,Transportation services,,786116,2018,108,true,true
+2014,actual,five_year_review,group,Protective services,,582322,2018,108,true,true
+2014,actual,five_year_review,group,Community services,,479448,2018,108,true,true
+2014,actual,five_year_review,group,Utility and enterprise services,,326639,2018,108,true,true
+2014,actual,five_year_review,group,"Corporate administration, general municipal and other",,349098,2018,108,true,true
+2014,actual,five_year_review,group,Fleet services,,81159,2018,108,true,true
+2014,actual,five_year_review,total,,,2604782,2018,108,true,true
+2014,actual,statement,function,Transportation services,Roadway and parking,397037,2014,47,false,true
+2014,actual,statement,function,Transportation services,Bus and light rail transit,389079,2014,47,false,true
+2014,actual,statement,group,Transportation services,,786116,2014,47,false,true
+2014,actual,statement,function,Protective services,Police,356887,2014,47,false,true
+2014,actual,statement,function,Protective services,Fire rescue,189831,2014,47,false,true
+2014,actual,statement,function,Protective services,Bylaw enforcement,35604,2014,47,false,true
+2014,actual,statement,group,Protective services,,582322,2014,47,false,true
+2014,actual,statement,function,Community services,Parks and recreation,225012,2014,47,false,true
+2014,actual,statement,function,Community services,Planning,87851,2014,47,false,true
+2014,actual,statement,function,Community services,Edmonton Public Library Board,53421,2014,47,false,true
+2014,actual,statement,function,Community services,Convention and tourism,44456,2014,47,false,true
+2014,actual,statement,function,Community services,Community and family,41315,2014,47,false,true
+2014,actual,statement,function,Community services,Public housing,27393,2014,47,false,true
+2014,actual,statement,group,Community services,,479448,2014,47,false,true
+2014,actual,statement,function,Utility and enterprise services,Waste management,160624,2014,47,false,true
+2014,actual,statement,function,Utility and enterprise services,Drainage Services,136948,2014,47,false,true
+2014,actual,statement,function,Utility and enterprise services,Fleet services,81159,2014,47,false,true
+2014,actual,statement,function,Utility and enterprise services,Land Enterprise,29067,2014,47,false,true
+2014,actual,statement,group,Utility and enterprise services,,407798,2014,47,false,true
+2014,actual,statement,function,,Corporate administration,174486,2014,47,false,true
+2014,actual,statement,function,,General municipal,160718,2014,47,false,true
+2014,actual,statement,function,,Pension adjustments and other,13894,2014,47,false,true
+2014,actual,statement,function,,Tax appeals and allowances,7599,2014,47,false,true
+2014,actual,statement,total,,,2612381,2014,47,false,true
+2014,actual,statement,function,Transportation services,Bus and light rail transit,389079,2015,57,true,true
+2014,actual,statement,function,Transportation services,Roadway and parking,397037,2015,57,true,true
+2014,actual,statement,group,Transportation services,,786116,2015,57,true,true
+2014,actual,statement,function,Protective services,Police,356887,2015,57,true,true
+2014,actual,statement,function,Protective services,Fire rescue,189831,2015,57,true,true
+2014,actual,statement,function,Protective services,Bylaw enforcement,35604,2015,57,true,true
+2014,actual,statement,group,Protective services,,582322,2015,57,true,true
+2014,actual,statement,function,Community services,Parks and recreation,225012,2015,57,true,true
+2014,actual,statement,function,Community services,Planning and corporate properties,94460,2015,57,true,true
+2014,actual,statement,function,Community services,Public library,53421,2015,57,true,true
+2014,actual,statement,function,Community services,Convention and tourism,44456,2015,57,true,true
+2014,actual,statement,function,Community services,Community and family,41315,2015,57,true,true
+2014,actual,statement,function,Community services,Public housing,20784,2015,57,true,true
+2014,actual,statement,group,Community services,,479448,2015,57,true,true
+2014,actual,statement,function,Utility and enterprise services,Waste management,160624,2015,57,true,true
+2014,actual,statement,function,Utility and enterprise services,Drainage Services,136948,2015,57,true,true
+2014,actual,statement,function,Utility and enterprise services,Land Enterprise,29067,2015,57,true,true
+2014,actual,statement,function,Utility and enterprise services,Fleet services,81159,2015,57,true,true
+2014,actual,statement,group,Utility and enterprise services,,407798,2015,57,true,true
+2014,actual,statement,function,,Corporate administration,174486,2015,57,true,true
+2014,actual,statement,function,,General municipal,160718,2015,57,true,true
+2014,actual,statement,function,,Pension adjustments and other,13894,2015,57,true,true
+2014,actual,statement,function,,Tax appeals and allowances,7599,2015,57,true,true
+2014,actual,statement,total,,,2612381,2015,57,true,true
+2014,budget,statement,function,Transportation services,Roadway and parking,352166,2014,47,true,true
+2014,budget,statement,function,Transportation services,Bus and light rail transit,397783,2014,47,true,true
+2014,budget,statement,group,Transportation services,,749949,2014,47,true,true
+2014,budget,statement,function,Protective services,Police,364023,2014,47,true,true
+2014,budget,statement,function,Protective services,Fire rescue,177399,2014,47,true,true
+2014,budget,statement,function,Protective services,Bylaw enforcement,35940,2014,47,true,true
+2014,budget,statement,group,Protective services,,577362,2014,47,true,true
+2014,budget,statement,function,Community services,Parks and recreation,217274,2014,47,true,true
+2014,budget,statement,function,Community services,Planning,88449,2014,47,true,true
+2014,budget,statement,function,Community services,Edmonton Public Library Board,54788,2014,47,true,true
+2014,budget,statement,function,Community services,Convention and tourism,36210,2014,47,true,true
+2014,budget,statement,function,Community services,Community and family,40303,2014,47,true,true
+2014,budget,statement,function,Community services,Public housing,25427,2014,47,true,true
+2014,budget,statement,group,Community services,,462451,2014,47,true,true
+2014,budget,statement,function,Utility and enterprise services,Waste management,157962,2014,47,true,true
+2014,budget,statement,function,Utility and enterprise services,Drainage Services,135973,2014,47,true,true
+2014,budget,statement,function,Utility and enterprise services,Fleet services,6083,2014,47,true,true
+2014,budget,statement,function,Utility and enterprise services,Land Enterprise,147574,2014,47,true,true
+2014,budget,statement,group,Utility and enterprise services,,447592,2014,47,true,true
+2014,budget,statement,function,,Corporate administration,176984,2014,47,true,true
+2014,budget,statement,function,,General municipal,168337,2014,47,true,true
+2014,budget,statement,function,,Pension adjustments and other,8210,2014,47,true,true
+2014,budget,statement,function,,Tax appeals and allowances,7600,2014,47,true,true
+2014,budget,statement,total,,,2598485,2014,47,true,true
+2015,actual,five_year_review,group,Transportation services,,819086,2015,96,false,true
+2015,actual,five_year_review,group,Protective services,,606731,2015,96,false,true
+2015,actual,five_year_review,group,Community services,,532182,2015,96,false,true
+2015,actual,five_year_review,group,Utility and enterprise services,,384224,2015,96,false,true
+2015,actual,five_year_review,group,"Corporate administration, general municipal and other",,378583,2015,96,false,true
+2015,actual,five_year_review,group,Fleet services,,55877,2015,96,false,true
+2015,actual,five_year_review,total,,,2776683,2015,96,false,true
+2015,actual,five_year_review,group,Transportation services,,819086,2016,100,false,true
+2015,actual,five_year_review,group,Protective services,,605174,2016,100,false,true
+2015,actual,five_year_review,group,Community services,,543882,2016,100,false,true
+2015,actual,five_year_review,group,Utility and enterprise services,,384224,2016,100,false,true
+2015,actual,five_year_review,group,"Corporate administration, general municipal and other",,355775,2016,100,false,true
+2015,actual,five_year_review,group,Fleet services,,55877,2016,100,false,true
+2015,actual,five_year_review,total,,,2764018,2016,100,false,true
+2015,actual,five_year_review,group,Transportation services,,819086,2017,102,false,true
+2015,actual,five_year_review,group,Protective services,,605174,2017,102,false,true
+2015,actual,five_year_review,group,Community services,,543882,2017,102,false,true
+2015,actual,five_year_review,group,Utility and enterprise services,,384224,2017,102,false,true
+2015,actual,five_year_review,group,"Corporate administration, general municipal and other",,355775,2017,102,false,true
+2015,actual,five_year_review,group,Fleet services,,55877,2017,102,false,true
+2015,actual,five_year_review,total,,,2764018,2017,102,false,true
+2015,actual,five_year_review,group,Transportation services,,819086,2018,108,false,true
+2015,actual,five_year_review,group,Protective services,,605174,2018,108,false,true
+2015,actual,five_year_review,group,Community services,,543882,2018,108,false,true
+2015,actual,five_year_review,group,Utility and enterprise services,,384224,2018,108,false,true
+2015,actual,five_year_review,group,"Corporate administration, general municipal and other",,355775,2018,108,false,true
+2015,actual,five_year_review,group,Fleet services,,55877,2018,108,false,true
+2015,actual,five_year_review,total,,,2764018,2018,108,false,true
+2015,actual,five_year_review,group,Transportation services,,819086,2019,106,true,true
+2015,actual,five_year_review,group,Protective services,,605174,2019,106,true,true
+2015,actual,five_year_review,group,Community services,,543882,2019,106,true,true
+2015,actual,five_year_review,group,Utility and enterprise services,,384224,2019,106,true,true
+2015,actual,five_year_review,group,"Corporate administration, general municipal and other",,355775,2019,106,true,true
+2015,actual,five_year_review,group,Fleet services,,55877,2019,106,true,true
+2015,actual,five_year_review,total,,,2764018,2019,106,true,true
+2015,actual,statement,function,Transportation services,Bus and light rail transit,409731,2015,57,false,true
+2015,actual,statement,function,Transportation services,Roadway and parking,409355,2015,57,false,true
+2015,actual,statement,group,Transportation services,,819086,2015,57,false,true
+2015,actual,statement,function,Protective services,Police,372646,2015,57,false,true
+2015,actual,statement,function,Protective services,Fire rescue,196262,2015,57,false,true
+2015,actual,statement,function,Protective services,Bylaw enforcement,37823,2015,57,false,true
+2015,actual,statement,group,Protective services,,606731,2015,57,false,true
+2015,actual,statement,function,Community services,Parks and recreation,248079,2015,57,false,true
+2015,actual,statement,function,Community services,Planning and corporate properties,111474,2015,57,false,true
+2015,actual,statement,function,Community services,Public library,57462,2015,57,false,true
+2015,actual,statement,function,Community services,Convention and tourism,52194,2015,57,false,true
+2015,actual,statement,function,Community services,Community and family,45017,2015,57,false,true
+2015,actual,statement,function,Community services,Public housing,17956,2015,57,false,true
+2015,actual,statement,group,Community services,,532182,2015,57,false,true
+2015,actual,statement,function,Utility and enterprise services,Waste management,171618,2015,57,false,true
+2015,actual,statement,function,Utility and enterprise services,Drainage Services,138584,2015,57,false,true
+2015,actual,statement,function,Utility and enterprise services,Land Enterprise,74022,2015,57,false,true
+2015,actual,statement,group,Utility and enterprise services,,384224,2015,57,false,true
+2015,actual,statement,function,,Corporate administration,187379,2015,57,false,true
+2015,actual,statement,function,,General municipal,164790,2015,57,false,true
+2015,actual,statement,function,,Fleet services,55877,2015,57,false,true
+2015,actual,statement,function,,Pension adjustments and other,13749,2015,57,false,true
+2015,actual,statement,function,,Tax appeals and allowances,12665,2015,57,false,true
+2015,actual,statement,total,,,2776683,2015,57,false,true
+2015,actual,statement,function,Transportation services,Bus and light rail transit,409731,2016,59,true,true
+2015,actual,statement,function,Transportation services,Roadway and parking,409355,2016,59,true,true
+2015,actual,statement,group,Transportation services,,819086,2016,59,true,true
+2015,actual,statement,function,Protective services,Police,372646,2016,59,true,true
+2015,actual,statement,function,Protective services,Fire rescue,194705,2016,59,true,true
+2015,actual,statement,function,Protective services,Bylaw enforcement,37823,2016,59,true,true
+2015,actual,statement,group,Protective services,,605174,2016,59,true,true
+2015,actual,statement,function,Community services,Parks and recreation,251636,2016,59,true,true
+2015,actual,statement,function,Community services,Planning and corporate properties,112374,2016,59,true,true
+2015,actual,statement,function,Community services,Public library,57462,2016,59,true,true
+2015,actual,statement,function,Community services,Community and family,45017,2016,59,true,true
+2015,actual,statement,function,Community services,Convention and tourism,52194,2016,59,true,true
+2015,actual,statement,function,Community services,Public housing,25199,2016,59,true,true
+2015,actual,statement,group,Community services,,543882,2016,59,true,true
+2015,actual,statement,function,Utility and enterprise services,Waste Management Utility,171618,2016,59,true,true
+2015,actual,statement,function,Utility and enterprise services,Drainage Utility,138584,2016,59,true,true
+2015,actual,statement,function,Utility and enterprise services,Land Enterprise,74022,2016,59,true,true
+2015,actual,statement,group,Utility and enterprise services,,384224,2016,59,true,true
+2015,actual,statement,function,,Corporate administration,187379,2016,59,true,true
+2015,actual,statement,function,,General municipal,164790,2016,59,true,true
+2015,actual,statement,function,,Fleet services,55877,2016,59,true,true
+2015,actual,statement,function,,Ed Tel Endowment Fund,3606,2016,59,true,true
+2015,actual,statement,total,,,2764018,2016,59,true,true
+2015,budget,statement,function,Transportation services,Bus and light rail transit,426743,2015,57,true,true
+2015,budget,statement,function,Transportation services,Roadway and parking,351593,2015,57,true,true
+2015,budget,statement,group,Transportation services,,778336,2015,57,true,true
+2015,budget,statement,function,Protective services,Police,371685,2015,57,true,true
+2015,budget,statement,function,Protective services,Fire rescue,199241,2015,57,true,true
+2015,budget,statement,function,Protective services,Bylaw enforcement,35776,2015,57,true,true
+2015,budget,statement,group,Protective services,,606702,2015,57,true,true
+2015,budget,statement,function,Community services,Parks and recreation,237339,2015,57,true,true
+2015,budget,statement,function,Community services,Planning and corporate properties,108203,2015,57,true,true
+2015,budget,statement,function,Community services,Public library,56228,2015,57,true,true
+2015,budget,statement,function,Community services,Convention and tourism,45394,2015,57,true,true
+2015,budget,statement,function,Community services,Community and family,44397,2015,57,true,true
+2015,budget,statement,function,Community services,Public housing,28641,2015,57,true,true
+2015,budget,statement,group,Community services,,520202,2015,57,true,true
+2015,budget,statement,function,Utility and enterprise services,Waste management,172462,2015,57,true,true
+2015,budget,statement,function,Utility and enterprise services,Drainage Services,148152,2015,57,true,true
+2015,budget,statement,function,Utility and enterprise services,Land Enterprise,61501,2015,57,true,true
+2015,budget,statement,group,Utility and enterprise services,,382115,2015,57,true,true
+2015,budget,statement,function,,Corporate administration,188240,2015,57,true,true
+2015,budget,statement,function,,General municipal,201123,2015,57,true,true
+2015,budget,statement,function,,Fleet services,7737,2015,57,true,true
+2015,budget,statement,function,,Pension adjustments and other,8884,2015,57,true,true
+2015,budget,statement,function,,Tax appeals and allowances,8155,2015,57,true,true
+2015,budget,statement,total,,,2701494,2015,57,true,true
+2016,actual,five_year_review,group,Transportation services,,814330,2016,100,false,true
+2016,actual,five_year_review,group,Protective services,,659181,2016,100,false,true
+2016,actual,five_year_review,group,Community services,,571205,2016,100,false,true
+2016,actual,five_year_review,group,Utility and enterprise services,,373213,2016,100,false,true
+2016,actual,five_year_review,group,"Corporate administration, general municipal and other",,391329,2016,100,false,true
+2016,actual,five_year_review,group,Fleet services,,27306,2016,100,false,true
+2016,actual,five_year_review,total,,,2836564,2016,100,false,true
+2016,actual,five_year_review,group,Transportation services,,814330,2017,102,false,true
+2016,actual,five_year_review,group,Protective services,,659181,2017,102,false,true
+2016,actual,five_year_review,group,Community services,,571205,2017,102,false,true
+2016,actual,five_year_review,group,Utility and enterprise services,,373213,2017,102,false,true
+2016,actual,five_year_review,group,"Corporate administration, general municipal and other",,391329,2017,102,false,true
+2016,actual,five_year_review,group,Fleet services,,27306,2017,102,false,true
+2016,actual,five_year_review,total,,,2836564,2017,102,false,true
+2016,actual,five_year_review,group,Transportation services,,814330,2018,108,false,true
+2016,actual,five_year_review,group,Protective services,,659181,2018,108,false,true
+2016,actual,five_year_review,group,Community services,,571205,2018,108,false,true
+2016,actual,five_year_review,group,Utility and enterprise services,,373213,2018,108,false,true
+2016,actual,five_year_review,group,"Corporate administration, general municipal and other",,391329,2018,108,false,true
+2016,actual,five_year_review,group,Fleet services,,27306,2018,108,false,true
+2016,actual,five_year_review,total,,,2836564,2018,108,false,true
+2016,actual,five_year_review,group,Transportation services,,814330,2019,106,false,true
+2016,actual,five_year_review,group,Protective services,,659181,2019,106,false,true
+2016,actual,five_year_review,group,Community services,,571205,2019,106,false,true
+2016,actual,five_year_review,group,Utility and enterprise services,,373213,2019,106,false,true
+2016,actual,five_year_review,group,"Corporate administration, general municipal and other",,391329,2019,106,false,true
+2016,actual,five_year_review,group,Fleet services,,27306,2019,106,false,true
+2016,actual,five_year_review,total,,,2836564,2019,106,false,true
+2016,actual,five_year_review,group,Transportation services,,814330,2020,63,true,true
+2016,actual,five_year_review,group,Protective services,,659181,2020,63,true,true
+2016,actual,five_year_review,group,Community services,,571205,2020,63,true,true
+2016,actual,five_year_review,group,Utility and enterprise services,,373213,2020,63,true,true
+2016,actual,five_year_review,group,"Corporate administration, general municipal and other",,391329,2020,63,true,true
+2016,actual,five_year_review,group,Fleet services,,27306,2020,63,true,true
+2016,actual,five_year_review,total,,,2836564,2020,63,true,true
+2016,actual,statement,function,Transportation services,Bus and light rail transit,433297,2016,59,false,true
+2016,actual,statement,function,Transportation services,Roadway and parking,381033,2016,59,false,true
+2016,actual,statement,group,Transportation services,,814330,2016,59,false,true
+2016,actual,statement,function,Protective services,Police,406006,2016,59,false,true
+2016,actual,statement,function,Protective services,Fire rescue,211075,2016,59,false,true
+2016,actual,statement,function,Protective services,Bylaw enforcement,42100,2016,59,false,true
+2016,actual,statement,group,Protective services,,659181,2016,59,false,true
+2016,actual,statement,function,Community services,Parks and recreation,257007,2016,59,false,true
+2016,actual,statement,function,Community services,Planning and corporate properties,122991,2016,59,false,true
+2016,actual,statement,function,Community services,Public library,60568,2016,59,false,true
+2016,actual,statement,function,Community services,Community and family,58123,2016,59,false,true
+2016,actual,statement,function,Community services,Convention and tourism,39166,2016,59,false,true
+2016,actual,statement,function,Community services,Public housing,33350,2016,59,false,true
+2016,actual,statement,group,Community services,,571205,2016,59,false,true
+2016,actual,statement,function,Utility and enterprise services,Waste Management Utility,181806,2016,59,false,true
+2016,actual,statement,function,Utility and enterprise services,Drainage Utility,172085,2016,59,false,true
+2016,actual,statement,function,Utility and enterprise services,Land Enterprise,19322,2016,59,false,true
+2016,actual,statement,group,Utility and enterprise services,,373213,2016,59,false,true
+2016,actual,statement,function,,Corporate administration,196397,2016,59,false,true
+2016,actual,statement,function,,General municipal,190859,2016,59,false,true
+2016,actual,statement,function,,Fleet services,27306,2016,59,false,true
+2016,actual,statement,function,,Ed Tel Endowment Fund,4073,2016,59,false,true
+2016,actual,statement,total,,,2836564,2016,59,false,true
+2016,actual,statement,function,Transportation services,Bus and light rail transit,433297,2017,59,true,true
+2016,actual,statement,function,Transportation services,Roadway and parking,381033,2017,59,true,true
+2016,actual,statement,group,Transportation services,,814330,2017,59,true,true
+2016,actual,statement,function,Protective services,Police,406006,2017,59,true,true
+2016,actual,statement,function,Protective services,Fire rescue,211075,2017,59,true,true
+2016,actual,statement,function,Protective services,Bylaw enforcement,42100,2017,59,true,true
+2016,actual,statement,group,Protective services,,659181,2017,59,true,true
+2016,actual,statement,function,Community services,Parks and recreation,257007,2017,59,true,true
+2016,actual,statement,function,Community services,Planning and corporate properties,122991,2017,59,true,true
+2016,actual,statement,function,Community services,Community and family,58123,2017,59,true,true
+2016,actual,statement,function,Community services,Public library,60568,2017,59,true,true
+2016,actual,statement,function,Community services,Convention and tourism,39166,2017,59,true,true
+2016,actual,statement,function,Community services,Public housing,33350,2017,59,true,true
+2016,actual,statement,group,Community services,,571205,2017,59,true,true
+2016,actual,statement,function,Utility and enterprise services,Waste Services Utility,181806,2017,59,true,true
+2016,actual,statement,function,Utility and enterprise services,Drainage Utility,172085,2017,59,true,true
+2016,actual,statement,function,Utility and enterprise services,Land Enterprise,19322,2017,59,true,true
+2016,actual,statement,group,Utility and enterprise services,,373213,2017,59,true,true
+2016,actual,statement,function,,Corporate administration,196397,2017,59,true,true
+2016,actual,statement,function,,General municipal,190859,2017,59,true,true
+2016,actual,statement,function,,Fleet services,27306,2017,59,true,true
+2016,actual,statement,function,,Ed Tel Endowment Fund,4073,2017,59,true,true
+2016,actual,statement,total,,,2836564,2017,59,true,true
+2016,budget,statement,function,Transportation services,Bus and light rail transit,443559,2016,59,true,true
+2016,budget,statement,function,Transportation services,Roadway and parking,369341,2016,59,true,true
+2016,budget,statement,group,Transportation services,,812900,2016,59,true,true
+2016,budget,statement,function,Protective services,Police,393355,2016,59,true,true
+2016,budget,statement,function,Protective services,Fire rescue,209139,2016,59,true,true
+2016,budget,statement,function,Protective services,Bylaw enforcement,41899,2016,59,true,true
+2016,budget,statement,group,Protective services,,644393,2016,59,true,true
+2016,budget,statement,function,Community services,Parks and recreation,259640,2016,59,true,true
+2016,budget,statement,function,Community services,Planning and corporate properties,137324,2016,59,true,true
+2016,budget,statement,function,Community services,Public library,59999,2016,59,true,true
+2016,budget,statement,function,Community services,Community and family,50852,2016,59,true,true
+2016,budget,statement,function,Community services,Convention and tourism,47653,2016,59,true,true
+2016,budget,statement,function,Community services,Public housing,46767,2016,59,true,true
+2016,budget,statement,group,Community services,,602235,2016,59,true,true
+2016,budget,statement,function,Utility and enterprise services,Waste Management Utility,182680,2016,59,true,true
+2016,budget,statement,function,Utility and enterprise services,Drainage Utility,154707,2016,59,true,true
+2016,budget,statement,function,Utility and enterprise services,Land Enterprise,138029,2016,59,true,true
+2016,budget,statement,group,Utility and enterprise services,,475416,2016,59,true,true
+2016,budget,statement,function,,Corporate administration,197987,2016,59,true,true
+2016,budget,statement,function,,General municipal,200535,2016,59,true,true
+2016,budget,statement,function,,Fleet services,23521,2016,59,true,true
+2016,budget,statement,function,,Ed Tel Endowment Fund,4073,2016,59,true,true
+2016,budget,statement,total,,,2961060,2016,59,true,true
+2017,actual,five_year_review,group,Transportation services,,867996,2017,102,false,true
+2017,actual,five_year_review,group,Protective services,,673588,2017,102,false,true
+2017,actual,five_year_review,group,Community services,,611059,2017,102,false,true
+2017,actual,five_year_review,group,Utility and enterprise services,,340745,2017,102,false,true
+2017,actual,five_year_review,group,"Corporate administration, general municipal and other",,432334,2017,102,false,true
+2017,actual,five_year_review,group,Fleet services,,30379,2017,102,false,true
+2017,actual,five_year_review,total,,,2956101,2017,102,false,true
+2017,actual,five_year_review,group,Transportation services,,867996,2018,108,false,true
+2017,actual,five_year_review,group,Protective services,,673588,2018,108,false,true
+2017,actual,five_year_review,group,Community services,,611059,2018,108,false,true
+2017,actual,five_year_review,group,Utility and enterprise services,,340745,2018,108,false,true
+2017,actual,five_year_review,group,"Corporate administration, general municipal and other",,432334,2018,108,false,true
+2017,actual,five_year_review,group,Fleet services,,30379,2018,108,false,true
+2017,actual,five_year_review,total,,,2956101,2018,108,false,true
+2017,actual,five_year_review,group,Transportation services,,867996,2019,106,false,true
+2017,actual,five_year_review,group,Protective services,,673588,2019,106,false,true
+2017,actual,five_year_review,group,Community services,,611059,2019,106,false,true
+2017,actual,five_year_review,group,Utility and enterprise services,,340745,2019,106,false,true
+2017,actual,five_year_review,group,"Corporate administration, general municipal and other",,432334,2019,106,false,true
+2017,actual,five_year_review,group,Fleet services,,30379,2019,106,false,true
+2017,actual,five_year_review,total,,,2956101,2019,106,false,true
+2017,actual,five_year_review,group,Transportation services,,867996,2020,63,false,true
+2017,actual,five_year_review,group,Protective services,,673588,2020,63,false,true
+2017,actual,five_year_review,group,Community services,,611059,2020,63,false,true
+2017,actual,five_year_review,group,Utility and enterprise services,,340745,2020,63,false,true
+2017,actual,five_year_review,group,"Corporate administration, general municipal and other",,432334,2020,63,false,true
+2017,actual,five_year_review,group,Fleet services,,30379,2020,63,false,true
+2017,actual,five_year_review,total,,,2956101,2020,63,false,true
+2017,actual,five_year_review,group,Transportation services,,867996,2021,128,true,true
+2017,actual,five_year_review,group,Protective services,,673588,2021,128,true,true
+2017,actual,five_year_review,group,Community services,,611059,2021,128,true,true
+2017,actual,five_year_review,group,Utility and enterprise services,,340745,2021,128,true,true
+2017,actual,five_year_review,group,"Corporate administration, general municipal and other",,432334,2021,128,true,true
+2017,actual,five_year_review,group,Fleet services,,30379,2021,128,true,true
+2017,actual,five_year_review,total,,,2956101,2021,128,true,true
+2017,actual,statement,function,Transportation services,Bus and light rail transit,461400,2017,59,false,true
+2017,actual,statement,function,Transportation services,Roadway and parking,406596,2017,59,false,true
+2017,actual,statement,group,Transportation services,,867996,2017,59,false,true
+2017,actual,statement,function,Protective services,Police,422439,2017,59,false,true
+2017,actual,statement,function,Protective services,Fire rescue,207048,2017,59,false,true
+2017,actual,statement,function,Protective services,Bylaw enforcement,44101,2017,59,false,true
+2017,actual,statement,group,Protective services,,673588,2017,59,false,true
+2017,actual,statement,function,Community services,Parks and recreation,258780,2017,59,false,true
+2017,actual,statement,function,Community services,Planning and corporate properties,151058,2017,59,false,true
+2017,actual,statement,function,Community services,Community and family,62394,2017,59,false,true
+2017,actual,statement,function,Community services,Public library,59859,2017,59,false,true
+2017,actual,statement,function,Community services,Convention and tourism,45881,2017,59,false,true
+2017,actual,statement,function,Community services,Public housing,33087,2017,59,false,true
+2017,actual,statement,group,Community services,,611059,2017,59,false,true
+2017,actual,statement,function,Utility and enterprise services,Waste Services Utility,211654,2017,59,false,true
+2017,actual,statement,function,Utility and enterprise services,Drainage Utility,117512,2017,59,false,true
+2017,actual,statement,function,Utility and enterprise services,Land Enterprise,11579,2017,59,false,true
+2017,actual,statement,group,Utility and enterprise services,,340745,2017,59,false,true
+2017,actual,statement,function,,Corporate administration,205877,2017,59,false,true
+2017,actual,statement,function,,General municipal,222342,2017,59,false,true
+2017,actual,statement,function,,Fleet services,30379,2017,59,false,true
+2017,actual,statement,function,,Ed Tel Endowment Fund,4115,2017,59,false,true
+2017,actual,statement,total,,,2956101,2017,59,false,true
+2017,actual,statement,function,Transportation services,Bus and light rail transit,461400,2018,65,true,true
+2017,actual,statement,function,Transportation services,Roadway and parking,406596,2018,65,true,true
+2017,actual,statement,group,Transportation services,,867996,2018,65,true,true
+2017,actual,statement,function,Protective services,Police,422439,2018,65,true,true
+2017,actual,statement,function,Protective services,Fire rescue,207048,2018,65,true,true
+2017,actual,statement,function,Protective services,Bylaw enforcement,44101,2018,65,true,true
+2017,actual,statement,group,Protective services,,673588,2018,65,true,true
+2017,actual,statement,function,Community services,Parks and recreation,258780,2018,65,true,true
+2017,actual,statement,function,Community services,Planning and corporate properties,151058,2018,65,true,true
+2017,actual,statement,function,Community services,Convention and tourism,45881,2018,65,true,true
+2017,actual,statement,function,Community services,Public library,59859,2018,65,true,true
+2017,actual,statement,function,Community services,Community and family,62394,2018,65,true,true
+2017,actual,statement,function,Community services,Public housing,33087,2018,65,true,true
+2017,actual,statement,group,Community services,,611059,2018,65,true,true
+2017,actual,statement,function,Utility and enterprise services,Waste Services Utility,211654,2018,65,true,true
+2017,actual,statement,function,Utility and enterprise services,Land Enterprise,11579,2018,65,true,true
+2017,actual,statement,function,Utility and enterprise services,Drainage Utility,117512,2018,65,true,true
+2017,actual,statement,group,Utility and enterprise services,,340745,2018,65,true,true
+2017,actual,statement,function,,General municipal,222342,2018,65,true,true
+2017,actual,statement,function,,Corporate administration,205877,2018,65,true,true
+2017,actual,statement,function,,Fleet services,30379,2018,65,true,true
+2017,actual,statement,function,,Ed Tel Endowment Fund,4115,2018,65,true,true
+2017,actual,statement,total,,,2956101,2018,65,true,true
+2017,budget,statement,function,Transportation services,Bus and light rail transit,452851,2017,59,true,true
+2017,budget,statement,function,Transportation services,Roadway and parking,407631,2017,59,true,true
+2017,budget,statement,group,Transportation services,,860482,2017,59,true,true
+2017,budget,statement,function,Protective services,Police,422685,2017,59,true,true
+2017,budget,statement,function,Protective services,Fire rescue,213831,2017,59,true,true
+2017,budget,statement,function,Protective services,Bylaw enforcement,43172,2017,59,true,true
+2017,budget,statement,group,Protective services,,679688,2017,59,true,true
+2017,budget,statement,function,Community services,Parks and recreation,235420,2017,59,true,true
+2017,budget,statement,function,Community services,Planning and corporate properties,139927,2017,59,true,true
+2017,budget,statement,function,Community services,Community and family,60783,2017,59,true,true
+2017,budget,statement,function,Community services,Public library,60561,2017,59,true,true
+2017,budget,statement,function,Community services,Convention and tourism,45841,2017,59,true,true
+2017,budget,statement,function,Community services,Public housing,43624,2017,59,true,true
+2017,budget,statement,group,Community services,,586156,2017,59,true,true
+2017,budget,statement,function,Utility and enterprise services,Waste Services Utility,192987,2017,59,true,true
+2017,budget,statement,function,Utility and enterprise services,Drainage Utility,163132,2017,59,true,true
+2017,budget,statement,function,Utility and enterprise services,Land Enterprise,68134,2017,59,true,true
+2017,budget,statement,group,Utility and enterprise services,,424253,2017,59,true,true
+2017,budget,statement,function,,Corporate administration,201789,2017,59,true,true
+2017,budget,statement,function,,General municipal,228131,2017,59,true,true
+2017,budget,statement,function,,Fleet services,28628,2017,59,true,true
+2017,budget,statement,function,,Ed Tel Endowment Fund,4124,2017,59,true,true
+2017,budget,statement,total,,,3013251,2017,59,true,true
+2018,actual,five_year_review,group,Transportation services,,904641,2018,108,false,true
+2018,actual,five_year_review,group,Protective services,,702245,2018,108,false,true
+2018,actual,five_year_review,group,Community services,,684153,2018,108,false,true
+2018,actual,five_year_review,group,Utility and enterprise services,,231248,2018,108,false,true
+2018,actual,five_year_review,group,"Corporate administration, general municipal and other",,466205,2018,108,false,true
+2018,actual,five_year_review,group,Fleet services,,40881,2018,108,false,true
+2018,actual,five_year_review,total,,,3029373,2018,108,false,true
+2018,actual,five_year_review,group,Transportation services,,904641,2019,106,false,true
+2018,actual,five_year_review,group,Protective services,,702245,2019,106,false,true
+2018,actual,five_year_review,group,Community services,,684153,2019,106,false,true
+2018,actual,five_year_review,group,Utility and enterprise services,,231248,2019,106,false,true
+2018,actual,five_year_review,group,"Corporate administration, general municipal and other",,466205,2019,106,false,true
+2018,actual,five_year_review,group,Fleet services,,40881,2019,106,false,true
+2018,actual,five_year_review,total,,,3029373,2019,106,false,true
+2018,actual,five_year_review,group,Transportation services,,904641,2020,63,false,true
+2018,actual,five_year_review,group,Protective services,,702245,2020,63,false,true
+2018,actual,five_year_review,group,Community services,,684153,2020,63,false,true
+2018,actual,five_year_review,group,Utility and enterprise services,,231248,2020,63,false,true
+2018,actual,five_year_review,group,"Corporate administration, general municipal and other",,466205,2020,63,false,true
+2018,actual,five_year_review,group,Fleet services,,40881,2020,63,false,true
+2018,actual,five_year_review,total,,,3029373,2020,63,false,true
+2018,actual,five_year_review,group,Transportation services,,904641,2021,128,false,true
+2018,actual,five_year_review,group,Protective services,,702245,2021,128,false,true
+2018,actual,five_year_review,group,Community services,,684153,2021,128,false,true
+2018,actual,five_year_review,group,Utility and enterprise services,,231248,2021,128,false,true
+2018,actual,five_year_review,group,"Corporate administration, general municipal and other",,466205,2021,128,false,true
+2018,actual,five_year_review,group,Fleet services,,40881,2021,128,false,true
+2018,actual,five_year_review,total,,,3029373,2021,128,false,true
+2018,actual,five_year_review,group,Transportation services,,904641,2022,123,true,true
+2018,actual,five_year_review,group,Community services,,684153,2022,123,true,true
+2018,actual,five_year_review,group,Protective services,,702245,2022,123,true,true
+2018,actual,five_year_review,group,Utility and enterprise services,,231248,2022,123,true,true
+2018,actual,five_year_review,group,"Corporate administration, general municipal and other",,466205,2022,123,true,true
+2018,actual,five_year_review,group,Fleet services,,40881,2022,123,true,true
+2018,actual,five_year_review,total,,,3029373,2022,123,true,true
+2018,actual,statement,function,Transportation services,Bus and light rail transit,472150,2018,65,false,true
+2018,actual,statement,function,Transportation services,Roadway and parking,432491,2018,65,false,true
+2018,actual,statement,group,Transportation services,,904641,2018,65,false,true
+2018,actual,statement,function,Protective services,Police,444492,2018,65,false,true
+2018,actual,statement,function,Protective services,Fire rescue,211158,2018,65,false,true
+2018,actual,statement,function,Protective services,Bylaw enforcement,46595,2018,65,false,true
+2018,actual,statement,group,Protective services,,702245,2018,65,false,true
+2018,actual,statement,function,Community services,Parks and recreation,279149,2018,65,false,true
+2018,actual,statement,function,Community services,Planning and corporate properties,175764,2018,65,false,true
+2018,actual,statement,function,Community services,Convention and tourism,73326,2018,65,false,true
+2018,actual,statement,function,Community services,Public library,61766,2018,65,false,true
+2018,actual,statement,function,Community services,Community and family,60098,2018,65,false,true
+2018,actual,statement,function,Community services,Public housing,34050,2018,65,false,true
+2018,actual,statement,group,Community services,,684153,2018,65,false,true
+2018,actual,statement,function,Utility and enterprise services,Waste Services Utility,203657,2018,65,false,true
+2018,actual,statement,function,Utility and enterprise services,Land Enterprise,27591,2018,65,false,true
+2018,actual,statement,group,Utility and enterprise services,,231248,2018,65,false,true
+2018,actual,statement,function,,General municipal,232384,2018,65,false,true
+2018,actual,statement,function,,Corporate administration,230179,2018,65,false,true
+2018,actual,statement,function,,Fleet services,40881,2018,65,false,true
+2018,actual,statement,function,,Ed Tel Endowment Fund,3642,2018,65,false,true
+2018,actual,statement,total,,,3029373,2018,65,false,true
+2018,actual,statement,function,Transportation services,Bus and light rail transit,472150,2019,61,true,true
+2018,actual,statement,function,Transportation services,Roadway and parking,432491,2019,61,true,true
+2018,actual,statement,group,Transportation services,,904641,2019,61,true,true
+2018,actual,statement,function,Protective services,Police,444492,2019,61,true,true
+2018,actual,statement,function,Protective services,Fire rescue,211158,2019,61,true,true
+2018,actual,statement,function,Protective services,Bylaw enforcement,46595,2019,61,true,true
+2018,actual,statement,group,Protective services,,702245,2019,61,true,true
+2018,actual,statement,function,Community services,Parks and recreation,279149,2019,61,true,true
+2018,actual,statement,function,Community services,Planning and corporate properties,175764,2019,61,true,true
+2018,actual,statement,function,Community services,Convention and tourism,73326,2019,61,true,true
+2018,actual,statement,function,Community services,Public library,61766,2019,61,true,true
+2018,actual,statement,function,Community services,Community and family,60098,2019,61,true,true
+2018,actual,statement,function,Community services,Public housing,34050,2019,61,true,true
+2018,actual,statement,group,Community services,,684153,2019,61,true,true
+2018,actual,statement,function,Utility and enterprise services,Waste Services Utility,203657,2019,61,true,true
+2018,actual,statement,function,Utility and enterprise services,Land Enterprise,27591,2019,61,true,true
+2018,actual,statement,group,Utility and enterprise services,,231248,2019,61,true,true
+2018,actual,statement,function,,General municipal,232384,2019,61,true,true
+2018,actual,statement,function,,Corporate administration,230179,2019,61,true,true
+2018,actual,statement,function,,Fleet services,40881,2019,61,true,true
+2018,actual,statement,function,,Ed Tel Endowment Fund,3642,2019,61,true,true
+2018,actual,statement,total,,,3029373,2019,61,true,true
+2018,budget,statement,function,Transportation services,Bus and light rail transit,467250,2018,65,true,true
+2018,budget,statement,function,Transportation services,Roadway and parking,429504,2018,65,true,true
+2018,budget,statement,group,Transportation services,,896754,2018,65,true,true
+2018,budget,statement,function,Protective services,Police,449371,2018,65,true,true
+2018,budget,statement,function,Protective services,Fire rescue,215942,2018,65,true,true
+2018,budget,statement,function,Protective services,Bylaw enforcement,45720,2018,65,true,true
+2018,budget,statement,group,Protective services,,711033,2018,65,true,true
+2018,budget,statement,function,Community services,Parks and recreation,274771,2018,65,true,true
+2018,budget,statement,function,Community services,Planning and corporate properties,208067,2018,65,true,true
+2018,budget,statement,function,Community services,Convention and tourism,51621,2018,65,true,true
+2018,budget,statement,function,Community services,Public library,65023,2018,65,true,true
+2018,budget,statement,function,Community services,Community and family,65231,2018,65,true,true
+2018,budget,statement,function,Community services,Public housing,49331,2018,65,true,true
+2018,budget,statement,group,Community services,,714044,2018,65,true,true
+2018,budget,statement,function,Utility and enterprise services,Waste Services Utility,207614,2018,65,true,true
+2018,budget,statement,function,Utility and enterprise services,Land Enterprise,70638,2018,65,true,true
+2018,budget,statement,group,Utility and enterprise services,,278252,2018,65,true,true
+2018,budget,statement,function,,General municipal,203509,2018,65,true,true
+2018,budget,statement,function,,Corporate administration,215280,2018,65,true,true
+2018,budget,statement,function,,Fleet services,36352,2018,65,true,true
+2018,budget,statement,function,,Ed Tel Endowment Fund,4163,2018,65,true,true
+2018,budget,statement,total,,,3059387,2018,65,true,true
+2019,actual,five_year_review,group,Transportation services,,983682,2019,106,false,true
+2019,actual,five_year_review,group,Protective services,,734665,2019,106,false,true
+2019,actual,five_year_review,group,Community services,,701848,2019,106,false,true
+2019,actual,five_year_review,group,Utility and enterprise services,,266231,2019,106,false,true
+2019,actual,five_year_review,group,"Corporate administration, general municipal and other",,467008,2019,106,false,true
+2019,actual,five_year_review,group,Fleet services,,36249,2019,106,false,true
+2019,actual,five_year_review,total,,,3189683,2019,106,false,true
+2019,actual,five_year_review,group,Transportation services,,983682,2020,63,false,true
+2019,actual,five_year_review,group,Protective services,,734665,2020,63,false,true
+2019,actual,five_year_review,group,Community services,,701848,2020,63,false,true
+2019,actual,five_year_review,group,Utility and enterprise services,,266231,2020,63,false,true
+2019,actual,five_year_review,group,"Corporate administration, general municipal and other",,467008,2020,63,false,true
+2019,actual,five_year_review,group,Fleet services,,36249,2020,63,false,true
+2019,actual,five_year_review,total,,,3189683,2020,63,false,true
+2019,actual,five_year_review,group,Transportation services,,983682,2021,128,false,true
+2019,actual,five_year_review,group,Protective services,,734665,2021,128,false,true
+2019,actual,five_year_review,group,Community services,,701848,2021,128,false,true
+2019,actual,five_year_review,group,Utility and enterprise services,,266231,2021,128,false,true
+2019,actual,five_year_review,group,"Corporate administration, general municipal and other",,467008,2021,128,false,true
+2019,actual,five_year_review,group,Fleet services,,36249,2021,128,false,true
+2019,actual,five_year_review,total,,,3189683,2021,128,false,true
+2019,actual,five_year_review,group,Transportation services,,983682,2022,123,false,true
+2019,actual,five_year_review,group,Community services,,701848,2022,123,false,true
+2019,actual,five_year_review,group,Protective services,,734665,2022,123,false,true
+2019,actual,five_year_review,group,Utility and enterprise services,,266231,2022,123,false,true
+2019,actual,five_year_review,group,"Corporate administration, general municipal and other",,467008,2022,123,false,true
+2019,actual,five_year_review,group,Fleet services,,36249,2022,123,false,true
+2019,actual,five_year_review,total,,,3189683,2022,123,false,true
+2019,actual,five_year_review,group,Transportation services,,983682,2023,157,true,true
+2019,actual,five_year_review,group,Community services,,701848,2023,157,true,true
+2019,actual,five_year_review,group,Protective services,,734665,2023,157,true,true
+2019,actual,five_year_review,group,Utility and enterprise services,,266231,2023,157,true,true
+2019,actual,five_year_review,group,"Corporate administration, general municipal and other",,467008,2023,157,true,true
+2019,actual,five_year_review,group,Fleet services,,36249,2023,157,true,true
+2019,actual,five_year_review,total,,,3189683,2023,157,true,true
+2019,actual,statement,function,Transportation services,Bus and light rail transit,549237,2019,61,false,true
+2019,actual,statement,function,Transportation services,Roadway and parking,434445,2019,61,false,true
+2019,actual,statement,group,Transportation services,,983682,2019,61,false,true
+2019,actual,statement,function,Protective services,Police,465928,2019,61,false,true
+2019,actual,statement,function,Protective services,Fire rescue,225292,2019,61,false,true
+2019,actual,statement,function,Protective services,Bylaw enforcement,43445,2019,61,false,true
+2019,actual,statement,group,Protective services,,734665,2019,61,false,true
+2019,actual,statement,function,Community services,Parks and recreation,276723,2019,61,false,true
+2019,actual,statement,function,Community services,Planning and corporate properties,196471,2019,61,false,true
+2019,actual,statement,function,Community services,Convention and tourism,69619,2019,61,false,true
+2019,actual,statement,function,Community services,Public library,61513,2019,61,false,true
+2019,actual,statement,function,Community services,Community and family,58175,2019,61,false,true
+2019,actual,statement,function,Community services,Public housing,39347,2019,61,false,true
+2019,actual,statement,group,Community services,,701848,2019,61,false,true
+2019,actual,statement,function,Utility and enterprise services,Waste Services Utility,240883,2019,61,false,true
+2019,actual,statement,function,Utility and enterprise services,Land Enterprise,23721,2019,61,false,true
+2019,actual,statement,function,Utility and enterprise services,Blatchford Renewable Energy Utility,1627,2019,61,false,true
+2019,actual,statement,group,Utility and enterprise services,,266231,2019,61,false,true
+2019,actual,statement,function,,General municipal,238552,2019,61,false,true
+2019,actual,statement,function,,Corporate administration,225329,2019,61,false,true
+2019,actual,statement,function,,Fleet services,36249,2019,61,false,true
+2019,actual,statement,function,,Ed Tel Endowment Fund,3127,2019,61,false,true
+2019,actual,statement,total,,,3189683,2019,61,false,true
+2019,actual,statement,function,Transportation services,Bus and light rail transit,549237,2020,33,true,true
+2019,actual,statement,function,Transportation services,Roadway and parking,434445,2020,33,true,true
+2019,actual,statement,group,Transportation services,,983682,2020,33,true,true
+2019,actual,statement,function,Protective services,Police,465928,2020,33,true,true
+2019,actual,statement,function,Protective services,Fire rescue,225292,2020,33,true,true
+2019,actual,statement,function,Protective services,Bylaw enforcement,43445,2020,33,true,true
+2019,actual,statement,group,Protective services,,734665,2020,33,true,true
+2019,actual,statement,function,Community services,Parks and recreation,276723,2020,33,true,true
+2019,actual,statement,function,Community services,Planning and corporate properties,196471,2020,33,true,true
+2019,actual,statement,function,Community services,Community and family,58175,2020,33,true,true
+2019,actual,statement,function,Community services,Public library,61513,2020,33,true,true
+2019,actual,statement,function,Community services,Public housing,39347,2020,33,true,true
+2019,actual,statement,function,Community services,Convention and tourism,69619,2020,33,true,true
+2019,actual,statement,group,Community services,,701848,2020,33,true,true
+2019,actual,statement,function,Utility and enterprise services,Waste Services Utility,240883,2020,33,true,true
+2019,actual,statement,function,Utility and enterprise services,Land Enterprise,23721,2020,33,true,true
+2019,actual,statement,function,Utility and enterprise services,Blatchford Renewable Energy Utility,1627,2020,33,true,true
+2019,actual,statement,group,Utility and enterprise services,,266231,2020,33,true,true
+2019,actual,statement,function,,Corporate administration,225329,2020,33,true,true
+2019,actual,statement,function,,General municipal,238552,2020,33,true,true
+2019,actual,statement,function,,Fleet services,36249,2020,33,true,true
+2019,actual,statement,function,,Ed Tel Endowment Fund,3127,2020,33,true,true
+2019,actual,statement,total,,,3189683,2020,33,true,true
+2019,budget,statement,function,Transportation services,Bus and light rail transit,489368,2019,61,true,true
+2019,budget,statement,function,Transportation services,Roadway and parking,425665,2019,61,true,true
+2019,budget,statement,group,Transportation services,,915033,2019,61,true,true
+2019,budget,statement,function,Protective services,Police,479303,2019,61,true,true
+2019,budget,statement,function,Protective services,Fire rescue,221900,2019,61,true,true
+2019,budget,statement,function,Protective services,Bylaw enforcement,47617,2019,61,true,true
+2019,budget,statement,group,Protective services,,748820,2019,61,true,true
+2019,budget,statement,function,Community services,Parks and recreation,285149,2019,61,true,true
+2019,budget,statement,function,Community services,Planning and corporate properties,244528,2019,61,true,true
+2019,budget,statement,function,Community services,Convention and tourism,65505,2019,61,true,true
+2019,budget,statement,function,Community services,Public library,65539,2019,61,true,true
+2019,budget,statement,function,Community services,Community and family,60631,2019,61,true,true
+2019,budget,statement,function,Community services,Public housing,43862,2019,61,true,true
+2019,budget,statement,group,Community services,,765214,2019,61,true,true
+2019,budget,statement,function,Utility and enterprise services,Waste Services Utility,218920,2019,61,true,true
+2019,budget,statement,function,Utility and enterprise services,Land Enterprise,39786,2019,61,true,true
+2019,budget,statement,function,Utility and enterprise services,Blatchford Renewable Energy Utility,2115,2019,61,true,true
+2019,budget,statement,group,Utility and enterprise services,,260821,2019,61,true,true
+2019,budget,statement,function,,General municipal,260182,2019,61,true,true
+2019,budget,statement,function,,Corporate administration,230805,2019,61,true,true
+2019,budget,statement,function,,Fleet services,42292,2019,61,true,true
+2019,budget,statement,function,,Ed Tel Endowment Fund,4420,2019,61,true,true
+2019,budget,statement,total,,,3227587,2019,61,true,true
+2020,actual,five_year_review,group,Transportation services,,910510,2020,63,false,true
+2020,actual,five_year_review,group,Protective services,,776033,2020,63,false,true
+2020,actual,five_year_review,group,Community services,,592064,2020,63,false,true
+2020,actual,five_year_review,group,Utility and enterprise services,,223074,2020,63,false,true
+2020,actual,five_year_review,group,"Corporate administration, general municipal and other",,476014,2020,63,false,true
+2020,actual,five_year_review,group,Fleet services,,45755,2020,63,false,true
+2020,actual,five_year_review,total,,,3023450,2020,63,false,true
+2020,actual,five_year_review,group,Transportation services,,910510,2021,128,false,true
+2020,actual,five_year_review,group,Protective services,,776033,2021,128,false,true
+2020,actual,five_year_review,group,Community services,,592064,2021,128,false,true
+2020,actual,five_year_review,group,Utility and enterprise services,,223074,2021,128,false,true
+2020,actual,five_year_review,group,"Corporate administration, general municipal and other",,476014,2021,128,false,true
+2020,actual,five_year_review,group,Fleet services,,45755,2021,128,false,true
+2020,actual,five_year_review,total,,,3023450,2021,128,false,true
+2020,actual,five_year_review,group,Transportation services,,910510,2022,123,false,true
+2020,actual,five_year_review,group,Community services,,592064,2022,123,false,true
+2020,actual,five_year_review,group,Protective services,,776033,2022,123,false,true
+2020,actual,five_year_review,group,Utility and enterprise services,,223074,2022,123,false,true
+2020,actual,five_year_review,group,"Corporate administration, general municipal and other",,476014,2022,123,false,true
+2020,actual,five_year_review,group,Fleet services,,45755,2022,123,false,true
+2020,actual,five_year_review,total,,,3023450,2022,123,false,true
+2020,actual,five_year_review,group,Transportation services,,910510,2023,157,false,true
+2020,actual,five_year_review,group,Community services,,592064,2023,157,false,true
+2020,actual,five_year_review,group,Protective services,,776033,2023,157,false,true
+2020,actual,five_year_review,group,Utility and enterprise services,,223074,2023,157,false,true
+2020,actual,five_year_review,group,"Corporate administration, general municipal and other",,476014,2023,157,false,true
+2020,actual,five_year_review,group,Fleet services,,45755,2023,157,false,true
+2020,actual,five_year_review,total,,,3023450,2023,157,false,true
+2020,actual,five_year_review,group,Transportation services,,910510,2024,147,true,true
+2020,actual,five_year_review,group,Protective services,,776033,2024,147,true,true
+2020,actual,five_year_review,group,Community services,,592064,2024,147,true,true
+2020,actual,five_year_review,group,Utility and enterprise services,,223074,2024,147,true,true
+2020,actual,five_year_review,group,"Corporate administration, general municipal and other",,476014,2024,147,true,true
+2020,actual,five_year_review,group,Fleet services,,45755,2024,147,true,true
+2020,actual,five_year_review,total,,,3023450,2024,147,true,true
+2020,actual,statement,function,Transportation services,Bus and light rail transit,471845,2020,33,false,true
+2020,actual,statement,function,Transportation services,Roadway and parking,438665,2020,33,false,true
+2020,actual,statement,group,Transportation services,,910510,2020,33,false,true
+2020,actual,statement,function,Protective services,Police,483375,2020,33,false,true
+2020,actual,statement,function,Protective services,Fire rescue,229481,2020,33,false,true
+2020,actual,statement,function,Protective services,Bylaw enforcement,63177,2020,33,false,true
+2020,actual,statement,group,Protective services,,776033,2020,33,false,true
+2020,actual,statement,function,Community services,Parks and recreation,208976,2020,33,false,true
+2020,actual,statement,function,Community services,Planning and corporate properties,179748,2020,33,false,true
+2020,actual,statement,function,Community services,Community and family,58541,2020,33,false,true
+2020,actual,statement,function,Community services,Public library,54982,2020,33,false,true
+2020,actual,statement,function,Community services,Public housing,47515,2020,33,false,true
+2020,actual,statement,function,Community services,Convention and tourism,42302,2020,33,false,true
+2020,actual,statement,group,Community services,,592064,2020,33,false,true
+2020,actual,statement,function,Utility and enterprise services,Waste Services Utility,206187,2020,33,false,true
+2020,actual,statement,function,Utility and enterprise services,Land Enterprise,15472,2020,33,false,true
+2020,actual,statement,function,Utility and enterprise services,Blatchford Renewable Energy Utility,1415,2020,33,false,true
+2020,actual,statement,group,Utility and enterprise services,,223074,2020,33,false,true
+2020,actual,statement,function,,Corporate administration,238883,2020,33,false,true
+2020,actual,statement,function,,General municipal,234268,2020,33,false,true
+2020,actual,statement,function,,Fleet services,45755,2020,33,false,true
+2020,actual,statement,function,,Ed Tel Endowment Fund,2863,2020,33,false,true
+2020,actual,statement,total,,,3023450,2020,33,false,true
+2020,actual,statement,function,Transportation services,Bus and light rail transit,471845,2021,64,true,true
+2020,actual,statement,function,Transportation services,Roadway and parking,438665,2021,64,true,true
+2020,actual,statement,group,Transportation services,,910510,2021,64,true,true
+2020,actual,statement,function,Protective services,Police,483375,2021,64,true,true
+2020,actual,statement,function,Protective services,Fire rescue,229481,2021,64,true,true
+2020,actual,statement,function,Protective services,Bylaw enforcement,63177,2021,64,true,true
+2020,actual,statement,group,Protective services,,776033,2021,64,true,true
+2020,actual,statement,function,Community services,Parks and recreation,208976,2021,64,true,true
+2020,actual,statement,function,Community services,Planning and corporate properties,179748,2021,64,true,true
+2020,actual,statement,function,Community services,Public housing,47515,2021,64,true,true
+2020,actual,statement,function,Community services,Public library,54982,2021,64,true,true
+2020,actual,statement,function,Community services,Community and family,58541,2021,64,true,true
+2020,actual,statement,function,Community services,Convention and tourism,42302,2021,64,true,true
+2020,actual,statement,group,Community services,,592064,2021,64,true,true
+2020,actual,statement,function,Utility and enterprise services,Waste Services Utility,206187,2021,64,true,true
+2020,actual,statement,function,Utility and enterprise services,Land Enterprise,15472,2021,64,true,true
+2020,actual,statement,function,Utility and enterprise services,Blatchford Renewable Energy Utility,1415,2021,64,true,true
+2020,actual,statement,group,Utility and enterprise services,,223074,2021,64,true,true
+2020,actual,statement,function,,General municipal,234268,2021,64,true,true
+2020,actual,statement,function,,Corporate administration,238883,2021,64,true,true
+2020,actual,statement,function,,Fleet services,45755,2021,64,true,true
+2020,actual,statement,function,,Ed Tel Endowment Fund,2863,2021,64,true,true
+2020,actual,statement,total,,,3023450,2021,64,true,true
+2020,budget,statement,function,Transportation services,Bus and light rail transit,486850,2020,33,true,true
+2020,budget,statement,function,Transportation services,Roadway and parking,425284,2020,33,true,true
+2020,budget,statement,group,Transportation services,,912134,2020,33,true,true
+2020,budget,statement,function,Protective services,Police,497078,2020,33,true,true
+2020,budget,statement,function,Protective services,Fire rescue,229353,2020,33,true,true
+2020,budget,statement,function,Protective services,Bylaw enforcement,65973,2020,33,true,true
+2020,budget,statement,group,Protective services,,792404,2020,33,true,true
+2020,budget,statement,function,Community services,Parks and recreation,226215,2020,33,true,true
+2020,budget,statement,function,Community services,Planning and corporate properties,219025,2020,33,true,true
+2020,budget,statement,function,Community services,Community and family,62427,2020,33,true,true
+2020,budget,statement,function,Community services,Public library,65798,2020,33,true,true
+2020,budget,statement,function,Community services,Public housing,49873,2020,33,true,true
+2020,budget,statement,function,Community services,Convention and tourism,67374,2020,33,true,true
+2020,budget,statement,group,Community services,,690712,2020,33,true,true
+2020,budget,statement,function,Utility and enterprise services,Waste Services Utility,218360,2020,33,true,true
+2020,budget,statement,function,Utility and enterprise services,Land Enterprise,47380,2020,33,true,true
+2020,budget,statement,function,Utility and enterprise services,Blatchford Renewable Energy Utility,2690,2020,33,true,true
+2020,budget,statement,group,Utility and enterprise services,,268430,2020,33,true,true
+2020,budget,statement,function,,Corporate administration,220075,2020,33,true,true
+2020,budget,statement,function,,General municipal,265258,2020,33,true,true
+2020,budget,statement,function,,Fleet services,43967,2020,33,true,true
+2020,budget,statement,function,,Ed Tel Endowment Fund,4433,2020,33,true,true
+2020,budget,statement,total,,,3197413,2020,33,true,true
+2021,actual,five_year_review,group,Transportation services,,908266,2021,128,false,true
+2021,actual,five_year_review,group,Protective services,,789587,2021,128,false,true
+2021,actual,five_year_review,group,Community services,,623868,2021,128,false,true
+2021,actual,five_year_review,group,Utility and enterprise services,,227839,2021,128,false,true
+2021,actual,five_year_review,group,"Corporate administration, general municipal and other",,505134,2021,128,false,true
+2021,actual,five_year_review,group,Fleet services,,38809,2021,128,false,true
+2021,actual,five_year_review,total,,,3093503,2021,128,false,true
+2021,actual,five_year_review,group,Transportation services,,908266,2022,123,false,true
+2021,actual,five_year_review,group,Community services,,623868,2022,123,false,true
+2021,actual,five_year_review,group,Protective services,,789587,2022,123,false,true
+2021,actual,five_year_review,group,Utility and enterprise services,,227839,2022,123,false,true
+2021,actual,five_year_review,group,"Corporate administration, general municipal and other",,505134,2022,123,false,true
+2021,actual,five_year_review,group,Fleet services,,38809,2022,123,false,true
+2021,actual,five_year_review,total,,,3093503,2022,123,false,true
+2021,actual,five_year_review,group,Transportation services,,908266,2023,157,false,true
+2021,actual,five_year_review,group,Community services,,623868,2023,157,false,true
+2021,actual,five_year_review,group,Protective services,,789587,2023,157,false,true
+2021,actual,five_year_review,group,Utility and enterprise services,,227839,2023,157,false,true
+2021,actual,five_year_review,group,"Corporate administration, general municipal and other",,505134,2023,157,false,true
+2021,actual,five_year_review,group,Fleet services,,38809,2023,157,false,true
+2021,actual,five_year_review,total,,,3093503,2023,157,false,true
+2021,actual,five_year_review,group,Transportation services,,908266,2024,147,false,true
+2021,actual,five_year_review,group,Protective services,,789587,2024,147,false,true
+2021,actual,five_year_review,group,Community services,,623868,2024,147,false,true
+2021,actual,five_year_review,group,Utility and enterprise services,,227839,2024,147,false,true
+2021,actual,five_year_review,group,"Corporate administration, general municipal and other",,505134,2024,147,false,true
+2021,actual,five_year_review,group,Fleet services,,38809,2024,147,false,true
+2021,actual,five_year_review,total,,,3093503,2024,147,false,true
+2021,actual,five_year_review,group,Transportation services,,908266,2025,149,true,true
+2021,actual,five_year_review,group,Protective services,,789587,2025,149,true,true
+2021,actual,five_year_review,group,Community services,,623868,2025,149,true,true
+2021,actual,five_year_review,group,Utility and enterprise services,,227839,2025,149,true,true
+2021,actual,five_year_review,group,"Corporate administration, general municipal and other",,505134,2025,149,true,true
+2021,actual,five_year_review,group,Fleet services,,38809,2025,149,true,true
+2021,actual,five_year_review,total,,,3093503,2025,149,true,true
+2021,actual,statement,function,Transportation services,Bus and light rail transit,473540,2021,64,false,true
+2021,actual,statement,function,Transportation services,Roadway and parking,434726,2021,64,false,true
+2021,actual,statement,group,Transportation services,,908266,2021,64,false,true
+2021,actual,statement,function,Protective services,Police,499947,2021,64,false,true
+2021,actual,statement,function,Protective services,Fire rescue,229504,2021,64,false,true
+2021,actual,statement,function,Protective services,Bylaw enforcement,60136,2021,64,false,true
+2021,actual,statement,group,Protective services,,789587,2021,64,false,true
+2021,actual,statement,function,Community services,Parks and recreation,213398,2021,64,false,true
+2021,actual,statement,function,Community services,Planning and corporate properties,175390,2021,64,false,true
+2021,actual,statement,function,Community services,Public housing,87481,2021,64,false,true
+2021,actual,statement,function,Community services,Public library,57769,2021,64,false,true
+2021,actual,statement,function,Community services,Community and family,52937,2021,64,false,true
+2021,actual,statement,function,Community services,Convention and tourism,36893,2021,64,false,true
+2021,actual,statement,group,Community services,,623868,2021,64,false,true
+2021,actual,statement,function,Utility and enterprise services,Waste Services Utility,202808,2021,64,false,true
+2021,actual,statement,function,Utility and enterprise services,Land Enterprise,23425,2021,64,false,true
+2021,actual,statement,function,Utility and enterprise services,Blatchford Renewable Energy Utility,1606,2021,64,false,true
+2021,actual,statement,group,Utility and enterprise services,,227839,2021,64,false,true
+2021,actual,statement,function,,General municipal,246888,2021,64,false,true
+2021,actual,statement,function,,Corporate administration,254025,2021,64,false,true
+2021,actual,statement,function,,Fleet services,38809,2021,64,false,true
+2021,actual,statement,function,,Ed Tel Endowment Fund,4221,2021,64,false,true
+2021,actual,statement,total,,,3093503,2021,64,false,true
+2021,actual,statement,function,Transportation services,Bus and light rail transit,473540,2022,58,true,true
+2021,actual,statement,function,Transportation services,Roadway and parking,434726,2022,58,true,true
+2021,actual,statement,group,Transportation services,,908266,2022,58,true,true
+2021,actual,statement,function,Protective services,Police,499947,2022,58,true,true
+2021,actual,statement,function,Protective services,Fire rescue,229504,2022,58,true,true
+2021,actual,statement,function,Protective services,Bylaw enforcement,60136,2022,58,true,true
+2021,actual,statement,group,Protective services,,789587,2022,58,true,true
+2021,actual,statement,function,Community services,Parks and recreation,213398,2022,58,true,true
+2021,actual,statement,function,Community services,Planning and corporate properties,175390,2022,58,true,true
+2021,actual,statement,function,Community services,Public housing,87481,2022,58,true,true
+2021,actual,statement,function,Community services,Convention and tourism,36893,2022,58,true,true
+2021,actual,statement,function,Community services,Public library,57769,2022,58,true,true
+2021,actual,statement,function,Community services,Community and family,52937,2022,58,true,true
+2021,actual,statement,group,Community services,,623868,2022,58,true,true
+2021,actual,statement,function,Utility and enterprise services,Waste Services Utility,202808,2022,58,true,true
+2021,actual,statement,function,Utility and enterprise services,Land Enterprise,23425,2022,58,true,true
+2021,actual,statement,function,Utility and enterprise services,Blatchford Renewable Energy Utility,1606,2022,58,true,true
+2021,actual,statement,group,Utility and enterprise services,,227839,2022,58,true,true
+2021,actual,statement,function,,General municipal,246888,2022,58,true,true
+2021,actual,statement,function,,Corporate administration,254025,2022,58,true,true
+2021,actual,statement,function,,Fleet services,38809,2022,58,true,true
+2021,actual,statement,function,,Ed Tel Endowment Fund,4221,2022,58,true,true
+2021,actual,statement,total,,,3093503,2022,58,true,true
+2021,budget,statement,function,Transportation services,Bus and light rail transit,528599,2021,64,true,true
+2021,budget,statement,function,Transportation services,Roadway and parking,446031,2021,64,true,true
+2021,budget,statement,group,Transportation services,,974630,2021,64,true,true
+2021,budget,statement,function,Protective services,Police,511020,2021,64,true,true
+2021,budget,statement,function,Protective services,Fire rescue,231947,2021,64,true,true
+2021,budget,statement,function,Protective services,Bylaw enforcement,64469,2021,64,true,true
+2021,budget,statement,group,Protective services,,807436,2021,64,true,true
+2021,budget,statement,function,Community services,Parks and recreation,218748,2021,64,true,true
+2021,budget,statement,function,Community services,Planning and corporate properties,224762,2021,64,true,true
+2021,budget,statement,function,Community services,Public housing,58525,2021,64,true,true
+2021,budget,statement,function,Community services,Public library,65250,2021,64,true,true
+2021,budget,statement,function,Community services,Community and family,55322,2021,64,true,true
+2021,budget,statement,function,Community services,Convention and tourism,69551,2021,64,true,true
+2021,budget,statement,group,Community services,,692158,2021,64,true,true
+2021,budget,statement,function,Utility and enterprise services,Waste Services Utility,210465,2021,64,true,true
+2021,budget,statement,function,Utility and enterprise services,Land Enterprise,37032,2021,64,true,true
+2021,budget,statement,function,Utility and enterprise services,Blatchford Renewable Energy Utility,2410,2021,64,true,true
+2021,budget,statement,group,Utility and enterprise services,,249907,2021,64,true,true
+2021,budget,statement,function,,General municipal,279815,2021,64,true,true
+2021,budget,statement,function,,Corporate administration,244615,2021,64,true,true
+2021,budget,statement,function,,Fleet services,48466,2021,64,true,true
+2021,budget,statement,function,,Ed Tel Endowment Fund,4491,2021,64,true,true
+2021,budget,statement,total,,,3301518,2021,64,true,true
+2022,actual,five_year_review,group,Transportation services,,1023089,2022,123,false,true
+2022,actual,five_year_review,group,Community services,,797294,2022,123,false,true
+2022,actual,five_year_review,group,Protective services,,794083,2022,123,false,true
+2022,actual,five_year_review,group,Utility and enterprise services,,232523,2022,123,false,true
+2022,actual,five_year_review,group,"Corporate administration, general municipal and other",,555674,2022,123,false,true
+2022,actual,five_year_review,group,Fleet services,,41863,2022,123,false,true
+2022,actual,five_year_review,total,,,3444526,2022,123,false,true
+2022,actual,five_year_review,group,Transportation services,,1028422,2023,157,false,true
+2022,actual,five_year_review,group,Community services,,774897,2023,157,false,true
+2022,actual,five_year_review,group,Protective services,,793781,2023,157,false,true
+2022,actual,five_year_review,group,Utility and enterprise services,,231463,2023,157,false,true
+2022,actual,five_year_review,group,"Corporate administration, general municipal and other",,555345,2023,157,false,true
+2022,actual,five_year_review,group,Fleet services,,42073,2023,157,false,true
+2022,actual,five_year_review,total,,,3425981,2023,157,false,true
+2022,actual,five_year_review,group,Transportation services,,1028422,2024,147,false,true
+2022,actual,five_year_review,group,Protective services,,793781,2024,147,false,true
+2022,actual,five_year_review,group,Community services,,774897,2024,147,false,true
+2022,actual,five_year_review,group,Utility and enterprise services,,231463,2024,147,false,true
+2022,actual,five_year_review,group,"Corporate administration, general municipal and other",,555345,2024,147,false,true
+2022,actual,five_year_review,group,Fleet services,,42073,2024,147,false,true
+2022,actual,five_year_review,total,,,3425981,2024,147,false,true
+2022,actual,five_year_review,group,Transportation services,,1028422,2025,149,true,true
+2022,actual,five_year_review,group,Protective services,,793781,2025,149,true,true
+2022,actual,five_year_review,group,Community services,,774897,2025,149,true,true
+2022,actual,five_year_review,group,Utility and enterprise services,,231463,2025,149,true,true
+2022,actual,five_year_review,group,"Corporate administration, general municipal and other",,555345,2025,149,true,true
+2022,actual,five_year_review,group,Fleet services,,42073,2025,149,true,true
+2022,actual,five_year_review,total,,,3425981,2025,149,true,true
+2022,actual,statement,function,Transportation services,Bus and light rail transit,531064,2022,58,false,true
+2022,actual,statement,function,Transportation services,Roadway and parking,492025,2022,58,false,true
+2022,actual,statement,group,Transportation services,,1023089,2022,58,false,true
+2022,actual,statement,function,Protective services,Police,506507,2022,58,false,true
+2022,actual,statement,function,Protective services,Fire rescue,223461,2022,58,false,true
+2022,actual,statement,function,Protective services,Bylaw enforcement,64115,2022,58,false,true
+2022,actual,statement,group,Protective services,,794083,2022,58,false,true
+2022,actual,statement,function,Community services,Parks and recreation,263215,2022,58,false,true
+2022,actual,statement,function,Community services,Planning and corporate properties,172412,2022,58,false,true
+2022,actual,statement,function,Community services,Public housing,153805,2022,58,false,true
+2022,actual,statement,function,Community services,Convention and tourism,78954,2022,58,false,true
+2022,actual,statement,function,Community services,Public library,65365,2022,58,false,true
+2022,actual,statement,function,Community services,Community and family,63543,2022,58,false,true
+2022,actual,statement,group,Community services,,797294,2022,58,false,true
+2022,actual,statement,function,Utility and enterprise services,Waste Services Utility,202386,2022,58,false,true
+2022,actual,statement,function,Utility and enterprise services,Land Enterprise,28227,2022,58,false,true
+2022,actual,statement,function,Utility and enterprise services,Blatchford Renewable Energy Utility,1910,2022,58,false,true
+2022,actual,statement,group,Utility and enterprise services,,232523,2022,58,false,true
+2022,actual,statement,function,,General municipal,300099,2022,58,false,true
+2022,actual,statement,function,,Corporate administration,251377,2022,58,false,true
+2022,actual,statement,function,,Fleet services,41863,2022,58,false,true
+2022,actual,statement,function,,Ed Tel Endowment Fund,4198,2022,58,false,true
+2022,actual,statement,total,,,3444526,2022,58,false,true
+2022,actual,statement,function,Transportation services,Bus and light rail transit,531064,2023,75,true,true
+2022,actual,statement,function,Transportation services,Roadway and parking,497358,2023,75,true,true
+2022,actual,statement,group,Transportation services,,1028422,2023,75,true,true
+2022,actual,statement,function,Protective services,Police,506205,2023,75,true,true
+2022,actual,statement,function,Protective services,Fire rescue,223461,2023,75,true,true
+2022,actual,statement,function,Protective services,Bylaw enforcement,64115,2023,75,true,true
+2022,actual,statement,group,Protective services,,793781,2023,75,true,true
+2022,actual,statement,function,Community services,Parks and recreation,263215,2023,75,true,true
+2022,actual,statement,function,Community services,Planning and corporate properties,172412,2023,75,true,true
+2022,actual,statement,function,Community services,Convention and tourism,78954,2023,75,true,true
+2022,actual,statement,function,Community services,Public library,65240,2023,75,true,true
+2022,actual,statement,function,Community services,Community and family,42618,2023,75,true,true
+2022,actual,statement,function,Community services,Public housing,152458,2023,75,true,true
+2022,actual,statement,group,Community services,,774897,2023,75,true,true
+2022,actual,statement,function,Utility and enterprise services,Waste Services Utility,202275,2023,75,true,true
+2022,actual,statement,function,Utility and enterprise services,Land Enterprise,28227,2023,75,true,true
+2022,actual,statement,function,Utility and enterprise services,Blatchford Renewable Energy Utility,961,2023,75,true,true
+2022,actual,statement,group,Utility and enterprise services,,231463,2023,75,true,true
+2022,actual,statement,function,,General municipal,299770,2023,75,true,true
+2022,actual,statement,function,,Corporate administration,251377,2023,75,true,true
+2022,actual,statement,function,,Fleet services,42073,2023,75,true,true
+2022,actual,statement,function,,Ed Tel Endowment Fund,4198,2023,75,true,true
+2022,actual,statement,total,,,3425981,2023,75,true,true
+2022,budget,statement,function,Transportation services,Bus and light rail transit,539133,2022,58,true,true
+2022,budget,statement,function,Transportation services,Roadway and parking,469108,2022,58,true,true
+2022,budget,statement,group,Transportation services,,1008241,2022,58,true,true
+2022,budget,statement,function,Protective services,Police,512889,2022,58,true,true
+2022,budget,statement,function,Protective services,Fire rescue,227151,2022,58,true,true
+2022,budget,statement,function,Protective services,Bylaw enforcement,63283,2022,58,true,true
+2022,budget,statement,group,Protective services,,803323,2022,58,true,true
+2022,budget,statement,function,Community services,Parks and recreation,235263,2022,58,true,true
+2022,budget,statement,function,Community services,Planning and corporate properties,212936,2022,58,true,true
+2022,budget,statement,function,Community services,Public housing,68999,2022,58,true,true
+2022,budget,statement,function,Community services,Convention and tourism,67041,2022,58,true,true
+2022,budget,statement,function,Community services,Public library,65616,2022,58,true,true
+2022,budget,statement,function,Community services,Community and family,68079,2022,58,true,true
+2022,budget,statement,group,Community services,,717934,2022,58,true,true
+2022,budget,statement,function,Utility and enterprise services,Waste Services Utility,207426,2022,58,true,true
+2022,budget,statement,function,Utility and enterprise services,Land Enterprise,51573,2022,58,true,true
+2022,budget,statement,function,Utility and enterprise services,Blatchford Renewable Energy Utility,2305,2022,58,true,true
+2022,budget,statement,group,Utility and enterprise services,,261304,2022,58,true,true
+2022,budget,statement,function,,General municipal,336585,2022,58,true,true
+2022,budget,statement,function,,Corporate administration,251243,2022,58,true,true
+2022,budget,statement,function,,Fleet services,31089,2022,58,true,true
+2022,budget,statement,function,,Ed Tel Endowment Fund,4546,2022,58,true,true
+2022,budget,statement,total,,,3414265,2022,58,true,true
+2023,actual,five_year_review,group,Transportation services,,1038686,2023,157,false,true
+2023,actual,five_year_review,group,Community services,,803888,2023,157,false,true
+2023,actual,five_year_review,group,Protective services,,846059,2023,157,false,true
+2023,actual,five_year_review,group,Utility and enterprise services,,279137,2023,157,false,true
+2023,actual,five_year_review,group,"Corporate administration, general municipal and other",,649074,2023,157,false,true
+2023,actual,five_year_review,group,Fleet services,,41897,2023,157,false,true
+2023,actual,five_year_review,total,,,3658741,2023,157,false,true
+2023,actual,five_year_review,group,Transportation services,,1038686,2024,147,false,true
+2023,actual,five_year_review,group,Protective services,,846059,2024,147,false,true
+2023,actual,five_year_review,group,Community services,,803888,2024,147,false,true
+2023,actual,five_year_review,group,Utility and enterprise services,,279137,2024,147,false,true
+2023,actual,five_year_review,group,"Corporate administration, general municipal and other",,649074,2024,147,false,true
+2023,actual,five_year_review,group,Fleet services,,41897,2024,147,false,true
+2023,actual,five_year_review,total,,,3658741,2024,147,false,true
+2023,actual,five_year_review,group,Transportation services,,1038686,2025,149,true,true
+2023,actual,five_year_review,group,Protective services,,846059,2025,149,true,true
+2023,actual,five_year_review,group,Community services,,803888,2025,149,true,true
+2023,actual,five_year_review,group,Utility and enterprise services,,279137,2025,149,true,true
+2023,actual,five_year_review,group,"Corporate administration, general municipal and other",,649074,2025,149,true,true
+2023,actual,five_year_review,group,Fleet services,,41897,2025,149,true,true
+2023,actual,five_year_review,total,,,3658741,2025,149,true,true
+2023,actual,statement,function,Transportation services,Bus and light rail transit,518190,2023,75,false,true
+2023,actual,statement,function,Transportation services,Roadway and parking,520496,2023,75,false,true
+2023,actual,statement,group,Transportation services,,1038686,2023,75,false,true
+2023,actual,statement,function,Protective services,Police,531467,2023,75,false,true
+2023,actual,statement,function,Protective services,Fire rescue,241975,2023,75,false,true
+2023,actual,statement,function,Protective services,Bylaw enforcement,72617,2023,75,false,true
+2023,actual,statement,group,Protective services,,846059,2023,75,false,true
+2023,actual,statement,function,Community services,Parks and recreation,304184,2023,75,false,true
+2023,actual,statement,function,Community services,Planning and corporate properties,181780,2023,75,false,true
+2023,actual,statement,function,Community services,Convention and tourism,100030,2023,75,false,true
+2023,actual,statement,function,Community services,Public library,68463,2023,75,false,true
+2023,actual,statement,function,Community services,Community and family,61201,2023,75,false,true
+2023,actual,statement,function,Community services,Public housing,88230,2023,75,false,true
+2023,actual,statement,group,Community services,,803888,2023,75,false,true
+2023,actual,statement,function,Utility and enterprise services,Waste Services Utility,213570,2023,75,false,true
+2023,actual,statement,function,Utility and enterprise services,Land Enterprise,63434,2023,75,false,true
+2023,actual,statement,function,Utility and enterprise services,Blatchford Renewable Energy Utility,2133,2023,75,false,true
+2023,actual,statement,group,Utility and enterprise services,,279137,2023,75,false,true
+2023,actual,statement,function,,General municipal,395491,2023,75,false,true
+2023,actual,statement,function,,Corporate administration,249185,2023,75,false,true
+2023,actual,statement,function,,Fleet services,41897,2023,75,false,true
+2023,actual,statement,function,,Ed Tel Endowment Fund,4398,2023,75,false,true
+2023,actual,statement,total,,,3658741,2023,75,false,true
+2023,actual,statement,function,Transportation services,Bus and light rail transit,518190,2024,64,true,true
+2023,actual,statement,function,Transportation services,Roadway and parking,520496,2024,64,true,true
+2023,actual,statement,group,Transportation services,,1038686,2024,64,true,true
+2023,actual,statement,function,Protective services,Police,531467,2024,64,true,true
+2023,actual,statement,function,Protective services,Fire rescue,241975,2024,64,true,true
+2023,actual,statement,function,Protective services,Bylaw enforcement,72617,2024,64,true,true
+2023,actual,statement,group,Protective services,,846059,2024,64,true,true
+2023,actual,statement,function,Community services,Parks and recreation,304184,2024,64,true,true
+2023,actual,statement,function,Community services,Planning and corporate properties,181780,2024,64,true,true
+2023,actual,statement,function,Community services,Convention and tourism,100030,2024,64,true,true
+2023,actual,statement,function,Community services,Community and family,61201,2024,64,true,true
+2023,actual,statement,function,Community services,Public library,68463,2024,64,true,true
+2023,actual,statement,function,Community services,Public housing,88230,2024,64,true,true
+2023,actual,statement,group,Community services,,803888,2024,64,true,true
+2023,actual,statement,function,Utility and enterprise services,Waste Services Utility,213570,2024,64,true,true
+2023,actual,statement,function,Utility and enterprise services,Land Enterprise,63434,2024,64,true,true
+2023,actual,statement,function,Utility and enterprise services,Blatchford Renewable Energy Utility,2133,2024,64,true,true
+2023,actual,statement,group,Utility and enterprise services,,279137,2024,64,true,true
+2023,actual,statement,function,,General municipal,395491,2024,64,true,true
+2023,actual,statement,function,,Corporate administration,249185,2024,64,true,true
+2023,actual,statement,function,,Fleet services,41897,2024,64,true,true
+2023,actual,statement,function,,Ed Tel Endowment Fund,4398,2024,64,true,true
+2023,actual,statement,total,,,3658741,2024,64,true,true
+2023,budget,statement,function,Transportation services,Bus and light rail transit,536604,2023,75,true,true
+2023,budget,statement,function,Transportation services,Roadway and parking,524095,2023,75,true,true
+2023,budget,statement,group,Transportation services,,1060699,2023,75,true,true
+2023,budget,statement,function,Protective services,Police,523715,2023,75,true,true
+2023,budget,statement,function,Protective services,Fire rescue,224607,2023,75,true,true
+2023,budget,statement,function,Protective services,Bylaw enforcement,77774,2023,75,true,true
+2023,budget,statement,group,Protective services,,826096,2023,75,true,true
+2023,budget,statement,function,Community services,Parks and recreation,260106,2023,75,true,true
+2023,budget,statement,function,Community services,Planning and corporate properties,215666,2023,75,true,true
+2023,budget,statement,function,Community services,Convention and tourism,74266,2023,75,true,true
+2023,budget,statement,function,Community services,Public library,68712,2023,75,true,true
+2023,budget,statement,function,Community services,Community and family,68837,2023,75,true,true
+2023,budget,statement,function,Community services,Public housing,107723,2023,75,true,true
+2023,budget,statement,group,Community services,,795310,2023,75,true,true
+2023,budget,statement,function,Utility and enterprise services,Waste Services Utility,219521,2023,75,true,true
+2023,budget,statement,function,Utility and enterprise services,Land Enterprise,73873,2023,75,true,true
+2023,budget,statement,function,Utility and enterprise services,Blatchford Renewable Energy Utility,3071,2023,75,true,true
+2023,budget,statement,group,Utility and enterprise services,,296465,2023,75,true,true
+2023,budget,statement,function,,General municipal,345759,2023,75,true,true
+2023,budget,statement,function,,Corporate administration,255065,2023,75,true,true
+2023,budget,statement,function,,Fleet services,38360,2023,75,true,true
+2023,budget,statement,function,,Ed Tel Endowment Fund,4657,2023,75,true,true
+2023,budget,statement,total,,,3622411,2023,75,true,true
+2024,actual,five_year_review,group,Transportation services,,1113995,2024,147,false,true
+2024,actual,five_year_review,group,Protective services,,909246,2024,147,false,true
+2024,actual,five_year_review,group,Community services,,839792,2024,147,false,true
+2024,actual,five_year_review,group,Utility and enterprise services,,270485,2024,147,false,true
+2024,actual,five_year_review,group,"Corporate administration, general municipal and other",,643077,2024,147,false,true
+2024,actual,five_year_review,group,Fleet services,,43227,2024,147,false,true
+2024,actual,five_year_review,total,,,3819822,2024,147,false,true
+2024,actual,five_year_review,group,Transportation services,,1113995,2025,149,true,true
+2024,actual,five_year_review,group,Protective services,,909246,2025,149,true,true
+2024,actual,five_year_review,group,Community services,,839792,2025,149,true,true
+2024,actual,five_year_review,group,Utility and enterprise services,,270485,2025,149,true,true
+2024,actual,five_year_review,group,"Corporate administration, general municipal and other",,643077,2025,149,true,true
+2024,actual,five_year_review,group,Fleet services,,43227,2025,149,true,true
+2024,actual,five_year_review,total,,,3819822,2025,149,true,true
+2024,actual,statement,function,Transportation services,Bus and light rail transit,623513,2024,64,false,true
+2024,actual,statement,function,Transportation services,Roadway and parking,490482,2024,64,false,true
+2024,actual,statement,group,Transportation services,,1113995,2024,64,false,true
+2024,actual,statement,function,Protective services,Police,587580,2024,64,false,true
+2024,actual,statement,function,Protective services,Fire rescue,239633,2024,64,false,true
+2024,actual,statement,function,Protective services,Bylaw enforcement,82033,2024,64,false,true
+2024,actual,statement,group,Protective services,,909246,2024,64,false,true
+2024,actual,statement,function,Community services,Parks and recreation,342819,2024,64,false,true
+2024,actual,statement,function,Community services,Planning and corporate properties,171579,2024,64,false,true
+2024,actual,statement,function,Community services,Convention and tourism,98381,2024,64,false,true
+2024,actual,statement,function,Community services,Community and family,73090,2024,64,false,true
+2024,actual,statement,function,Community services,Public library,72034,2024,64,false,true
+2024,actual,statement,function,Community services,Public housing,81889,2024,64,false,true
+2024,actual,statement,group,Community services,,839792,2024,64,false,true
+2024,actual,statement,function,Utility and enterprise services,Waste Services Utility,236861,2024,64,false,true
+2024,actual,statement,function,Utility and enterprise services,Land Enterprise,30388,2024,64,false,true
+2024,actual,statement,function,Utility and enterprise services,Blatchford Renewable Energy Utility,3236,2024,64,false,true
+2024,actual,statement,group,Utility and enterprise services,,270485,2024,64,false,true
+2024,actual,statement,function,,General municipal,372114,2024,64,false,true
+2024,actual,statement,function,,Corporate administration,266713,2024,64,false,true
+2024,actual,statement,function,,Fleet services,43227,2024,64,false,true
+2024,actual,statement,function,,Ed Tel Endowment Fund,4250,2024,64,false,true
+2024,actual,statement,total,,,3819822,2024,64,false,true
+2024,actual,statement,function,Transportation services,Bus and light rail transit,623513,2025,64,true,true
+2024,actual,statement,function,Transportation services,Roadway and parking,490482,2025,64,true,true
+2024,actual,statement,group,Transportation services,,1113995,2025,64,true,true
+2024,actual,statement,function,Protective services,Police,587580,2025,64,true,true
+2024,actual,statement,function,Protective services,Fire rescue,239633,2025,64,true,true
+2024,actual,statement,function,Protective services,Bylaw enforcement,82033,2025,64,true,true
+2024,actual,statement,group,Protective services,,909246,2025,64,true,true
+2024,actual,statement,function,Community services,Parks and recreation,342819,2025,64,true,true
+2024,actual,statement,function,Community services,Planning and corporate properties,171579,2025,64,true,true
+2024,actual,statement,function,Community services,Convention and tourism,98381,2025,64,true,true
+2024,actual,statement,function,Community services,Community and family,73090,2025,64,true,true
+2024,actual,statement,function,Community services,Public library,72034,2025,64,true,true
+2024,actual,statement,function,Community services,Public housing,81889,2025,64,true,true
+2024,actual,statement,group,Community services,,839792,2025,64,true,true
+2024,actual,statement,function,Utility and enterprise services,Waste Services Utility,236861,2025,64,true,true
+2024,actual,statement,function,Utility and enterprise services,Land Enterprise,30388,2025,64,true,true
+2024,actual,statement,function,Utility and enterprise services,Renewable energy systems utility,3236,2025,64,true,true
+2024,actual,statement,group,Utility and enterprise services,,270485,2025,64,true,true
+2024,actual,statement,function,,General municipal,372114,2025,64,true,true
+2024,actual,statement,function,,Corporate administration,266713,2025,64,true,true
+2024,actual,statement,function,,Fleet services,43227,2025,64,true,true
+2024,actual,statement,function,,Ed Tel Endowment Fund,4250,2025,64,true,true
+2024,actual,statement,total,,,3819822,2025,64,true,true
+2024,budget,statement,function,Transportation services,Bus and light rail transit,575824,2024,64,true,true
+2024,budget,statement,function,Transportation services,Roadway and parking,577939,2024,64,true,true
+2024,budget,statement,group,Transportation services,,1153763,2024,64,true,true
+2024,budget,statement,function,Protective services,Police,580527,2024,64,true,true
+2024,budget,statement,function,Protective services,Fire rescue,226647,2024,64,true,true
+2024,budget,statement,function,Protective services,Bylaw enforcement,82847,2024,64,true,true
+2024,budget,statement,group,Protective services,,890021,2024,64,true,true
+2024,budget,statement,function,Community services,Parks and recreation,276477,2024,64,true,true
+2024,budget,statement,function,Community services,Planning and corporate properties,241211,2024,64,true,true
+2024,budget,statement,function,Community services,Convention and tourism,96410,2024,64,true,true
+2024,budget,statement,function,Community services,Community and family,77008,2024,64,true,true
+2024,budget,statement,function,Community services,Public library,71826,2024,64,true,true
+2024,budget,statement,function,Community services,Public housing,119099,2024,64,true,true
+2024,budget,statement,group,Community services,,882031,2024,64,true,true
+2024,budget,statement,function,Utility and enterprise services,Waste Services Utility,228282,2024,64,true,true
+2024,budget,statement,function,Utility and enterprise services,Land Enterprise,52033,2024,64,true,true
+2024,budget,statement,function,Utility and enterprise services,Blatchford Renewable Energy Utility,3520,2024,64,true,true
+2024,budget,statement,group,Utility and enterprise services,,283835,2024,64,true,true
+2024,budget,statement,function,,General municipal,371969,2024,64,true,true
+2024,budget,statement,function,,Corporate administration,253235,2024,64,true,true
+2024,budget,statement,function,,Fleet services,31927,2024,64,true,true
+2024,budget,statement,function,,Ed Tel Endowment Fund,4703,2024,64,true,true
+2024,budget,statement,total,,,3871484,2024,64,true,true
+2025,actual,five_year_review,group,Transportation services,,1158917,2025,149,true,true
+2025,actual,five_year_review,group,Protective services,,983905,2025,149,true,true
+2025,actual,five_year_review,group,Community services,,901209,2025,149,true,true
+2025,actual,five_year_review,group,Utility and enterprise services,,292075,2025,149,true,true
+2025,actual,five_year_review,group,"Corporate administration, general municipal and other",,660880,2025,149,true,true
+2025,actual,five_year_review,group,Fleet services,,46952,2025,149,true,true
+2025,actual,five_year_review,total,,,4043938,2025,149,true,true
+2025,actual,statement,function,Transportation services,Bus and light rail transit,644344,2025,64,true,true
+2025,actual,statement,function,Transportation services,Roadway and parking,514573,2025,64,true,true
+2025,actual,statement,group,Transportation services,,1158917,2025,64,true,true
+2025,actual,statement,function,Protective services,Police,631478,2025,64,true,true
+2025,actual,statement,function,Protective services,Fire rescue,271167,2025,64,true,true
+2025,actual,statement,function,Protective services,Bylaw enforcement,81260,2025,64,true,true
+2025,actual,statement,group,Protective services,,983905,2025,64,true,true
+2025,actual,statement,function,Community services,Parks and recreation,366499,2025,64,true,true
+2025,actual,statement,function,Community services,Planning and corporate properties,190232,2025,64,true,true
+2025,actual,statement,function,Community services,Convention and tourism,101338,2025,64,true,true
+2025,actual,statement,function,Community services,Community and family,80035,2025,64,true,true
+2025,actual,statement,function,Community services,Public library,73711,2025,64,true,true
+2025,actual,statement,function,Community services,Public housing,89394,2025,64,true,true
+2025,actual,statement,group,Community services,,901209,2025,64,true,true
+2025,actual,statement,function,Utility and enterprise services,Waste Services Utility,237186,2025,64,true,true
+2025,actual,statement,function,Utility and enterprise services,Land Enterprise,50017,2025,64,true,true
+2025,actual,statement,function,Utility and enterprise services,Renewable energy systems utility,4872,2025,64,true,true
+2025,actual,statement,group,Utility and enterprise services,,292075,2025,64,true,true
+2025,actual,statement,function,,General municipal,365703,2025,64,true,true
+2025,actual,statement,function,,Corporate administration,289982,2025,64,true,true
+2025,actual,statement,function,,Fleet services,46952,2025,64,true,true
+2025,actual,statement,function,,Ed Tel Endowment Fund,5195,2025,64,true,true
+2025,actual,statement,total,,,4043938,2025,64,true,true
+2025,budget,statement,function,Transportation services,Bus and light rail transit,619009,2025,64,true,true
+2025,budget,statement,function,Transportation services,Roadway and parking,600508,2025,64,true,true
+2025,budget,statement,group,Transportation services,,1219517,2025,64,true,true
+2025,budget,statement,function,Protective services,Police,615081,2025,64,true,true
+2025,budget,statement,function,Protective services,Fire rescue,259314,2025,64,true,true
+2025,budget,statement,function,Protective services,Bylaw enforcement,84193,2025,64,true,true
+2025,budget,statement,group,Protective services,,958588,2025,64,true,true
+2025,budget,statement,function,Community services,Parks and recreation,293939,2025,64,true,true
+2025,budget,statement,function,Community services,Planning and corporate properties,237135,2025,64,true,true
+2025,budget,statement,function,Community services,Convention and tourism,102377,2025,64,true,true
+2025,budget,statement,function,Community services,Community and family,79950,2025,64,true,true
+2025,budget,statement,function,Community services,Public library,73923,2025,64,true,true
+2025,budget,statement,function,Community services,Public housing,124992,2025,64,true,true
+2025,budget,statement,group,Community services,,912316,2025,64,true,true
+2025,budget,statement,function,Utility and enterprise services,Waste Services Utility,233103,2025,64,true,true
+2025,budget,statement,function,Utility and enterprise services,Land Enterprise,46978,2025,64,true,true
+2025,budget,statement,function,Utility and enterprise services,Renewable energy systems utility,3912,2025,64,true,true
+2025,budget,statement,group,Utility and enterprise services,,283993,2025,64,true,true
+2025,budget,statement,function,,General municipal,434478,2025,64,true,true
+2025,budget,statement,function,,Corporate administration,274885,2025,64,true,true
+2025,budget,statement,function,,Fleet services,33883,2025,64,true,true
+2025,budget,statement,function,,Ed Tel Endowment Fund,4744,2025,64,true,true
+2025,budget,statement,total,,,4122404,2025,64,true,true
