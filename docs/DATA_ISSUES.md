@@ -23,3 +23,6 @@ unsent as a sub-item of a closed parent and go invisible. Status must be one of
 
 | Date found | Source / dataset | Defect | Evidence | What it breaks here | Status |
 |------------|------------------|--------|----------|---------------------|--------|
+| 2026-12-23 | `da9s-v9j8` | 2019 has no `Community Revitalization Levies` expense rows, though the revenue dataset has $34,105,184 for that department in 2019. In 2018 and 2020 its expenses equal its revenues to the dollar, so about $34M is probably missing. | Group by department, fund `Enterprise/CRL`, 2018–2020, in both datasets | The 2019 Enterprise/CRL and all-funds expense totals look understated. Tax Supported is not affected. | NOT SENT |
+| 2026-12-23 | `da9s-v9j8` | 2025 books the whole Neighbourhood Renewal branch ($174,386,000) to `Alley Renewal`; 2023, 2024 and 2026 split the same total three ways. First found by `edmonton-tax-viz` (2026-09-08). | Rows with branch `Neighbourhood Renewal`, 2023–2026 | A program or category series shows neighbourhood renewal vanishing in 2025. The branch total is right. | NOT SENT |
+| 2026-12-23 | `da9s-v9j8` | Two 2022 rows in Corporate Expenditures and Revenues have no branch, program or category (−$1,250,000 and −$5,322,944). | Rows with a blank `branch` | $6.6M of negative expense can't be assigned to a category. | NOT SENT |

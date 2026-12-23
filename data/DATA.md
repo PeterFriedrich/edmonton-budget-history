@@ -17,14 +17,26 @@ while the guard stays green.
 
 ## Sources
 
-Source plan (2026-12-15). Nothing downloaded yet; fill in vintage fields on first pull.
+Source plan (2026-12-15). The approved operating budget is downloaded; the rest is read from documents.
 
 ### Approved operating budget (open data)
 - **Publisher / URL:** City of Edmonton, data.edmonton.ca
 - **Dataset id:** `da9s-v9j8` (expenses), `m84q-ghmu` (revenues)
-- **Coverage:** budget years 2017–2026; expenses have 702–755 rows per year (checked 2026-12-15 via `$group=budget_year`).
-- **Columns:** budget_year, fund_type, department, branch, program, category, account_type, budget
-- **Quirks:** approved budget only, reportedly a single snapshot (unverified), so no in-year change and no actuals. Department names follow the current structure; check whether the 2020 reorganization was restated across years.
+- **Download:** `python src/download_budget.py` writes `data/raw/operating_budget_{expenses,revenues}.csv` and `operating_budget_manifest.json` (row count, dollar total and vintage per dataset). It refuses to write unless every budget year matches the server's rows and dollars. `data/raw/` is not committed.
+- **Vintage held:** retrieved 2026-12-23 (UTC); publisher rows updated 2026-12-08; the description says "Budget is as of Nov 30, 2026".
+- **Coverage:** budget years 2017–2026. Expenses 7,292 rows (702–755 a year), revenues 1,416 rows (134–158 a year).
+- **Columns:** budget_year, fund_type, department, branch, program, category, account_type, budget (whole dollars)
+- **Quirks:**
+  - **The current year moves after approval.** `edmonton-tax-viz` recorded the FY2026 tax-supported expense total as $4,044,711,032 on 2026-09-05 and $4,045,178,891 on 2026-09-15; this pull has $4,047,091,409. FY2025 was $3,855,881,010 in all of them. So the current year includes in-year adjustments. Whether earlier years are the budget as first adopted or as last adjusted is **unknown**; the year-end reports should settle it.
+  - **Names are not restated across years.** Each year keeps the structure of its own time. Only 7 of 20 departments, 19 of 124 branches and 7 of 590 programs appear in all ten years (after treating "&" and "and" as equal). The largest breaks are 2017→2018 (21 of 151 programs carry over) and 2025→2026 (61 of 155; 37 of 55 branches). A series grouped by raw name shows renames as cuts.
+  - **"&" became "and" in 2022** in department names and many others, so exact matching breaks there even where nothing changed.
+  - **`category` is the type of expense** (Personnel, External Services), not a service. For corporate branches it repeats the program name.
+  - **Amounts are net of internal recoveries**, which are negative rows (81–99 negative expense rows a year). Sums don't double-count, but a branch total isn't its gross spending.
+  - **Tax-supported expenses and revenues balance** to within $24,000 every year. Utilities and Enterprise/CRL don't have to.
+  - **Repeated keys are real rows**, nearly all Police: 339 expense rows and 67 revenue rows share every label with another row. Sum them; never de-duplicate.
+  - **All-funds totals aren't comparable from 2017 to 2018**: 2017 includes $250M of Drainage Utility expenses, and 2018 onward has none. Use the Tax Supported fund for a long series.
+  - Publisher defects are in `docs/DATA_ISSUES.md`.
+  - The old `/api/views/<id>/rows.csv` export is retired; use `/resource/<id>.csv`.
 - Capital budget open data covers only 2015 (`pdmi-3qjb`, `r993-376i`; unverified).
 
 ### Actual spending: audited annual reports
