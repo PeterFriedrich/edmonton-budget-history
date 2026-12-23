@@ -17,7 +17,7 @@ while the guard stays green.
 
 ## Sources
 
-Source plan (2026-12-15). The approved operating budget is downloaded; the rest is read from documents.
+Source plan (2026-12-15). The approved operating budget is downloaded; spending by function is extracted from the annual reports; the year-end reports are not extracted yet.
 
 ### Approved operating budget (open data)
 - **Publisher / URL:** City of Edmonton, data.edmonton.ca
@@ -45,9 +45,25 @@ Source plan (2026-12-15). The approved operating budget is downloaded; the rest 
 - **Held (2026-12-15):** 2007, 2009, 2013–2025. **Not found:** 2008, 2010–2012 (not in the Wayback index of edmonton.ca's public files; no further search yet). Prior-year comparatives and multi-year reviews in neighbouring reports may fill some of these gaps.
 - **Quirks:** 2007 has a "Consolidated Statement of Financial Activities", not a "Statement of Operations" (the older reporting format), so check comparability before joining it to later years. 2013's file is named "2014-COE-Annual-Report-2013…", but its cover says 2013. From 2019 the report is titled "Financial Annual Report". The City Auditor's separate "Annual Report" (2015–2019) is a different document and was not ingested.
 
+#### Extracted table: `data/extracted/annual_report_expenses.csv`
+- **Build:** `python src/extract_annual_actuals.py` (needs the private text). It writes nothing unless every column adds up to its printed subtotals and total, and the two tables in each report agree. The CSV is committed; the report text is not.
+- **Vintage:** the 2009 and 2013–2025 reports, extracted 2026-12-23 from `civic-docs-index-data` at commit 53de0a1.
+- **Coverage:** actual spending by function for 2008–2009 and 2012–2025; broad groups only for 2005–2007 and 2010–2011. The statement's consolidated budget is included for 2009 and 2013–2025. It is not the same basis as the approved tax-supported budget above.
+- **Columns:** `fiscal_year`, `measure` (`budget`, `actual`), `table` (`statement` is audited except its budget column; `five_year_review` is marked unaudited), `level` (`function`, `group`, `total`), `group`, `function`, `amount_thousands`, `report_year`, `page` (PDF page), `latest`, `includes_amortization`.
+- **How to use it:** pick one `table` and `latest = true`. In `statement`, sum the `function` rows; `group` and `total` are printed subtotals, so adding levels together double-counts. A function with a blank `group` is printed outside the four service groups. A blank cell in a report has no row here.
+- **Restatements:** a year appears once per report that prints it. `latest` marks the newest report's whole column, never single rows, so totals stay whole.
+- **Breaks in the series:**
+  - **2005–2007 leave out amortization** ($277.3M in 2008) and are marked `includes_amortization = false`. Don't join them to later years.
+  - **Tax appeals and allowances left expenses in the 2016 report**, which nets them from tax revenue instead (its Note 17 shows the 2015 amount, $12.7M). The five-year review takes them out back to 2012; 2005–2011 were not restated for it. So the newest function detail for 2012, 2013 and 2014 is higher than the newest total by exactly that line: $8.1M, $10.9M and $7.6M.
+  - **2009 was raised by $3.3M** in the 2013 report's review (community services −$2.4M, corporate and other +$5.7M). The reason is unknown, and the newer figure has no function detail.
+  - **2022 was restated for asset retirement obligations (PS 3280)**: total −$18.5M (Note 1t of the 2023 report). The largest change by function is Community and family, −$20.9M. 2021 and earlier were not restated.
+  - **2015 was also reshuffled in the 2016 report**: public housing +$7.2M, parks and recreation +$3.6M, planning +$0.9M, fire rescue −$1.6M. "Pension adjustments and other" was replaced by the Ed Tel Endowment Fund. In the 2015 report, $6.6M of 2014 spending had moved from public housing to planning.
+  - **Fleet services left the utility group in 2015.** The review shows it separately from 2011. **Waste management** was outside the utility group until 2008.
+- **Labels** have extraction damage repaired and capitals evened out; different wordings are kept apart ("Drainage Services" and "Drainage Utility"). Joining them is T-3.
+
 ### Budget vs actual by department: year-end operating reports (eSCRIBE)
 - One per year, 2016–2025. **The tables are in the attachments, not the cover reports:** 18788 (2016), 13992 (2017), 8992 (2018), 4191 (2019), 84632 (2020), 136571 (2021), 178634 (2022), 215334 (2023), 252517 (2024), 291514 (2025). The owner downloads them by hand and civic-docs-index ingests them (`text/<id>.txt`); eSCRIBE returns 403 to this box.
-- **Held (2026-12-23):** 18788 and 13992, both with budget and actual by department and branch in $000s; cover reports 18785, 13991, 8991, 4190, 84631.
+- **Held (2026-12-23):** all ten attachments, and cover reports 18785, 13991, 8991, 4190, 84631. 18788 and 13992 were checked here and have budget and actual by department and branch in $000s.
 - **2017 matches the open data where the scope is the same.** Citizen Services and City Operations have the same revenue and expense budgets in 13992 and `da9s-v9j8`/`m84q-ghmu`, to the nearest $1,000. Citywide, the open data's tax-supported revenue budget is $37.1M higher ($2,666.7M against $2,629.6M). The gap is $34.0M in Boards & Commissions, $2.85M in Capital Project Financing and $0.2M in Urban Form; the reason is not yet known. The report calls its column the "approved budget" and doesn't say whether it includes in-year adjustments.
 - **Quirks:** results are preliminary and unaudited, and not on the annual report's public sector accounting basis. Expenses are net of internal recoveries (stated in 18788). In 18788 some row labels are extracted away from their figures (reported by civic-docs-index for page 2), so check department sums against the printed totals.
 - Later batches: Capital Financial Updates (Dec 31 2019–2025) and Spring/Fall Supplemental Operating/Capital Budget Adjustments.
