@@ -28,6 +28,8 @@ PAGES = {
 }
 # Reports before the 2008 restatement left amortization out of expenses.
 FIRST_YEAR_WITH_AMORTIZATION = 2008
+# The 2009 budget came before that change and holds only $57.0M of it (2009 report, PDF p. 27).
+BUDGETS_WITHOUT_FULL_AMORTIZATION = {2009}
 
 COLUMNS = ["fiscal_year", "measure", "table", "level", "group", "function",
            "amount_thousands", "report_year", "page", "latest", "includes_amortization"]
@@ -227,7 +229,8 @@ def extract(text_dir: Path, pages: dict = PAGES) -> list:
                         "fiscal_year": fiscal_year, "measure": measure, "table": table,
                         "level": level, "group": group, "function": function,
                         "amount_thousands": amount, "report_year": year, "page": page,
-                        "includes_amortization": fiscal_year >= FIRST_YEAR_WITH_AMORTIZATION})
+                        "includes_amortization": fiscal_year >= FIRST_YEAR_WITH_AMORTIZATION
+                        and not (measure == "budget" and fiscal_year in BUDGETS_WITHOUT_FULL_AMORTIZATION)})
         log.info("%d report: both tables add up and agree", year)
 
     # Whole columns, not single rows: mixing reports would break the totals.

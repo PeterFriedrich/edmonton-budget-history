@@ -29,7 +29,7 @@ the lines that pass.
 - [ ] **T-3. Category crosswalk across years.** Department, branch and program names change over time and the open data doesn't restate them (`data/DATA.md`); the largest breaks are 2017→2018 and 2025→2026. Map them to stable categories and record each unmapped or ambiguous line, with no silent drops.
 - [ ] **T-4. Per-year uncertainty note.** For each year, record which sources exist, whether budget and actual reconcile, and what is missing or estimated.
 - [ ] **T-6. Published output table for edmonton-tax-viz.** Publish one tidy table (roughly budget by year and category) with a fixed schema and a recorded data vintage. Consumers read it at a tag or commit with a checksum, never from master, so a change here can't turn tax-viz's CI red. Why: tax-viz already references all four Socrata IDs this project uses, so it can reuse the derived table instead of deriving it again. Fix the shape once T-1 to T-3 show what the data supports, then follow the template's publish-and-pin convention when it lands. Done when a tagged release carries the table, its schema doc, a checksum and a schema test.
-- [ ] **T-5. Second document batch.** Capital Financial Updates and Spring/Fall supplemental adjustments, after T-2 shows what the first batch lacks.
+- [ ] **T-5. Second document batch.** Capital Financial Updates and Spring/Fall supplemental adjustments, after T-2 shows what the first batch lacks. The annual reports already give each year's total supplemental adjustment and carry-forward for 2020–2025 (pages in `data/DATA.md`), so start there.
 
 ### Waiting on the owner
 

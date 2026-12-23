@@ -87,30 +87,30 @@ fiscal_year,measure,table,level,group,function,amount_thousands,report_year,page
 2009,actual,statement,function,,Tax appeals and allowances,22120,2009,39,true,true
 2009,actual,statement,function,,Pension adjustments and other,7410,2009,39,true,true
 2009,actual,statement,total,,,1870896,2009,39,true,true
-2009,budget,statement,function,Protective services,Police,249466,2009,39,true,true
-2009,budget,statement,function,Protective services,Bylaw enforcement,16268,2009,39,true,true
-2009,budget,statement,function,Protective services,Emergency response,149656,2009,39,true,true
-2009,budget,statement,group,Protective services,,415390,2009,39,true,true
-2009,budget,statement,function,Transportation services,Bus and light rail transit,265013,2009,39,true,true
-2009,budget,statement,function,Transportation services,Roadway and parking,157783,2009,39,true,true
-2009,budget,statement,group,Transportation services,,422796,2009,39,true,true
-2009,budget,statement,function,Community services,Parks and recreation,117459,2009,39,true,true
-2009,budget,statement,function,Community services,Community and family,44387,2009,39,true,true
-2009,budget,statement,function,Community services,Edmonton Public Library Board,39905,2009,39,true,true
-2009,budget,statement,function,Community services,Planning,30718,2009,39,true,true
-2009,budget,statement,function,Community services,Convention and tourism,30592,2009,39,true,true
-2009,budget,statement,function,Community services,Public housing,49951,2009,39,true,true
-2009,budget,statement,group,Community services,,313012,2009,39,true,true
-2009,budget,statement,function,Utility and enterprise services,Drainage Services,96590,2009,39,true,true
-2009,budget,statement,function,Utility and enterprise services,Waste management,113424,2009,39,true,true
-2009,budget,statement,function,Utility and enterprise services,Fleet services,46549,2009,39,true,true
-2009,budget,statement,function,Utility and enterprise services,Land,27262,2009,39,true,true
-2009,budget,statement,group,Utility and enterprise services,,283825,2009,39,true,true
-2009,budget,statement,function,,Corporate administration,149433,2009,39,true,true
-2009,budget,statement,function,,General municipal,98929,2009,39,true,true
-2009,budget,statement,function,,Tax appeals and allowances,20588,2009,39,true,true
-2009,budget,statement,function,,Pension adjustments and other,706,2009,39,true,true
-2009,budget,statement,total,,,1704679,2009,39,true,true
+2009,budget,statement,function,Protective services,Police,249466,2009,39,true,false
+2009,budget,statement,function,Protective services,Bylaw enforcement,16268,2009,39,true,false
+2009,budget,statement,function,Protective services,Emergency response,149656,2009,39,true,false
+2009,budget,statement,group,Protective services,,415390,2009,39,true,false
+2009,budget,statement,function,Transportation services,Bus and light rail transit,265013,2009,39,true,false
+2009,budget,statement,function,Transportation services,Roadway and parking,157783,2009,39,true,false
+2009,budget,statement,group,Transportation services,,422796,2009,39,true,false
+2009,budget,statement,function,Community services,Parks and recreation,117459,2009,39,true,false
+2009,budget,statement,function,Community services,Community and family,44387,2009,39,true,false
+2009,budget,statement,function,Community services,Edmonton Public Library Board,39905,2009,39,true,false
+2009,budget,statement,function,Community services,Planning,30718,2009,39,true,false
+2009,budget,statement,function,Community services,Convention and tourism,30592,2009,39,true,false
+2009,budget,statement,function,Community services,Public housing,49951,2009,39,true,false
+2009,budget,statement,group,Community services,,313012,2009,39,true,false
+2009,budget,statement,function,Utility and enterprise services,Drainage Services,96590,2009,39,true,false
+2009,budget,statement,function,Utility and enterprise services,Waste management,113424,2009,39,true,false
+2009,budget,statement,function,Utility and enterprise services,Fleet services,46549,2009,39,true,false
+2009,budget,statement,function,Utility and enterprise services,Land,27262,2009,39,true,false
+2009,budget,statement,group,Utility and enterprise services,,283825,2009,39,true,false
+2009,budget,statement,function,,Corporate administration,149433,2009,39,true,false
+2009,budget,statement,function,,General municipal,98929,2009,39,true,false
+2009,budget,statement,function,,Tax appeals and allowances,20588,2009,39,true,false
+2009,budget,statement,function,,Pension adjustments and other,706,2009,39,true,false
+2009,budget,statement,total,,,1704679,2009,39,true,false
 2010,actual,five_year_review,group,Transportation services,,624577,2013,86,false,true
 2010,actual,five_year_review,group,Protective services,,475772,2013,86,false,true
 2010,actual,five_year_review,group,Community services,,337774,2013,86,false,true

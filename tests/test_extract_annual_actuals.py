@@ -101,8 +101,8 @@ def test_overlapping_reports_keep_both_and_mark_the_newer(tmp_path):
               for r in records if r["function"] == "Police" and r["measure"] == "actual"}
     assert police == {(2010, 2010): (1100, True), (2009, 2010): (1200, True),
                       (2009, 2009): (1100, False), (2008, 2009): (1200, True)}
-    assert {r["fiscal_year"]: r["includes_amortization"] for r in records} == {
-        2005: False, 2006: False, 2007: False, 2008: True, 2009: True, 2010: True}
+    assert {(r["fiscal_year"], r["measure"]) for r in records if not r["includes_amortization"]} == {
+        (2005, "actual"), (2006, "actual"), (2007, "actual"), (2009, "budget")}
 
 
 def test_blank_cell_with_two_possible_columns_is_refused():
@@ -141,7 +141,8 @@ def test_every_year_has_actuals(rows):
     totals = [r for r in latest if r["level"] == "total"]
     assert sorted(r["fiscal_year"] for r in totals if r["table"] == "five_year_review") == list(range(2005, 2026))
     assert sorted(r["fiscal_year"] for r in totals if r["table"] == "statement") == [2008, 2009, *range(2012, 2026)]
-    assert {r["fiscal_year"] for r in rows if r["includes_amortization"] == "false"} == {2005, 2006, 2007}
+    assert {(r["fiscal_year"], r["measure"]) for r in rows if r["includes_amortization"] == "false"} == {
+        (2005, "actual"), (2006, "actual"), (2007, "actual"), (2009, "budget")}
 
 
 def test_latest_is_the_newest_report_for_the_whole_column(rows):
