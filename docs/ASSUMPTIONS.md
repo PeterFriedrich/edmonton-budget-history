@@ -44,3 +44,4 @@ by header name, and any table with a `Status` column is part of the index.
 
 | ID | Assumption | Status | If wrong (rough size) | Evidence and test |
 |----|------------|--------|-----------------------|-------------------|
+| A-1 | The 2018 report counts Development Services' transfer from reserve as lower expense, not as revenue, which sets the derived 2018 actual for the Quarters levy. Both readings give the same net position. | UNVERIFIED | $0.9M on both revenue and expense of one branch | `data/DATA.md` (year-end table, Derived rows) |

@@ -226,7 +226,7 @@ def parse_page(page: str, covid: bool, where: str) -> tuple:
             elif not re.fullmatch(r"\(?[\d,]+\.\d\)?", line):
                 raise ExtractionError(f"{where}: stray figures {line!r}")
         else:
-            if re.search(r"\d{2,},?\d{3}", line):
+            if re.search(r"\d,\d{3}", line):
                 raise ExtractionError(f"{where}: unread figures in {line!r}")
             loose.append(line)
 
@@ -381,9 +381,7 @@ def assemble(blocks: list, year: int) -> list:
         add_up(before_police, [subtotal, programs], year)
         add_up(total, [before_police, police], year)
     else:
-        parts = [subtotal, programs, *departments[departments.index(next(
-            d for d in departments if d["label"] == QUARTERS)):]] if any(
-            d["label"] == QUARTERS for d in departments) else [subtotal, programs]
+        parts = [subtotal, programs, *(d for d in departments if d["label"] == QUARTERS)]
         add_up(total, parts, year, needs_fill(parts))
     out.append(("total", "", "", total))
     return out
