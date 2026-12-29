@@ -17,7 +17,7 @@ while the guard stays green.
 
 ## Sources
 
-Source plan (2026-12-15). The approved operating budget is downloaded; spending by function is extracted from the annual reports; the year-end reports are not extracted yet.
+Source plan (2026-12-15). The approved operating budget is downloaded; spending by function is extracted from the annual reports, and budget against actual by department from the year-end reports.
 
 ### Approved operating budget (open data)
 - **Publisher / URL:** City of Edmonton, data.edmonton.ca
@@ -27,7 +27,7 @@ Source plan (2026-12-15). The approved operating budget is downloaded; spending 
 - **Coverage:** budget years 2017–2026. Expenses 7,292 rows (702–755 a year), revenues 1,416 rows (134–158 a year).
 - **Columns:** budget_year, fund_type, department, branch, program, category, account_type, budget (whole dollars)
 - **Quirks:**
-  - **The current year moves after approval.** `edmonton-tax-viz` recorded the FY2026 tax-supported expense total as $4,044,711,032 on 2026-09-05 and $4,045,178,891 on 2026-09-15; this pull has $4,047,091,409. FY2025 was $3,855,881,010 in all of them. So the current year includes in-year adjustments. Whether earlier years are the budget as first adopted or as last adjusted is **unknown**; the year-end reports should settle it.
+  - **The current year moves after approval.** `edmonton-tax-viz` recorded the FY2026 tax-supported expense total as $4,044,711,032 on 2026-09-05 and $4,045,178,891 on 2026-09-15; this pull has $4,047,091,409. FY2025 was $3,855,881,010 in all of them. So the current year includes in-year adjustments. **Earlier years look like the last adjusted budget:** for 2020–2022 the open data equals the year-end reports' COVID-19 adjusted column, not the original one. The other years' reports print one budget column, so they can't show the difference.
   - **Names are not restated across years.** Each year keeps the structure of its own time. Only 7 of 20 departments, 19 of 124 branches and 7 of 590 programs appear in all ten years (after treating "&" and "and" as equal). The largest breaks are 2017→2018 (21 of 151 programs carry over) and 2025→2026 (61 of 155; 37 of 55 branches). A series grouped by raw name shows renames as cuts.
   - **"&" became "and" in 2022** in department names and many others, so exact matching breaks there even where nothing changed.
   - **`category` is the type of expense** (Personnel, External Services), not a service. For corporate branches it repeats the program name.
@@ -65,7 +65,32 @@ Source plan (2026-12-15). The approved operating budget is downloaded; spending 
 
 ### Budget vs actual by department: year-end operating reports (eSCRIBE)
 - One per year, 2016–2025. **The tables are in the attachments, not the cover reports:** 18788 (2016), 13992 (2017), 8992 (2018), 4191 (2019), 84632 (2020), 136571 (2021), 178634 (2022), 215334 (2023), 252517 (2024), 291514 (2025). The owner downloads them by hand and civic-docs-index ingests them (`text/<id>.txt`); eSCRIBE returns 403 to this box.
-- **Held (2026-12-23):** all ten attachments, and cover reports 18785, 13991, 8991, 4190, 84631. 18788 and 13992 were checked here and have budget and actual by department and branch in $000s.
-- **2017 matches the open data where the scope is the same.** Citizen Services and City Operations have the same revenue and expense budgets in 13992 and `da9s-v9j8`/`m84q-ghmu`, to the nearest $1,000. Citywide, the open data's tax-supported revenue budget is $37.1M higher ($2,666.7M against $2,629.6M). The gap is $34.0M in Boards & Commissions, $2.85M in Capital Project Financing and $0.2M in Urban Form; the reason is not yet known. The report calls its column the "approved budget" and doesn't say whether it includes in-year adjustments.
-- **Quirks:** results are preliminary and unaudited, and not on the annual report's public sector accounting basis. Expenses are net of internal recoveries (stated in 18788). In 18788 some row labels are extracted away from their figures (reported by civic-docs-index for page 2), so check department sums against the printed totals.
+- **Held (2026-12-23):** all ten attachments, and cover reports 18785, 13991, 8991, 4190, 84631.
+- **Quirks:** results are preliminary and unaudited, and not on the annual report's public sector accounting basis. Expenses are net of internal recoveries (stated in 18788). Many row labels are extracted away from their figures in every report but 2017 and 2018.
+
+#### Extracted table: `data/extracted/year_end_operating.csv`
+- **Build:** `python src/extract_year_end.py` (needs the private text). It writes nothing unless every row matches its printed variance and every branch, department and total adds up, apart from the 2022 exception below. The CSV is committed; the report text is not.
+- **Vintage:** the ten attachments above, extracted 2026-12-29 from `civic-docs-index-data` at commit d099b90. Coverage: tax-supported operations, 2016–2025, in $000s.
+- **Columns:** `fiscal_year`, `level` (`branch`, `department`, `total`), `department`, `branch`, `line`, `budget`, `covid19_adjustment` and `adjusted_budget` (2020–2022 only, blank in other years), `actual`, `basis` (`printed`, `derived`), `document_id`, `page` (PDF page).
+- **How to use it:** pick one `level`; each covers the whole budget. Offices without branches (Police, Boards and Authorities) appear at both levels. For 2020–2022 compare `actual` with `adjusted_budget`.
+- **Lines:** `net_position` = `revenue` + `recoveries` − `expense` − `net_transfer_to_reserve`, at every level. Only `net_position` adds up directly from branch to department. **Exception:** in 2022, Community Services and the Office of the City Manager each differ from their branches by $1,000K in `budget` and `covid19_adjustment`, in opposite directions, because of a report error (`docs/DATA_ISSUES.md`); `adjusted_budget` and `actual` add up. Printed totals take `recoveries` (Fleet and Facility Services, 2016–2017) off expense and count reserve transfers as expense or revenue, depending on the year.
+- **Labels** printed apart from their figures were placed by their position in the PDF, except 2022, where positions couldn't be read. Branch budgets then matched the open data for 2017–2025. Labels are as printed; joining them across years is T-3.
+- **Derived rows:** the Quarters levy has no printed revenue or expense in 2016, 2018 and 2019, so they are what's left of the total, and must agree with its printed net position. The 2018 and 2019 budgets match the open data; the 2018 actual is less certain (`docs/ASSUMPTIONS.md` A-1).
+- **Breaks in the series:**
+  - **Boards and Authorities** has $88.2M and $86.4M of budgeted revenue in 2023 and 2025, but $9.8M in 2024 and $3.3M–$16.4M before. Expense moves with it, so compare the net position. The reason wasn't looked up.
+  - **2024 has a budgeted surplus of $16.1M**, though the budget should balance. The open data has $16.1M more expense in Enterprise Commons ($19.4M against $3.3M), which accounts for it.
+  - **Fire Rescue Services** is in Citizen Services to 2021, the Office of the City Manager in 2022–2024 and Community Services in 2025.
+- **Budget against the open data, 2017–2025.** Compared by branch, with renamed branches joined by hand and boards added together, 726 of 795 expense and revenue figures agree within $3K. These don't (open data minus report, in $M, expense / revenue where they differ; the reasons are unknown unless given):
+
+  | Branch | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
+  |---|---|---|---|---|---|---|---|---|---|
+  | Boards and Authorities | 34.9 | 39.9 | 50.5 | 53.4 | 54.7 | 55.7 | 8.1 | 88.7 | 8.8 |
+  | Capital Project Financing | 2.9 | 2.9 | 4.4 | 4.7 | 3.6 | 5.1 / 3.9 | 0 | 10.7 | 10.7 |
+  | Police Services | −0.9 | −0.9 | −1.3 | −1.3 | 0 | −1.3 | 0 | −1.1 | −1.1 |
+  | Development Services | 0.2 | 0 | 0 | 0 | 0.3 | 0 | 1.0 | 2.4 | 11.2 |
+  | Corporate Expenses | 0 | 0 | 0 | 0 | 0 | 5.3 / 0 | 0 | 0 | 0 |
+  | No branch given | 0 | 0 | 0 | 0 | 0 | −6.6 / 0 | 0 | 0 | 0 |
+  | Enterprise Commons | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16.1 / 0 | 0 |
+
+  Nearly all of them are the same on both sides, so the net position hardly moves. Development Services leaves out transfers from reserve, which the open data counts as revenue ($1.6M in 2017, $15.0M in 2020). Six expense figures that differ by $3K–$8K are left out of the table.
 - Later batches: Capital Financial Updates (Dec 31 2019–2025) and Spring/Fall Supplemental Operating/Capital Budget Adjustments.

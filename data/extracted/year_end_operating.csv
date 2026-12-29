@@ -1,0 +1,1778 @@
+fiscal_year,level,department,branch,line,budget,covid19_adjustment,adjusted_budget,actual,basis,document_id,page
+2016,branch,Citizen Services,Community and Recreation Facilities,revenue,66355,,,64929,printed,18788,1
+2016,branch,Citizen Services,Community and Recreation Facilities,expense,112574,,,118650,printed,18788,1
+2016,branch,Citizen Services,Community and Recreation Facilities,net_position,-46219,,,-53721,printed,18788,1
+2016,branch,Citizen Services,Community Standards,revenue,4232,,,4135,printed,18788,1
+2016,branch,Citizen Services,Community Standards,expense,27409,,,27030,printed,18788,1
+2016,branch,Citizen Services,Community Standards,net_position,-23177,,,-22895,printed,18788,1
+2016,branch,Citizen Services,Community Inclusion and Investment,revenue,27401,,,28421,printed,18788,1
+2016,branch,Citizen Services,Community Inclusion and Investment,expense,57831,,,54913,printed,18788,1
+2016,branch,Citizen Services,Community Inclusion and Investment,net_position,-30430,,,-26492,printed,18788,1
+2016,branch,Citizen Services,Fire Rescue Services,revenue,2227,,,12432,printed,18788,1
+2016,branch,Citizen Services,Fire Rescue Services,expense,206910,,,210962,printed,18788,1
+2016,branch,Citizen Services,Fire Rescue Services,net_position,-204683,,,-198530,printed,18788,1
+2016,branch,Citizen Services,Integrated Strategic Development,revenue,0,,,0,printed,18788,1
+2016,branch,Citizen Services,Integrated Strategic Development,expense,5699,,,4706,printed,18788,1
+2016,branch,Citizen Services,Integrated Strategic Development,net_position,-5699,,,-4706,printed,18788,1
+2016,branch,Citizen Services,Neighbourhoods,revenue,451,,,395,printed,18788,1
+2016,branch,Citizen Services,Neighbourhoods,expense,13464,,,12876,printed,18788,1
+2016,branch,Citizen Services,Neighbourhoods,net_position,-13013,,,-12481,printed,18788,1
+2016,department,Citizen Services,,revenue,100666,,,110312,printed,18788,1
+2016,department,Citizen Services,,expense,423887,,,429137,printed,18788,1
+2016,department,Citizen Services,,net_position,-323221,,,-318825,printed,18788,1
+2016,branch,City Operations,Edmonton Transit,revenue,136179,,,133014,printed,18788,2
+2016,branch,City Operations,Edmonton Transit,expense,351789,,,345684,printed,18788,2
+2016,branch,City Operations,Edmonton Transit,net_position,-215610,,,-212670,printed,18788,2
+2016,branch,City Operations,Fleet and Facility Services,revenue,13076,,,12214,printed,18788,2
+2016,branch,City Operations,Fleet and Facility Services,recoveries,187565,,,184026,printed,18788,2
+2016,branch,City Operations,Fleet and Facility Services,expense,259950,,,248214,printed,18788,2
+2016,branch,City Operations,Fleet and Facility Services,net_position,-59309,,,-51974,printed,18788,2
+2016,branch,City Operations,Parks and Road Services,revenue,43329,,,48635,printed,18788,2
+2016,branch,City Operations,Parks and Road Services,expense,176561,,,180033,printed,18788,2
+2016,branch,City Operations,Parks and Road Services,net_position,-133232,,,-131398,printed,18788,2
+2016,branch,City Operations,Snow and Ice Control,revenue,13,,,43,printed,18788,2
+2016,branch,City Operations,Snow and Ice Control,expense,62633,,,36679,printed,18788,2
+2016,branch,City Operations,Snow and Ice Control,net_position,-62620,,,-36636,printed,18788,2
+2016,branch,City Operations,41 Avenue/Queen Elizabeth Highway 2 Interchange,revenue,21305,,,2798,printed,18788,2
+2016,branch,City Operations,41 Avenue/Queen Elizabeth Highway 2 Interchange,expense,21305,,,2798,printed,18788,2
+2016,branch,City Operations,41 Avenue/Queen Elizabeth Highway 2 Interchange,net_position,0,,,0,printed,18788,2
+2016,department,City Operations,,revenue,213902,,,196704,printed,18788,2
+2016,department,City Operations,,expense,684673,,,629382,printed,18788,2
+2016,department,City Operations,,net_position,-470771,,,-432678,printed,18788,2
+2016,branch,Communications and Engagement,Corporate Communications,revenue,0,,,66,printed,18788,2
+2016,branch,Communications and Engagement,Corporate Communications,expense,11719,,,10322,printed,18788,2
+2016,branch,Communications and Engagement,Corporate Communications,net_position,-11719,,,-10256,printed,18788,2
+2016,branch,Communications and Engagement,Customer Information Services,revenue,0,,,0,printed,18788,2
+2016,branch,Communications and Engagement,Customer Information Services,expense,18794,,,18156,printed,18788,2
+2016,branch,Communications and Engagement,Customer Information Services,net_position,-18794,,,-18156,printed,18788,2
+2016,department,Communications and Engagement,,revenue,0,,,66,printed,18788,2
+2016,department,Communications and Engagement,,expense,30513,,,28478,printed,18788,2
+2016,department,Communications and Engagement,,net_position,-30513,,,-28412,printed,18788,2
+2016,branch,Financial and Corporate Services,Assessment and Taxation,revenue,0,,,17,printed,18788,3
+2016,branch,Financial and Corporate Services,Assessment and Taxation,expense,21687,,,21402,printed,18788,3
+2016,branch,Financial and Corporate Services,Assessment and Taxation,net_position,-21687,,,-21385,printed,18788,3
+2016,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,revenue,322,,,1694,printed,18788,3
+2016,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,expense,12366,,,14000,printed,18788,3
+2016,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,net_position,-12044,,,-12306,printed,18788,3
+2016,branch,Financial and Corporate Services,Financial Services,revenue,1282,,,1820,printed,18788,3
+2016,branch,Financial and Corporate Services,Financial Services,expense,9525,,,9032,printed,18788,3
+2016,branch,Financial and Corporate Services,Financial Services,net_position,-8243,,,-7212,printed,18788,3
+2016,branch,Financial and Corporate Services,Financial Strategies and Budget,revenue,0,,,11,printed,18788,3
+2016,branch,Financial and Corporate Services,Financial Strategies and Budget,expense,13170,,,13047,printed,18788,3
+2016,branch,Financial and Corporate Services,Financial Strategies and Budget,net_position,-13170,,,-13036,printed,18788,3
+2016,branch,Financial and Corporate Services,Human Resources,revenue,0,,,50,printed,18788,3
+2016,branch,Financial and Corporate Services,Human Resources,expense,15367,,,14740,printed,18788,3
+2016,branch,Financial and Corporate Services,Human Resources,net_position,-15367,,,-14690,printed,18788,3
+2016,branch,Financial and Corporate Services,Information Technology,revenue,107,,,6,printed,18788,3
+2016,branch,Financial and Corporate Services,Information Technology,expense,41315,,,39974,printed,18788,3
+2016,branch,Financial and Corporate Services,Information Technology,net_position,-41208,,,-39968,printed,18788,3
+2016,branch,Financial and Corporate Services,Law,revenue,0,,,6,printed,18788,3
+2016,branch,Financial and Corporate Services,Law,expense,10931,,,10682,printed,18788,3
+2016,branch,Financial and Corporate Services,Law,net_position,-10931,,,-10676,printed,18788,3
+2016,branch,Financial and Corporate Services,Open City and Innovation,revenue,0,,,0,printed,18788,3
+2016,branch,Financial and Corporate Services,Open City and Innovation,expense,2862,,,2615,printed,18788,3
+2016,branch,Financial and Corporate Services,Open City and Innovation,net_position,-2862,,,-2615,printed,18788,3
+2016,department,Financial and Corporate Services,,revenue,1711,,,3604,printed,18788,3
+2016,department,Financial and Corporate Services,,expense,127223,,,125492,printed,18788,3
+2016,department,Financial and Corporate Services,,net_position,-125512,,,-121888,printed,18788,3
+2016,branch,Integrated Infrastructure Services,Facility and Landscape Infrastructure,revenue,11,,,84,printed,18788,4
+2016,branch,Integrated Infrastructure Services,Facility and Landscape Infrastructure,expense,14723,,,14636,printed,18788,4
+2016,branch,Integrated Infrastructure Services,Facility and Landscape Infrastructure,net_position,-14712,,,-14552,printed,18788,4
+2016,branch,Integrated Infrastructure Services,LRT Design & Construction,revenue,1330,,,1699,printed,18788,4
+2016,branch,Integrated Infrastructure Services,LRT Design & Construction,expense,2235,,,2426,printed,18788,4
+2016,branch,Integrated Infrastructure Services,LRT Design & Construction,net_position,-905,,,-727,printed,18788,4
+2016,branch,Integrated Infrastructure Services,Transportation Infrastructure,revenue,421,,,302,printed,18788,4
+2016,branch,Integrated Infrastructure Services,Transportation Infrastructure,expense,3837,,,3120,printed,18788,4
+2016,branch,Integrated Infrastructure Services,Transportation Infrastructure,net_position,-3416,,,-2818,printed,18788,4
+2016,department,Integrated Infrastructure Services,,revenue,1762,,,2085,printed,18788,4
+2016,department,Integrated Infrastructure Services,,expense,20795,,,20182,printed,18788,4
+2016,department,Integrated Infrastructure Services,,net_position,-19033,,,-18097,printed,18788,4
+2016,branch,Sustainable Development,Development Services,revenue,72931,,,62129,printed,18788,4
+2016,branch,Sustainable Development,Development Services,expense,74083,,,68057,printed,18788,4
+2016,branch,Sustainable Development,Development Services,net_transfer_to_reserve,-1152,,,-5928,printed,18788,4
+2016,branch,Sustainable Development,Development Services,net_position,0,,,0,printed,18788,4
+2016,branch,Sustainable Development,Economic & Environmental Services,revenue,4191,,,1935,printed,18788,4
+2016,branch,Sustainable Development,Economic & Environmental Services,expense,16615,,,11573,printed,18788,4
+2016,branch,Sustainable Development,Economic & Environmental Services,net_position,-12424,,,-9638,printed,18788,4
+2016,branch,Sustainable Development,"Real Estate, Housing & Economic Sustainability",revenue,35483,,,15797,printed,18788,4
+2016,branch,Sustainable Development,"Real Estate, Housing & Economic Sustainability",expense,69448,,,48156,printed,18788,4
+2016,branch,Sustainable Development,"Real Estate, Housing & Economic Sustainability",net_position,-33965,,,-32359,printed,18788,4
+2016,branch,Sustainable Development,City Planning,revenue,10699,,,10481,printed,18788,4
+2016,branch,Sustainable Development,City Planning,expense,41020,,,39183,printed,18788,4
+2016,branch,Sustainable Development,City Planning,net_position,-30321,,,-28702,printed,18788,4
+2016,department,Sustainable Development,,revenue,124456,,,96270,printed,18788,4
+2016,department,Sustainable Development,,expense,201166,,,166969,printed,18788,4
+2016,department,Sustainable Development,,net_position,-76710,,,-70699,printed,18788,4
+2016,branch,Mayor and Councillors Offices,Mayor and Councillors Offices,revenue,0,,,16,printed,18788,4
+2016,branch,Mayor and Councillors Offices,Mayor and Councillors Offices,expense,6089,,,5326,printed,18788,4
+2016,branch,Mayor and Councillors Offices,Mayor and Councillors Offices,net_position,-6089,,,-5310,printed,18788,4
+2016,department,Mayor and Councillors Offices,,revenue,0,,,16,printed,18788,4
+2016,department,Mayor and Councillors Offices,,expense,6089,,,5326,printed,18788,4
+2016,department,Mayor and Councillors Offices,,net_position,-6089,,,-5310,printed,18788,4
+2016,branch,Office of the City Auditor,Office of the City Auditor,revenue,0,,,0,printed,18788,4
+2016,branch,Office of the City Auditor,Office of the City Auditor,expense,2543,,,2331,printed,18788,4
+2016,branch,Office of the City Auditor,Office of the City Auditor,net_position,-2543,,,-2331,printed,18788,4
+2016,department,Office of the City Auditor,,revenue,0,,,0,printed,18788,4
+2016,department,Office of the City Auditor,,expense,2543,,,2331,printed,18788,4
+2016,department,Office of the City Auditor,,net_position,-2543,,,-2331,printed,18788,4
+2016,branch,Office of the City Manager,City Manager,revenue,0,,,11,printed,18788,5
+2016,branch,Office of the City Manager,City Manager,expense,5115,,,4066,printed,18788,5
+2016,branch,Office of the City Manager,City Manager,net_position,-5115,,,-4055,printed,18788,5
+2016,branch,Office of the City Manager,Intergovernmental and External Affairs,revenue,0,,,0,printed,18788,5
+2016,branch,Office of the City Manager,Intergovernmental and External Affairs,expense,1304,,,1198,printed,18788,5
+2016,branch,Office of the City Manager,Intergovernmental and External Affairs,net_position,-1304,,,-1198,printed,18788,5
+2016,branch,Office of the City Manager,Office of the City Clerk,revenue,733,,,835,printed,18788,5
+2016,branch,Office of the City Manager,Office of the City Clerk,expense,11912,,,11415,printed,18788,5
+2016,branch,Office of the City Manager,Office of the City Clerk,net_position,-11179,,,-10580,printed,18788,5
+2016,department,Office of the City Manager,,revenue,733,,,846,printed,18788,5
+2016,department,Office of the City Manager,,expense,18331,,,16679,printed,18788,5
+2016,department,Office of the City Manager,,net_position,-17598,,,-15833,printed,18788,5
+2016,branch,Boards and Authorities,Boards and Authorities,revenue,3271,,,2691,printed,18788,5
+2016,branch,Boards and Authorities,Boards and Authorities,expense,106567,,,105082,printed,18788,5
+2016,branch,Boards and Authorities,Boards and Authorities,net_position,-103296,,,-102391,printed,18788,5
+2016,department,Boards and Authorities,,revenue,3271,,,2691,printed,18788,5
+2016,department,Boards and Authorities,,expense,106567,,,105082,printed,18788,5
+2016,department,Boards and Authorities,,net_position,-103296,,,-102391,printed,18788,5
+2016,branch,Police Services,Police Services,revenue,91184,,,88254,printed,18788,5
+2016,branch,Police Services,Police Services,expense,398498,,,398598,printed,18788,5
+2016,branch,Police Services,Police Services,net_position,-307314,,,-310344,printed,18788,5
+2016,department,Police Services,,revenue,91184,,,88254,printed,18788,5
+2016,department,Police Services,,expense,398498,,,398598,printed,18788,5
+2016,department,Police Services,,net_position,-307314,,,-310344,printed,18788,5
+2016,branch,Corporate Programs,Capital Project Financing,revenue,142090,,,160081,printed,18788,6
+2016,branch,Corporate Programs,Capital Project Financing,expense,293464,,,311499,printed,18788,6
+2016,branch,Corporate Programs,Capital Project Financing,net_position,-151374,,,-151418,printed,18788,6
+2016,branch,Corporate Programs,Corporate Expenses,revenue,1763,,,1545,printed,18788,6
+2016,branch,Corporate Programs,Corporate Expenses,expense,25725,,,18609,printed,18788,6
+2016,branch,Corporate Programs,Corporate Expenses,net_position,-23962,,,-17064,printed,18788,6
+2016,branch,Corporate Programs,Corporate Revenues,revenue,360332,,,360430,printed,18788,6
+2016,branch,Corporate Programs,Corporate Revenues,expense,1125,,,1125,printed,18788,6
+2016,branch,Corporate Programs,Corporate Revenues,net_position,359207,,,359305,printed,18788,6
+2016,branch,Corporate Programs,Taxation Expense,revenue,4200,,,6064,printed,18788,6
+2016,branch,Corporate Programs,Taxation Expense,expense,10456,,,10649,printed,18788,6
+2016,branch,Corporate Programs,Taxation Expense,net_position,-6256,,,-4585,printed,18788,6
+2016,branch,Corporate Programs,Taxation Revenues,revenue,1425977,,,1425972,printed,18788,6
+2016,branch,Corporate Programs,Taxation Revenues,expense,0,,,97,printed,18788,6
+2016,branch,Corporate Programs,Taxation Revenues,net_position,1425977,,,1425875,printed,18788,6
+2016,branch,Corporate Programs,Traffic Safety and Automated Enforcement,revenue,55100,,,51835,printed,18788,6
+2016,branch,Corporate Programs,Traffic Safety and Automated Enforcement,net_transfer_to_reserve,55100,,,51835,printed,18788,6
+2016,branch,Corporate Programs,Traffic Safety and Automated Enforcement,net_position,0,,,0,printed,18788,6
+2016,branch,Corporate Programs,Neighbourhood Renewal Program,revenue,0,,,0,printed,18788,6
+2016,branch,Corporate Programs,Neighbourhood Renewal Program,expense,112606,,,112606,printed,18788,6
+2016,branch,Corporate Programs,Neighbourhood Renewal Program,net_position,-112606,,,-112606,printed,18788,6
+2016,branch,Corporate Programs,Valley Line LRT,revenue,0,,,0,printed,18788,6
+2016,branch,Corporate Programs,Valley Line LRT,expense,8244,,,8244,printed,18788,6
+2016,branch,Corporate Programs,Valley Line LRT,net_position,-8244,,,-8244,printed,18788,6
+2016,department,Corporate Programs,,revenue,1989462,,,2005927,printed,18788,6
+2016,department,Corporate Programs,,expense,506720,,,514664,printed,18788,6
+2016,department,Corporate Programs,,net_position,1482742,,,1491263,printed,18788,6
+2016,branch,Quarters Community Revitalization Levy,Quarters Community Revitalization Levy,revenue,5093,,,4068,derived,18788,6
+2016,branch,Quarters Community Revitalization Levy,Quarters Community Revitalization Levy,expense,5235,,,4210,derived,18788,6
+2016,branch,Quarters Community Revitalization Levy,Quarters Community Revitalization Levy,net_position,-142,,,-142,printed,18788,6
+2016,department,Quarters Community Revitalization Levy,,revenue,5093,,,4068,derived,18788,6
+2016,department,Quarters Community Revitalization Levy,,expense,5235,,,4210,derived,18788,6
+2016,department,Quarters Community Revitalization Levy,,net_position,-142,,,-142,printed,18788,6
+2016,total,,,revenue,2532240,,,2510843,printed,18788,6
+2016,total,,,expense,2532240,,,2446530,printed,18788,6
+2016,total,,,net_position,0,,,64313,printed,18788,6
+2017,branch,Citizen Services,Community and Recreation Facilities,revenue,70437,,,68619,printed,13992,74
+2017,branch,Citizen Services,Community and Recreation Facilities,expense,123620,,,122872,printed,13992,74
+2017,branch,Citizen Services,Community and Recreation Facilities,net_position,-53183,,,-54253,printed,13992,74
+2017,branch,Citizen Services,Community Inclusion and Investment,revenue,28512,,,29109,printed,13992,74
+2017,branch,Citizen Services,Community Inclusion and Investment,expense,55948,,,53785,printed,13992,74
+2017,branch,Citizen Services,Community Inclusion and Investment,net_position,-27436,,,-24676,printed,13992,74
+2017,branch,Citizen Services,Community Standards and Neighbourhoods,revenue,4732,,,4319,printed,13992,74
+2017,branch,Citizen Services,Community Standards and Neighbourhoods,expense,35582,,,35478,printed,13992,74
+2017,branch,Citizen Services,Community Standards and Neighbourhoods,net_position,-30850,,,-31159,printed,13992,74
+2017,branch,Citizen Services,Fire Rescue Services,revenue,2409,,,3075,printed,13992,74
+2017,branch,Citizen Services,Fire Rescue Services,expense,212042,,,206196,printed,13992,74
+2017,branch,Citizen Services,Fire Rescue Services,net_position,-209633,,,-203121,printed,13992,74
+2017,branch,Citizen Services,Integrated Strategic Development,revenue,176,,,147,printed,13992,74
+2017,branch,Citizen Services,Integrated Strategic Development,expense,6590,,,6203,printed,13992,74
+2017,branch,Citizen Services,Integrated Strategic Development,net_position,-6414,,,-6056,printed,13992,74
+2017,department,Citizen Services,,revenue,106266,,,105269,printed,13992,74
+2017,department,Citizen Services,,expense,433782,,,424534,printed,13992,74
+2017,department,Citizen Services,,net_position,-327516,,,-319265,printed,13992,74
+2017,branch,City Operations,Business Performance and Customer Experience,revenue,0,,,0,printed,13992,75
+2017,branch,City Operations,Business Performance and Customer Experience,expense,2116,,,2560,printed,13992,75
+2017,branch,City Operations,Business Performance and Customer Experience,net_position,-2116,,,-2560,printed,13992,75
+2017,branch,City Operations,Edmonton Transit,revenue,138288,,,133290,printed,13992,75
+2017,branch,City Operations,Edmonton Transit,expense,357877,,,357167,printed,13992,75
+2017,branch,City Operations,Edmonton Transit,net_position,-219589,,,-223877,printed,13992,75
+2017,branch,City Operations,Fleet and Facility Services,revenue,15288,,,14348,printed,13992,75
+2017,branch,City Operations,Fleet and Facility Services,recoveries,191197,,,188844,printed,13992,75
+2017,branch,City Operations,Fleet and Facility Services,expense,267449,,,262206,printed,13992,75
+2017,branch,City Operations,Fleet and Facility Services,net_position,-60964,,,-59014,printed,13992,75
+2017,branch,City Operations,Parks and Road Services,revenue,46059,,,45166,printed,13992,75
+2017,branch,City Operations,Parks and Road Services,expense,181148,,,175086,printed,13992,75
+2017,branch,City Operations,Parks and Road Services,net_position,-135089,,,-129920,printed,13992,75
+2017,branch,City Operations,Snow and Ice Control,revenue,13,,,36,printed,13992,75
+2017,branch,City Operations,Snow and Ice Control,expense,63709,,,53852,printed,13992,75
+2017,branch,City Operations,Snow and Ice Control,net_position,-63696,,,-53816,printed,13992,75
+2017,branch,City Operations,41 Avenue/Queen Elizabeth Highway 2 Interchange,revenue,7172,,,674,printed,13992,75
+2017,branch,City Operations,41 Avenue/Queen Elizabeth Highway 2 Interchange,expense,7172,,,674,printed,13992,75
+2017,branch,City Operations,41 Avenue/Queen Elizabeth Highway 2 Interchange,net_position,0,,,0,printed,13992,75
+2017,department,City Operations,,revenue,206820,,,193514,printed,13992,75
+2017,department,City Operations,,expense,688274,,,662701,printed,13992,75
+2017,department,City Operations,,net_position,-481454,,,-469187,printed,13992,75
+2017,branch,Communications and Engagement,Communications,revenue,0,,,0,printed,13992,76
+2017,branch,Communications and Engagement,Communications,expense,5812,,,5411,printed,13992,76
+2017,branch,Communications and Engagement,Communications,net_position,-5812,,,-5411,printed,13992,76
+2017,branch,Communications and Engagement,Engagement,revenue,147,,,280,printed,13992,76
+2017,branch,Communications and Engagement,Engagement,expense,17149,,,17055,printed,13992,76
+2017,branch,Communications and Engagement,Engagement,net_position,-17002,,,-16775,printed,13992,76
+2017,branch,Communications and Engagement,External Relations,revenue,0,,,0,printed,13992,76
+2017,branch,Communications and Engagement,External Relations,expense,1753,,,1751,printed,13992,76
+2017,branch,Communications and Engagement,External Relations,net_position,-1753,,,-1751,printed,13992,76
+2017,branch,Communications and Engagement,Marketing,revenue,117,,,0,printed,13992,76
+2017,branch,Communications and Engagement,Marketing,expense,5788,,,5768,printed,13992,76
+2017,branch,Communications and Engagement,Marketing,net_position,-5671,,,-5768,printed,13992,76
+2017,department,Communications and Engagement,,revenue,264,,,280,printed,13992,76
+2017,department,Communications and Engagement,,expense,30502,,,29985,printed,13992,76
+2017,department,Communications and Engagement,,net_position,-30238,,,-29705,printed,13992,76
+2017,branch,Financial and Corporate Services,Assessment and Taxation,revenue,0,,,0,printed,13992,76
+2017,branch,Financial and Corporate Services,Assessment and Taxation,expense,21696,,,20540,printed,13992,76
+2017,branch,Financial and Corporate Services,Assessment and Taxation,net_position,-21696,,,-20540,printed,13992,76
+2017,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,revenue,332,,,462,printed,13992,76
+2017,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,expense,12274,,,14822,printed,13992,76
+2017,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,net_position,-11942,,,-14360,printed,13992,76
+2017,branch,Financial and Corporate Services,Financial Services,revenue,2173,,,2073,printed,13992,76
+2017,branch,Financial and Corporate Services,Financial Services,expense,9940,,,9037,printed,13992,76
+2017,branch,Financial and Corporate Services,Financial Services,net_position,-7767,,,-6964,printed,13992,76
+2017,branch,Financial and Corporate Services,Financial Strategies and Budget,revenue,0,,,18,printed,13992,76
+2017,branch,Financial and Corporate Services,Financial Strategies and Budget,expense,12146,,,11928,printed,13992,76
+2017,branch,Financial and Corporate Services,Financial Strategies and Budget,net_position,-12146,,,-11910,printed,13992,76
+2017,branch,Financial and Corporate Services,Human Resources,revenue,407,,,329,printed,13992,76
+2017,branch,Financial and Corporate Services,Human Resources,expense,16063,,,15273,printed,13992,76
+2017,branch,Financial and Corporate Services,Human Resources,net_position,-15656,,,-14944,printed,13992,76
+2017,branch,Financial and Corporate Services,Information Technology,revenue,107,,,472,printed,13992,76
+2017,branch,Financial and Corporate Services,Information Technology,expense,42144,,,42324,printed,13992,76
+2017,branch,Financial and Corporate Services,Information Technology,net_position,-42037,,,-41852,printed,13992,76
+2017,branch,Financial and Corporate Services,Law,revenue,0,,,9,printed,13992,77
+2017,branch,Financial and Corporate Services,Law,expense,11084,,,10841,printed,13992,77
+2017,branch,Financial and Corporate Services,Law,net_position,-11084,,,-10832,printed,13992,77
+2017,branch,Financial and Corporate Services,Open City and Innovation,revenue,0,,,167,printed,13992,77
+2017,branch,Financial and Corporate Services,Open City and Innovation,expense,3172,,,3418,printed,13992,77
+2017,branch,Financial and Corporate Services,Open City and Innovation,net_position,-3172,,,-3251,printed,13992,77
+2017,branch,Financial and Corporate Services,Real Estate,revenue,21424,,,16693,printed,13992,77
+2017,branch,Financial and Corporate Services,Real Estate,expense,51558,,,47457,printed,13992,77
+2017,branch,Financial and Corporate Services,Real Estate,net_position,-30134,,,-30764,printed,13992,77
+2017,department,Financial and Corporate Services,,revenue,24443,,,20223,printed,13992,77
+2017,department,Financial and Corporate Services,,expense,180077,,,175640,printed,13992,77
+2017,department,Financial and Corporate Services,,net_position,-155634,,,-155417,printed,13992,77
+2017,branch,Integrated Infrastructure Services,Integrated Infrastructure Services,revenue,781,,,2074,printed,13992,78
+2017,branch,Integrated Infrastructure Services,Integrated Infrastructure Services,expense,22378,,,24820,printed,13992,78
+2017,branch,Integrated Infrastructure Services,Integrated Infrastructure Services,net_position,-21597,,,-22746,printed,13992,78
+2017,department,Integrated Infrastructure Services,,revenue,781,,,2074,printed,13992,78
+2017,department,Integrated Infrastructure Services,,expense,22378,,,24820,printed,13992,78
+2017,department,Integrated Infrastructure Services,,net_position,-21597,,,-22746,printed,13992,78
+2017,branch,Urban Form and Corporate Strategic Development,City Planning,revenue,22060,,,10895,printed,13992,78
+2017,branch,Urban Form and Corporate Strategic Development,City Planning,expense,42954,,,31627,printed,13992,78
+2017,branch,Urban Form and Corporate Strategic Development,City Planning,net_position,-20894,,,-20732,printed,13992,78
+2017,branch,Urban Form and Corporate Strategic Development,Corporate Strategy,revenue,0,,,18,printed,13992,78
+2017,branch,Urban Form and Corporate Strategic Development,Corporate Strategy,expense,2976,,,2743,printed,13992,78
+2017,branch,Urban Form and Corporate Strategic Development,Corporate Strategy,net_position,-2976,,,-2725,printed,13992,78
+2017,branch,Urban Form and Corporate Strategic Development,Development Services,revenue,60648,,,60990,printed,13992,78
+2017,branch,Urban Form and Corporate Strategic Development,Development Services,expense,63537,,,66120,printed,13992,78
+2017,branch,Urban Form and Corporate Strategic Development,Development Services,net_transfer_to_reserve,-1556,,,-4157,printed,13992,78
+2017,branch,Urban Form and Corporate Strategic Development,Development Services,net_position,-1333,,,-973,printed,13992,78
+2017,department,Urban Form and Corporate Strategic Development,,revenue,84264,,,76060,printed,13992,78
+2017,department,Urban Form and Corporate Strategic Development,,expense,109467,,,100490,printed,13992,78
+2017,department,Urban Form and Corporate Strategic Development,,net_position,-25203,,,-24430,printed,13992,78
+2017,branch,Regional and Economic Development,Economic and Environmental Sustainability,revenue,9408,,,4298,printed,13992,78
+2017,branch,Regional and Economic Development,Economic and Environmental Sustainability,expense,27259,,,19666,printed,13992,78
+2017,branch,Regional and Economic Development,Economic and Environmental Sustainability,net_position,-17851,,,-15368,printed,13992,78
+2017,branch,Regional and Economic Development,Quarters Community Revitalization Levy,revenue,3998,,,5821,printed,13992,78
+2017,branch,Regional and Economic Development,Quarters Community Revitalization Levy,expense,4195,,,6018,printed,13992,78
+2017,branch,Regional and Economic Development,Quarters Community Revitalization Levy,net_position,-197,,,-197,printed,13992,78
+2017,department,Regional and Economic Development,,revenue,13406,,,10119,printed,13992,78
+2017,department,Regional and Economic Development,,expense,31454,,,25684,printed,13992,78
+2017,department,Regional and Economic Development,,net_position,-18048,,,-15565,printed,13992,78
+2017,branch,Office of the City Manager,City Manager,revenue,244,,,99,printed,13992,79
+2017,branch,Office of the City Manager,City Manager,expense,3044,,,2559,printed,13992,79
+2017,branch,Office of the City Manager,City Manager,net_position,-2800,,,-2460,printed,13992,79
+2017,branch,Office of the City Manager,Intergovernmental Affairs,revenue,0,,,7,printed,13992,79
+2017,branch,Office of the City Manager,Intergovernmental Affairs,expense,1270,,,1075,printed,13992,79
+2017,branch,Office of the City Manager,Intergovernmental Affairs,net_position,-1270,,,-1068,printed,13992,79
+2017,branch,Office of the City Manager,Office of the City Clerk,revenue,2683,,,2439,printed,13992,79
+2017,branch,Office of the City Manager,Office of the City Clerk,expense,13903,,,12928,printed,13992,79
+2017,branch,Office of the City Manager,Office of the City Clerk,net_position,-11220,,,-10489,printed,13992,79
+2017,branch,Office of the City Manager,Housing,revenue,20047,,,5988,printed,13992,79
+2017,branch,Office of the City Manager,Housing,expense,27187,,,13311,printed,13992,79
+2017,branch,Office of the City Manager,Housing,net_position,-7140,,,-7323,printed,13992,79
+2017,department,Office of the City Manager,,revenue,22974,,,8533,printed,13992,79
+2017,department,Office of the City Manager,,expense,45404,,,29873,printed,13992,79
+2017,department,Office of the City Manager,,net_position,-22430,,,-21340,printed,13992,79
+2017,branch,Mayor and Councillors Offices,Mayor and Councillors Offices,revenue,0,,,0,printed,13992,79
+2017,branch,Mayor and Councillors Offices,Mayor and Councillors Offices,expense,6085,,,5639,printed,13992,79
+2017,branch,Mayor and Councillors Offices,Mayor and Councillors Offices,net_position,-6085,,,-5639,printed,13992,79
+2017,department,Mayor and Councillors Offices,,revenue,0,,,0,printed,13992,79
+2017,department,Mayor and Councillors Offices,,expense,6085,,,5639,printed,13992,79
+2017,department,Mayor and Councillors Offices,,net_position,-6085,,,-5639,printed,13992,79
+2017,branch,Office of the City Auditor,Office of the City Auditor,revenue,0,,,0,printed,13992,79
+2017,branch,Office of the City Auditor,Office of the City Auditor,expense,2618,,,2401,printed,13992,79
+2017,branch,Office of the City Auditor,Office of the City Auditor,net_position,-2618,,,-2401,printed,13992,79
+2017,department,Office of the City Auditor,,revenue,0,,,0,printed,13992,79
+2017,department,Office of the City Auditor,,expense,2618,,,2401,printed,13992,79
+2017,department,Office of the City Auditor,,net_position,-2618,,,-2401,printed,13992,79
+2017,branch,Boards and Authorities,Boards and Authorities,revenue,9416,,,8573,printed,13992,79
+2017,branch,Boards and Authorities,Boards and Authorities,expense,117246,,,116065,printed,13992,79
+2017,branch,Boards and Authorities,Boards and Authorities,net_position,-107830,,,-107492,printed,13992,79
+2017,department,Boards and Authorities,,revenue,9416,,,8573,printed,13992,79
+2017,department,Boards and Authorities,,expense,117246,,,116065,printed,13992,79
+2017,department,Boards and Authorities,,net_position,-107830,,,-107492,printed,13992,79
+2017,branch,Police Services,Police Services,revenue,91477,,,94972,printed,13992,79
+2017,branch,Police Services,Police Services,expense,410985,,,417119,printed,13992,79
+2017,branch,Police Services,Police Services,net_position,-319508,,,-322147,printed,13992,79
+2017,department,Police Services,,revenue,91477,,,94972,printed,13992,79
+2017,department,Police Services,,expense,410985,,,417119,printed,13992,79
+2017,department,Police Services,,net_position,-319508,,,-322147,printed,13992,79
+2017,branch,Corporate Programs,Capital Project Financing,revenue,152488,,,168588,printed,13992,80
+2017,branch,Corporate Programs,Capital Project Financing,expense,306512,,,323048,printed,13992,80
+2017,branch,Corporate Programs,Capital Project Financing,net_position,-154024,,,-154460,printed,13992,80
+2017,branch,Corporate Programs,Corporate Expenses,revenue,2358,,,1646,printed,13992,80
+2017,branch,Corporate Programs,Corporate Expenses,expense,26776,,,27996,printed,13992,80
+2017,branch,Corporate Programs,Corporate Expenses,net_position,-24418,,,-26350,printed,13992,80
+2017,branch,Corporate Programs,Corporate Revenues,revenue,357447,,,445737,printed,13992,80
+2017,branch,Corporate Programs,Corporate Revenues,expense,720,,,75000,printed,13992,80
+2017,branch,Corporate Programs,Corporate Revenues,net_position,356727,,,370737,printed,13992,80
+2017,branch,Corporate Programs,Taxation Expense,revenue,3900,,,4670,printed,13992,80
+2017,branch,Corporate Programs,Taxation Expense,expense,10856,,,14357,printed,13992,80
+2017,branch,Corporate Programs,Taxation Expense,net_position,-6956,,,-9687,printed,13992,80
+2017,branch,Corporate Programs,Taxation Revenues,revenue,1498192,,,1497658,printed,13992,80
+2017,branch,Corporate Programs,Taxation Revenues,expense,0,,,0,printed,13992,80
+2017,branch,Corporate Programs,Taxation Revenues,net_position,1498192,,,1497658,printed,13992,80
+2017,branch,Corporate Programs,Traffic Safety and Automated Enforcement,revenue,55100,,,51264,printed,13992,80
+2017,branch,Corporate Programs,Traffic Safety and Automated Enforcement,net_transfer_to_reserve,55100,,,51264,printed,13992,80
+2017,branch,Corporate Programs,Traffic Safety and Automated Enforcement,net_position,0,,,0,printed,13992,80
+2017,branch,Corporate Programs,Neighbourhood Renewal Program,revenue,0,,,0,printed,13992,80
+2017,branch,Corporate Programs,Neighbourhood Renewal Program,expense,134442,,,134442,printed,13992,80
+2017,branch,Corporate Programs,Neighbourhood Renewal Program,net_position,-134442,,,-134442,printed,13992,80
+2017,branch,Corporate Programs,Valley Line LRT,revenue,0,,,0,printed,13992,80
+2017,branch,Corporate Programs,Valley Line LRT,expense,16918,,,16918,printed,13992,80
+2017,branch,Corporate Programs,Valley Line LRT,net_position,-16918,,,-16918,printed,13992,80
+2017,department,Corporate Programs,,revenue,2069485,,,2169563,printed,13992,80
+2017,department,Corporate Programs,,expense,551324,,,643025,printed,13992,80
+2017,department,Corporate Programs,,net_position,1518161,,,1526538,printed,13992,80
+2017,total,,,revenue,2629596,,,2689180,printed,13992,80
+2017,total,,,expense,2629596,,,2657976,printed,13992,80
+2017,total,,,net_position,0,,,31204,printed,13992,80
+2018,branch,Citizen Services,Community and Recreation Facilities,revenue,70763,,,66279,printed,8992,53
+2018,branch,Citizen Services,Community and Recreation Facilities,expense,130092,,,130227,printed,8992,53
+2018,branch,Citizen Services,Community and Recreation Facilities,net_position,-59329,,,-63948,printed,8992,53
+2018,branch,Citizen Services,Social Development,revenue,48262,,,34984,printed,8992,53
+2018,branch,Citizen Services,Social Development,expense,88316,,,70027,printed,8992,53
+2018,branch,Citizen Services,Social Development,net_position,-40054,,,-35043,printed,8992,53
+2018,branch,Citizen Services,Community Standards and Neighbourhoods,revenue,5334,,,4096,printed,8992,53
+2018,branch,Citizen Services,Community Standards and Neighbourhoods,expense,48478,,,45807,printed,8992,53
+2018,branch,Citizen Services,Community Standards and Neighbourhoods,net_position,-43144,,,-41711,printed,8992,53
+2018,branch,Citizen Services,Fire Rescue Services,revenue,2267,,,2582,printed,8992,53
+2018,branch,Citizen Services,Fire Rescue Services,expense,213006,,,211253,printed,8992,53
+2018,branch,Citizen Services,Fire Rescue Services,net_position,-210739,,,-208671,printed,8992,53
+2018,branch,Citizen Services,Integrated Strategic Development,revenue,470,,,269,printed,8992,53
+2018,branch,Citizen Services,Integrated Strategic Development,expense,8149,,,8081,printed,8992,53
+2018,branch,Citizen Services,Integrated Strategic Development,net_position,-7679,,,-7812,printed,8992,53
+2018,department,Citizen Services,,revenue,127096,,,108210,printed,8992,53
+2018,department,Citizen Services,,expense,488041,,,465395,printed,8992,53
+2018,department,Citizen Services,,net_position,-360945,,,-357185,printed,8992,53
+2018,branch,City Operations,Business Performance and Customer Experience,revenue,0,,,0,printed,8992,53
+2018,branch,City Operations,Business Performance and Customer Experience,expense,2658,,,2269,printed,8992,53
+2018,branch,City Operations,Business Performance and Customer Experience,net_position,-2658,,,-2269,printed,8992,53
+2018,branch,City Operations,Edmonton Transit,revenue,137247,,,136798,printed,8992,53
+2018,branch,City Operations,Edmonton Transit,expense,353584,,,356771,printed,8992,53
+2018,branch,City Operations,Edmonton Transit,net_position,-216337,,,-219973,printed,8992,53
+2018,branch,City Operations,Fleet and Facility Services,revenue,17653,,,17808,printed,8992,53
+2018,branch,City Operations,Fleet and Facility Services,expense,81069,,,78902,printed,8992,53
+2018,branch,City Operations,Fleet and Facility Services,net_position,-63416,,,-61094,printed,8992,53
+2018,branch,City Operations,Parks and Road Services,revenue,50618,,,47975,printed,8992,53
+2018,branch,City Operations,Parks and Road Services,expense,188056,,,191446,printed,8992,53
+2018,branch,City Operations,Parks and Road Services,net_position,-137438,,,-143471,printed,8992,53
+2018,branch,City Operations,Snow and Ice Control,revenue,13,,,202,printed,8992,53
+2018,branch,City Operations,Snow and Ice Control,expense,65765,,,63262,printed,8992,53
+2018,branch,City Operations,Snow and Ice Control,net_position,-65752,,,-63060,printed,8992,53
+2018,branch,City Operations,41 Avenue/Queen Elizabeth Highway 2 Interchange,revenue,6498,,,-158,printed,8992,53
+2018,branch,City Operations,41 Avenue/Queen Elizabeth Highway 2 Interchange,expense,6498,,,-158,printed,8992,53
+2018,branch,City Operations,41 Avenue/Queen Elizabeth Highway 2 Interchange,net_position,0,,,0,printed,8992,53
+2018,department,City Operations,,revenue,212029,,,202625,printed,8992,53
+2018,department,City Operations,,expense,697630,,,692492,printed,8992,53
+2018,department,City Operations,,net_position,-485601,,,-489867,printed,8992,53
+2018,branch,Communications and Engagement,Communications,revenue,320,,,181,printed,8992,54
+2018,branch,Communications and Engagement,Communications,expense,6994,,,6856,printed,8992,54
+2018,branch,Communications and Engagement,Communications,net_position,-6674,,,-6675,printed,8992,54
+2018,branch,Communications and Engagement,Engagement,revenue,639,,,499,printed,8992,54
+2018,branch,Communications and Engagement,Engagement,expense,17777,,,17679,printed,8992,54
+2018,branch,Communications and Engagement,Engagement,net_position,-17138,,,-17180,printed,8992,54
+2018,branch,Communications and Engagement,External Relations,revenue,0,,,0,printed,8992,54
+2018,branch,Communications and Engagement,External Relations,expense,2689,,,2720,printed,8992,54
+2018,branch,Communications and Engagement,External Relations,net_position,-2689,,,-2720,printed,8992,54
+2018,branch,Communications and Engagement,Marketing,revenue,1575,,,734,printed,8992,54
+2018,branch,Communications and Engagement,Marketing,expense,6348,,,5772,printed,8992,54
+2018,branch,Communications and Engagement,Marketing,net_position,-4773,,,-5038,printed,8992,54
+2018,department,Communications and Engagement,,revenue,2534,,,1414,printed,8992,54
+2018,department,Communications and Engagement,,expense,33808,,,33027,printed,8992,54
+2018,department,Communications and Engagement,,net_position,-31274,,,-31613,printed,8992,54
+2018,branch,Employee Services,Corporate Safety and Employee Health,revenue,0,,,0,printed,8992,54
+2018,branch,Employee Services,Corporate Safety and Employee Health,expense,3245,,,3188,printed,8992,54
+2018,branch,Employee Services,Corporate Safety and Employee Health,net_position,-3245,,,-3188,printed,8992,54
+2018,branch,Employee Services,Human Resources,revenue,167,,,173,printed,8992,54
+2018,branch,Employee Services,Human Resources,expense,19173,,,20380,printed,8992,54
+2018,branch,Employee Services,Human Resources,net_position,-19006,,,-20207,printed,8992,54
+2018,department,Employee Services,,revenue,167,,,173,printed,8992,54
+2018,department,Employee Services,,expense,22418,,,23568,printed,8992,54
+2018,department,Employee Services,,net_position,-22251,,,-23395,printed,8992,54
+2018,branch,Financial and Corporate Services,Assessment and Taxation,revenue,0,,,0,printed,8992,55
+2018,branch,Financial and Corporate Services,Assessment and Taxation,expense,22171,,,21901,printed,8992,55
+2018,branch,Financial and Corporate Services,Assessment and Taxation,net_position,-22171,,,-21901,printed,8992,55
+2018,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,revenue,342,,,523,printed,8992,55
+2018,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,expense,14697,,,14392,printed,8992,55
+2018,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,net_position,-14355,,,-13869,printed,8992,55
+2018,branch,Financial and Corporate Services,Financial Services,revenue,1855,,,1730,printed,8992,55
+2018,branch,Financial and Corporate Services,Financial Services,expense,11138,,,9129,printed,8992,55
+2018,branch,Financial and Corporate Services,Financial Services,net_position,-9283,,,-7399,printed,8992,55
+2018,branch,Financial and Corporate Services,Financial Strategies and Budget,revenue,100,,,86,printed,8992,55
+2018,branch,Financial and Corporate Services,Financial Strategies and Budget,expense,11764,,,11987,printed,8992,55
+2018,branch,Financial and Corporate Services,Financial Strategies and Budget,net_position,-11664,,,-11901,printed,8992,55
+2018,branch,Financial and Corporate Services,Open City and Technology,revenue,971,,,984,printed,8992,55
+2018,branch,Financial and Corporate Services,Open City and Technology,expense,56591,,,56671,printed,8992,55
+2018,branch,Financial and Corporate Services,Open City and Technology,net_position,-55620,,,-55687,printed,8992,55
+2018,branch,Financial and Corporate Services,Law,revenue,0,,,6,printed,8992,55
+2018,branch,Financial and Corporate Services,Law,expense,11874,,,11660,printed,8992,55
+2018,branch,Financial and Corporate Services,Law,net_position,-11874,,,-11654,printed,8992,55
+2018,branch,Financial and Corporate Services,Real Estate,revenue,14453,,,17832,printed,8992,55
+2018,branch,Financial and Corporate Services,Real Estate,expense,39927,,,42370,printed,8992,55
+2018,branch,Financial and Corporate Services,Real Estate,net_position,-25474,,,-24538,printed,8992,55
+2018,department,Financial and Corporate Services,,revenue,17721,,,21161,printed,8992,55
+2018,department,Financial and Corporate Services,,expense,168162,,,168110,printed,8992,55
+2018,department,Financial and Corporate Services,,net_position,-150441,,,-146949,printed,8992,55
+2018,branch,Integrated Infrastructure Services,Integrated Infrastructure Services,revenue,1613,,,2402,printed,8992,55
+2018,branch,Integrated Infrastructure Services,Integrated Infrastructure Services,expense,25774,,,28248,printed,8992,55
+2018,branch,Integrated Infrastructure Services,Integrated Infrastructure Services,net_position,-24161,,,-25846,printed,8992,55
+2018,department,Integrated Infrastructure Services,,revenue,1613,,,2402,printed,8992,55
+2018,department,Integrated Infrastructure Services,,expense,25774,,,28248,printed,8992,55
+2018,department,Integrated Infrastructure Services,,net_position,-24161,,,-25846,printed,8992,55
+2018,branch,Urban Form and Corporate Strategic Development,City Planning,revenue,63085,,,35671,printed,8992,56
+2018,branch,Urban Form and Corporate Strategic Development,City Planning,expense,85644,,,57596,printed,8992,56
+2018,branch,Urban Form and Corporate Strategic Development,City Planning,net_position,-22559,,,-21925,printed,8992,56
+2018,branch,Urban Form and Corporate Strategic Development,Corporate Strategy,revenue,275,,,315,printed,8992,56
+2018,branch,Urban Form and Corporate Strategic Development,Corporate Strategy,expense,3886,,,3992,printed,8992,56
+2018,branch,Urban Form and Corporate Strategic Development,Corporate Strategy,net_position,-3611,,,-3677,printed,8992,56
+2018,branch,Urban Form and Corporate Strategic Development,Development Services,revenue,62893,,,61620,printed,8992,56
+2018,branch,Urban Form and Corporate Strategic Development,Development Services,expense,67977,,,68209,printed,8992,56
+2018,branch,Urban Form and Corporate Strategic Development,Development Services,net_transfer_to_reserve,594,,,-911,printed,8992,56
+2018,branch,Urban Form and Corporate Strategic Development,Development Services,net_position,-5678,,,-5678,printed,8992,56
+2018,branch,Urban Form and Corporate Strategic Development,Economic and Environmental Sustainability,revenue,11792,,,7837,printed,8992,56
+2018,branch,Urban Form and Corporate Strategic Development,Economic and Environmental Sustainability,expense,31301,,,24989,printed,8992,56
+2018,branch,Urban Form and Corporate Strategic Development,Economic and Environmental Sustainability,net_position,-19509,,,-17152,printed,8992,56
+2018,branch,Urban Form and Corporate Strategic Development,Quarters Community Revitalization Levy,revenue,4987,,,4809,derived,8992,56
+2018,branch,Urban Form and Corporate Strategic Development,Quarters Community Revitalization Levy,expense,5224,,,5046,derived,8992,56
+2018,branch,Urban Form and Corporate Strategic Development,Quarters Community Revitalization Levy,net_position,-237,,,-237,printed,8992,56
+2018,department,Urban Form and Corporate Strategic Development,,revenue,143032,,,110252,printed,8992,56
+2018,department,Urban Form and Corporate Strategic Development,,expense,194626,,,158921,printed,8992,56
+2018,department,Urban Form and Corporate Strategic Development,,net_position,-51594,,,-48669,printed,8992,56
+2018,branch,Office of the City Manager,City Manager,revenue,145,,,73,printed,8992,56
+2018,branch,Office of the City Manager,City Manager,expense,2385,,,2356,printed,8992,56
+2018,branch,Office of the City Manager,City Manager,net_position,-2240,,,-2283,printed,8992,56
+2018,branch,Office of the City Manager,Office of the City Clerk,revenue,1233,,,905,printed,8992,56
+2018,branch,Office of the City Manager,Office of the City Clerk,expense,11813,,,10113,printed,8992,56
+2018,branch,Office of the City Manager,Office of the City Clerk,net_position,-10580,,,-9208,printed,8992,56
+2018,department,Office of the City Manager,,revenue,1378,,,978,printed,8992,56
+2018,department,Office of the City Manager,,expense,14198,,,12469,printed,8992,56
+2018,department,Office of the City Manager,,net_position,-12820,,,-11491,printed,8992,56
+2018,branch,Mayor and Councillors Offices,Mayor and Councillors Offices,revenue,0,,,23,printed,8992,56
+2018,branch,Mayor and Councillors Offices,Mayor and Councillors Offices,expense,6814,,,6074,printed,8992,56
+2018,branch,Mayor and Councillors Offices,Mayor and Councillors Offices,net_position,-6814,,,-6051,printed,8992,56
+2018,department,Mayor and Councillors Offices,,revenue,0,,,23,printed,8992,56
+2018,department,Mayor and Councillors Offices,,expense,6814,,,6074,printed,8992,56
+2018,department,Mayor and Councillors Offices,,net_position,-6814,,,-6051,printed,8992,56
+2018,branch,Office of the City Auditor,Office of the City Auditor,revenue,0,,,0,printed,8992,56
+2018,branch,Office of the City Auditor,Office of the City Auditor,expense,2606,,,2498,printed,8992,56
+2018,branch,Office of the City Auditor,Office of the City Auditor,net_position,-2606,,,-2498,printed,8992,56
+2018,department,Office of the City Auditor,,revenue,0,,,0,printed,8992,56
+2018,department,Office of the City Auditor,,expense,2606,,,2498,printed,8992,56
+2018,department,Office of the City Auditor,,net_position,-2606,,,-2498,printed,8992,56
+2018,branch,Boards and Authorities,Boards and Authorities,revenue,4422,,,3557,printed,8992,56
+2018,branch,Boards and Authorities,Boards and Authorities,expense,113789,,,112486,printed,8992,56
+2018,branch,Boards and Authorities,Boards and Authorities,net_position,-109367,,,-108929,printed,8992,56
+2018,department,Boards and Authorities,,revenue,4422,,,3557,printed,8992,56
+2018,department,Boards and Authorities,,expense,113789,,,112486,printed,8992,56
+2018,department,Boards and Authorities,,net_position,-109367,,,-108929,printed,8992,56
+2018,branch,Corporate Programs,Capital Project Financing,revenue,211637,,,173514,printed,8992,57
+2018,branch,Corporate Programs,Capital Project Financing,expense,370622,,,331731,printed,8992,57
+2018,branch,Corporate Programs,Capital Project Financing,net_position,-158985,,,-158217,printed,8992,57
+2018,branch,Corporate Programs,Corporate Expenses,revenue,2428,,,2346,printed,8992,57
+2018,branch,Corporate Programs,Corporate Expenses,expense,26161,,,24204,printed,8992,57
+2018,branch,Corporate Programs,Corporate Expenses,net_position,-23733,,,-21858,printed,8992,57
+2018,branch,Corporate Programs,Corporate Revenues,revenue,389817,,,381366,printed,8992,57
+2018,branch,Corporate Programs,Corporate Revenues,expense,0,,,0,printed,8992,57
+2018,branch,Corporate Programs,Corporate Revenues,net_position,389817,,,381366,printed,8992,57
+2018,branch,Corporate Programs,Taxation Expense,revenue,2700,,,5179,printed,8992,57
+2018,branch,Corporate Programs,Taxation Expense,expense,11000,,,11005,printed,8992,57
+2018,branch,Corporate Programs,Taxation Expense,net_position,-8300,,,-5826,printed,8992,57
+2018,branch,Corporate Programs,Taxation Revenues,revenue,1578834,,,1574356,printed,8992,57
+2018,branch,Corporate Programs,Taxation Revenues,expense,0,,,0,printed,8992,57
+2018,branch,Corporate Programs,Taxation Revenues,net_position,1578834,,,1574356,printed,8992,57
+2018,branch,Corporate Programs,Traffic Safety and Automated Enforcement,revenue,52100,,,46651,printed,8992,57
+2018,branch,Corporate Programs,Traffic Safety and Automated Enforcement,net_transfer_to_reserve,52100,,,46651,printed,8992,57
+2018,branch,Corporate Programs,Traffic Safety and Automated Enforcement,net_position,0,,,0,printed,8992,57
+2018,branch,Corporate Programs,Neighbourhood Renewal Program,revenue,0,,,0,printed,8992,57
+2018,branch,Corporate Programs,Neighbourhood Renewal Program,expense,156332,,,156332,printed,8992,57
+2018,branch,Corporate Programs,Neighbourhood Renewal Program,net_position,-156332,,,-156332,printed,8992,57
+2018,branch,Corporate Programs,Valley Line LRT,revenue,0,,,0,printed,8992,57
+2018,branch,Corporate Programs,Valley Line LRT,expense,26050,,,26050,printed,8992,57
+2018,branch,Corporate Programs,Valley Line LRT,net_position,-26050,,,-26050,printed,8992,57
+2018,department,Corporate Programs,,revenue,2237516,,,2183412,printed,8992,57
+2018,department,Corporate Programs,,expense,642265,,,595973,printed,8992,57
+2018,department,Corporate Programs,,net_position,1595251,,,1587439,printed,8992,57
+2018,branch,Police Services,Police Services,revenue,95718,,,94742,printed,8992,57
+2018,branch,Police Services,Police Services,expense,433095,,,430957,printed,8992,57
+2018,branch,Police Services,Police Services,net_transfer_to_reserve,0,,,1162,printed,8992,57
+2018,branch,Police Services,Police Services,net_position,-337377,,,-337377,printed,8992,57
+2018,department,Police Services,,revenue,95718,,,94742,printed,8992,57
+2018,department,Police Services,,expense,433095,,,430957,printed,8992,57
+2018,department,Police Services,,net_transfer_to_reserve,0,,,1162,printed,8992,57
+2018,department,Police Services,,net_position,-337377,,,-337377,printed,8992,57
+2018,total,,,revenue,2843226,,,2727787,printed,8992,57
+2018,total,,,expense,2843226,,,2730218,printed,8992,57
+2018,total,,,net_position,0,,,-2431,printed,8992,57
+2019,branch,Citizen Services,Community and Recreation Facilities,revenue,71330,,,63215,printed,4191,50
+2019,branch,Citizen Services,Community and Recreation Facilities,expense,130428,,,126050,printed,4191,50
+2019,branch,Citizen Services,Community and Recreation Facilities,net_position,-59098,,,-62835,printed,4191,50
+2019,branch,Citizen Services,Community Standards and Neighbourhoods,revenue,6318,,,5102,printed,4191,50
+2019,branch,Citizen Services,Community Standards and Neighbourhoods,expense,51078,,,49647,printed,4191,50
+2019,branch,Citizen Services,Community Standards and Neighbourhoods,net_position,-44760,,,-44545,printed,4191,50
+2019,branch,Citizen Services,Fire Rescue Services,revenue,2267,,,2475,printed,4191,50
+2019,branch,Citizen Services,Fire Rescue Services,expense,226638,,,223762,printed,4191,50
+2019,branch,Citizen Services,Fire Rescue Services,net_position,-224371,,,-221287,printed,4191,50
+2019,branch,Citizen Services,Integrated Strategic Development,revenue,46,,,46,printed,4191,50
+2019,branch,Citizen Services,Integrated Strategic Development,expense,7002,,,6242,printed,4191,50
+2019,branch,Citizen Services,Integrated Strategic Development,net_position,-6956,,,-6196,printed,4191,50
+2019,branch,Citizen Services,Social Development,revenue,35990,,,34247,printed,4191,50
+2019,branch,Citizen Services,Social Development,expense,71522,,,67874,printed,4191,50
+2019,branch,Citizen Services,Social Development,net_position,-35532,,,-33627,printed,4191,50
+2019,department,Citizen Services,,revenue,115951,,,105085,printed,4191,50
+2019,department,Citizen Services,,expense,486668,,,473575,printed,4191,50
+2019,department,Citizen Services,,net_position,-370717,,,-368490,printed,4191,50
+2019,branch,City Operations,Business Performance and Customer Experience,revenue,0,,,0,printed,4191,50
+2019,branch,City Operations,Business Performance and Customer Experience,expense,2525,,,2404,printed,4191,50
+2019,branch,City Operations,Business Performance and Customer Experience,net_position,-2525,,,-2404,printed,4191,50
+2019,branch,City Operations,Edmonton Transit,revenue,138421,,,135226,printed,4191,50
+2019,branch,City Operations,Edmonton Transit,expense,363340,,,365122,printed,4191,50
+2019,branch,City Operations,Edmonton Transit,net_position,-224919,,,-229896,printed,4191,50
+2019,branch,City Operations,Fleet and Facility Services,revenue,16950,,,17347,printed,4191,50
+2019,branch,City Operations,Fleet and Facility Services,expense,86033,,,79836,printed,4191,50
+2019,branch,City Operations,Fleet and Facility Services,net_position,-69083,,,-62489,printed,4191,50
+2019,branch,City Operations,Parks and Road Services,revenue,50530,,,52323,printed,4191,50
+2019,branch,City Operations,Parks and Road Services,expense,191137,,,196938,printed,4191,50
+2019,branch,City Operations,Parks and Road Services,net_position,-140607,,,-144615,printed,4191,50
+2019,branch,City Operations,Snow and Ice Control,revenue,13,,,26,printed,4191,50
+2019,branch,City Operations,Snow and Ice Control,expense,63740,,,54006,printed,4191,50
+2019,branch,City Operations,Snow and Ice Control,net_position,-63727,,,-53980,printed,4191,50
+2019,branch,City Operations,41 Avenue/Queen Elizabeth Highway 2 Interchange,revenue,2008,,,602,printed,4191,50
+2019,branch,City Operations,41 Avenue/Queen Elizabeth Highway 2 Interchange,expense,2008,,,602,printed,4191,50
+2019,branch,City Operations,41 Avenue/Queen Elizabeth Highway 2 Interchange,net_position,0,,,0,printed,4191,50
+2019,department,City Operations,,revenue,207922,,,205524,printed,4191,50
+2019,department,City Operations,,expense,708783,,,698908,printed,4191,50
+2019,department,City Operations,,net_position,-500861,,,-493384,printed,4191,50
+2019,branch,Communications and Engagement,Engagement,revenue,590,,,457,printed,4191,51
+2019,branch,Communications and Engagement,Engagement,expense,17561,,,17733,printed,4191,51
+2019,branch,Communications and Engagement,Engagement,net_position,-16971,,,-17276,printed,4191,51
+2019,branch,Communications and Engagement,External and Intergovernmental Relations,revenue,0,,,0,printed,4191,51
+2019,branch,Communications and Engagement,External and Intergovernmental Relations,expense,3374,,,3020,printed,4191,51
+2019,branch,Communications and Engagement,External and Intergovernmental Relations,net_position,-3374,,,-3020,printed,4191,51
+2019,branch,Communications and Engagement,Reputation and Brand,revenue,265,,,198,printed,4191,51
+2019,branch,Communications and Engagement,Reputation and Brand,expense,2845,,,2722,printed,4191,51
+2019,branch,Communications and Engagement,Reputation and Brand,net_position,-2580,,,-2524,printed,4191,51
+2019,branch,Communications and Engagement,Integrated Marketing Communications,revenue,1311,,,875,printed,4191,51
+2019,branch,Communications and Engagement,Integrated Marketing Communications,expense,11295,,,10353,printed,4191,51
+2019,branch,Communications and Engagement,Integrated Marketing Communications,net_position,-9984,,,-9478,printed,4191,51
+2019,department,Communications and Engagement,,revenue,2166,,,1530,printed,4191,51
+2019,department,Communications and Engagement,,expense,35075,,,33828,printed,4191,51
+2019,department,Communications and Engagement,,net_position,-32909,,,-32298,printed,4191,51
+2019,branch,Employee Services,Workforce Safety and Employee Health,revenue,0,,,0,printed,4191,51
+2019,branch,Employee Services,Workforce Safety and Employee Health,expense,7344,,,6979,printed,4191,51
+2019,branch,Employee Services,Workforce Safety and Employee Health,net_position,-7344,,,-6979,printed,4191,51
+2019,branch,Employee Services,"Talent Acquisition, Service and Solutions",revenue,0,,,4,printed,4191,51
+2019,branch,Employee Services,"Talent Acquisition, Service and Solutions",expense,13021,,,12692,printed,4191,51
+2019,branch,Employee Services,"Talent Acquisition, Service and Solutions",net_position,-13021,,,-12688,printed,4191,51
+2019,branch,Employee Services,Organizational Design and Development,revenue,0,,,1,printed,4191,51
+2019,branch,Employee Services,Organizational Design and Development,expense,2840,,,2480,printed,4191,51
+2019,branch,Employee Services,Organizational Design and Development,net_position,-2840,,,-2479,printed,4191,51
+2019,branch,Employee Services,Employee Relations and Compensation,revenue,0,,,4,printed,4191,51
+2019,branch,Employee Services,Employee Relations and Compensation,expense,4318,,,4198,printed,4191,51
+2019,branch,Employee Services,Employee Relations and Compensation,net_position,-4318,,,-4194,printed,4191,51
+2019,department,Employee Services,,revenue,0,,,9,printed,4191,51
+2019,department,Employee Services,,expense,27523,,,26349,printed,4191,51
+2019,department,Employee Services,,net_position,-27523,,,-26340,printed,4191,51
+2019,branch,Financial and Corporate Services,Assessment and Taxation,revenue,0,,,11,printed,4191,52
+2019,branch,Financial and Corporate Services,Assessment and Taxation,expense,21752,,,20393,printed,4191,52
+2019,branch,Financial and Corporate Services,Assessment and Taxation,net_position,-21752,,,-20382,printed,4191,52
+2019,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,revenue,362,,,668,printed,4191,52
+2019,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,expense,18172,,,18781,printed,4191,52
+2019,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,net_position,-17810,,,-18113,printed,4191,52
+2019,branch,Financial and Corporate Services,Financial Services,revenue,1866,,,1704,printed,4191,52
+2019,branch,Financial and Corporate Services,Financial Services,expense,22692,,,20345,printed,4191,52
+2019,branch,Financial and Corporate Services,Financial Services,net_position,-20826,,,-18641,printed,4191,52
+2019,branch,Financial and Corporate Services,Open City and Technology,revenue,627,,,684,printed,4191,52
+2019,branch,Financial and Corporate Services,Open City and Technology,expense,50068,,,49410,printed,4191,52
+2019,branch,Financial and Corporate Services,Open City and Technology,net_position,-49441,,,-48726,printed,4191,52
+2019,branch,Financial and Corporate Services,Real Estate,revenue,10757,,,17444,printed,4191,52
+2019,branch,Financial and Corporate Services,Real Estate,expense,37232,,,39726,printed,4191,52
+2019,branch,Financial and Corporate Services,Real Estate,net_position,-26475,,,-22282,printed,4191,52
+2019,department,Financial and Corporate Services,,revenue,13612,,,20511,printed,4191,52
+2019,department,Financial and Corporate Services,,expense,149916,,,148655,printed,4191,52
+2019,department,Financial and Corporate Services,,net_position,-136304,,,-128144,printed,4191,52
+2019,branch,Integrated Infrastructure Services,Building Great Neighbourhoods and Open Spaces,revenue,0,,,459,printed,4191,52
+2019,branch,Integrated Infrastructure Services,Building Great Neighbourhoods and Open Spaces,expense,2643,,,2908,printed,4191,52
+2019,branch,Integrated Infrastructure Services,Building Great Neighbourhoods and Open Spaces,net_position,-2643,,,-2449,printed,4191,52
+2019,branch,Integrated Infrastructure Services,Business Planning and Support,revenue,645,,,793,printed,4191,52
+2019,branch,Integrated Infrastructure Services,Business Planning and Support,expense,7143,,,6284,printed,4191,52
+2019,branch,Integrated Infrastructure Services,Business Planning and Support,net_position,-6498,,,-5491,printed,4191,52
+2019,branch,Integrated Infrastructure Services,Infrastructure Delivery,revenue,4520,,,2521,printed,4191,52
+2019,branch,Integrated Infrastructure Services,Infrastructure Delivery,expense,9158,,,5751,printed,4191,52
+2019,branch,Integrated Infrastructure Services,Infrastructure Delivery,net_position,-4638,,,-3230,printed,4191,52
+2019,branch,Integrated Infrastructure Services,Infrastructure Planning and Design,revenue,117,,,2789,printed,4191,52
+2019,branch,Integrated Infrastructure Services,Infrastructure Planning and Design,expense,8259,,,12897,printed,4191,52
+2019,branch,Integrated Infrastructure Services,Infrastructure Planning and Design,net_position,-8142,,,-10108,printed,4191,52
+2019,branch,Integrated Infrastructure Services,LRT Expansion and Renewal,revenue,715,,,1356,printed,4191,52
+2019,branch,Integrated Infrastructure Services,LRT Expansion and Renewal,expense,1433,,,2598,printed,4191,52
+2019,branch,Integrated Infrastructure Services,LRT Expansion and Renewal,net_position,-718,,,-1242,printed,4191,52
+2019,department,Integrated Infrastructure Services,,revenue,5997,,,7918,printed,4191,52
+2019,department,Integrated Infrastructure Services,,expense,28636,,,30438,printed,4191,52
+2019,department,Integrated Infrastructure Services,,net_position,-22639,,,-22520,printed,4191,52
+2019,branch,Urban Form and Corporate Strategic Development,City Planning,revenue,75413,,,45754,printed,4191,53
+2019,branch,Urban Form and Corporate Strategic Development,City Planning,expense,97080,,,64987,printed,4191,53
+2019,branch,Urban Form and Corporate Strategic Development,City Planning,net_position,-21667,,,-19233,printed,4191,53
+2019,branch,Urban Form and Corporate Strategic Development,Corporate Strategy,revenue,650,,,0,printed,4191,53
+2019,branch,Urban Form and Corporate Strategic Development,Corporate Strategy,expense,7108,,,5627,printed,4191,53
+2019,branch,Urban Form and Corporate Strategic Development,Corporate Strategy,net_position,-6458,,,-5627,printed,4191,53
+2019,branch,Urban Form and Corporate Strategic Development,Development Services,revenue,69277,,,59978,printed,4191,53
+2019,branch,Urban Form and Corporate Strategic Development,Development Services,expense,70848,,,66227,printed,4191,53
+2019,branch,Urban Form and Corporate Strategic Development,Development Services,net_transfer_to_reserve,4307,,,1567,printed,4191,53
+2019,branch,Urban Form and Corporate Strategic Development,Development Services,net_position,-5878,,,-7816,printed,4191,53
+2019,branch,Urban Form and Corporate Strategic Development,Economic and Environmental Sustainability,revenue,7942,,,6321,printed,4191,53
+2019,branch,Urban Form and Corporate Strategic Development,Economic and Environmental Sustainability,expense,34350,,,30583,printed,4191,53
+2019,branch,Urban Form and Corporate Strategic Development,Economic and Environmental Sustainability,net_position,-26408,,,-24262,printed,4191,53
+2019,branch,Urban Form and Corporate Strategic Development,Quarters Community Revitalization Levy,revenue,4941,,,4765,derived,4191,53
+2019,branch,Urban Form and Corporate Strategic Development,Quarters Community Revitalization Levy,expense,5083,,,4907,derived,4191,53
+2019,branch,Urban Form and Corporate Strategic Development,Quarters Community Revitalization Levy,net_position,-142,,,-142,printed,4191,53
+2019,department,Urban Form and Corporate Strategic Development,,revenue,158223,,,116818,printed,4191,53
+2019,department,Urban Form and Corporate Strategic Development,,expense,218776,,,173898,printed,4191,53
+2019,department,Urban Form and Corporate Strategic Development,,net_position,-60553,,,-57080,printed,4191,53
+2019,branch,Office of the City Manager,City Manager,revenue,0,,,0,printed,4191,53
+2019,branch,Office of the City Manager,City Manager,expense,2058,,,2304,printed,4191,53
+2019,branch,Office of the City Manager,City Manager,net_position,-2058,,,-2304,printed,4191,53
+2019,branch,Office of the City Manager,Office of the City Clerk,revenue,2034,,,892,printed,4191,53
+2019,branch,Office of the City Manager,Office of the City Clerk,expense,13866,,,12568,printed,4191,53
+2019,branch,Office of the City Manager,Office of the City Clerk,net_position,-11832,,,-11676,printed,4191,53
+2019,branch,Office of the City Manager,Law,revenue,0,,,3,printed,4191,53
+2019,branch,Office of the City Manager,Law,expense,11884,,,11994,printed,4191,53
+2019,branch,Office of the City Manager,Law,net_position,-11884,,,-11991,printed,4191,53
+2019,department,Office of the City Manager,,revenue,2034,,,895,printed,4191,53
+2019,department,Office of the City Manager,,expense,27808,,,26866,printed,4191,53
+2019,department,Office of the City Manager,,net_position,-25774,,,-25971,printed,4191,53
+2019,branch,Mayor and Councillors Offices,Mayor and Councillors Offices,revenue,25,,,34,printed,4191,53
+2019,branch,Mayor and Councillors Offices,Mayor and Councillors Offices,expense,6883,,,6057,printed,4191,53
+2019,branch,Mayor and Councillors Offices,Mayor and Councillors Offices,net_position,-6858,,,-6023,printed,4191,53
+2019,department,Mayor and Councillors Offices,,revenue,25,,,34,printed,4191,53
+2019,department,Mayor and Councillors Offices,,expense,6883,,,6057,printed,4191,53
+2019,department,Mayor and Councillors Offices,,net_position,-6858,,,-6023,printed,4191,53
+2019,branch,Office of the City Auditor,Office of the City Auditor,revenue,0,,,0,printed,4191,53
+2019,branch,Office of the City Auditor,Office of the City Auditor,expense,2626,,,2533,printed,4191,53
+2019,branch,Office of the City Auditor,Office of the City Auditor,net_position,-2626,,,-2533,printed,4191,53
+2019,department,Office of the City Auditor,,revenue,0,,,0,printed,4191,53
+2019,department,Office of the City Auditor,,expense,2626,,,2533,printed,4191,53
+2019,department,Office of the City Auditor,,net_position,-2626,,,-2533,printed,4191,53
+2019,branch,Boards and Authorities,Boards and Authorities,revenue,3759,,,559,printed,4191,53
+2019,branch,Boards and Authorities,Boards and Authorities,expense,115719,,,112316,printed,4191,53
+2019,branch,Boards and Authorities,Boards and Authorities,net_position,-111960,,,-111757,printed,4191,53
+2019,department,Boards and Authorities,,revenue,3759,,,559,printed,4191,53
+2019,department,Boards and Authorities,,expense,115719,,,112316,printed,4191,53
+2019,department,Boards and Authorities,,net_position,-111960,,,-111757,printed,4191,53
+2019,branch,Corporate Programs,Capital Project Financing,revenue,259399,,,256284,printed,4191,54
+2019,branch,Corporate Programs,Capital Project Financing,expense,432710,,,429051,printed,4191,54
+2019,branch,Corporate Programs,Capital Project Financing,net_position,-173311,,,-172767,printed,4191,54
+2019,branch,Corporate Programs,Corporate Expenses,revenue,1045,,,1066,printed,4191,54
+2019,branch,Corporate Programs,Corporate Expenses,expense,23497,,,21580,printed,4191,54
+2019,branch,Corporate Programs,Corporate Expenses,net_position,-22452,,,-20514,printed,4191,54
+2019,branch,Corporate Programs,Corporate Revenues,revenue,397763,,,396333,printed,4191,54
+2019,branch,Corporate Programs,Corporate Revenues,expense,88,,,-634,printed,4191,54
+2019,branch,Corporate Programs,Corporate Revenues,net_position,397675,,,396967,printed,4191,54
+2019,branch,Corporate Programs,Taxation Expense,revenue,4700,,,5734,printed,4191,54
+2019,branch,Corporate Programs,Taxation Expense,expense,11250,,,15878,printed,4191,54
+2019,branch,Corporate Programs,Taxation Expense,net_position,-6550,,,-10144,printed,4191,54
+2019,branch,Corporate Programs,Taxation Revenues,revenue,1652732,,,1650573,printed,4191,54
+2019,branch,Corporate Programs,Taxation Revenues,expense,0,,,0,printed,4191,54
+2019,branch,Corporate Programs,Taxation Revenues,net_position,1652732,,,1650573,printed,4191,54
+2019,branch,Corporate Programs,Traffic Safety and Automated Enforcement,revenue,50750,,,52851,printed,4191,54
+2019,branch,Corporate Programs,Traffic Safety and Automated Enforcement,net_transfer_to_reserve,50750,,,52851,printed,4191,54
+2019,branch,Corporate Programs,Traffic Safety and Automated Enforcement,net_position,0,,,0,printed,4191,54
+2019,branch,Corporate Programs,Neighbourhood Renewal Program - Dedicated Tax-Levy Contribution,revenue,0,,,0,printed,4191,54
+2019,branch,Corporate Programs,Neighbourhood Renewal Program - Dedicated Tax-Levy Contribution,expense,155946,,,155946,printed,4191,54
+2019,branch,Corporate Programs,Neighbourhood Renewal Program - Dedicated Tax-Levy Contribution,net_position,-155946,,,-155946,printed,4191,54
+2019,branch,Corporate Programs,Valley Line LRT - Dedicated Tax-Levy Contribution,revenue,0,,,0,printed,4191,54
+2019,branch,Corporate Programs,Valley Line LRT - Dedicated Tax-Levy Contribution,expense,35800,,,35800,printed,4191,54
+2019,branch,Corporate Programs,Valley Line LRT - Dedicated Tax-Levy Contribution,net_position,-35800,,,-35800,printed,4191,54
+2019,department,Corporate Programs,,revenue,2366389,,,2362841,printed,4191,54
+2019,department,Corporate Programs,,expense,710041,,,710472,printed,4191,54
+2019,department,Corporate Programs,,net_position,1656348,,,1652369,printed,4191,54
+2019,branch,Police Services,Police Services,revenue,96957,,,94470,printed,4191,54
+2019,branch,Police Services,Police Services,expense,454581,,,451011,printed,4191,54
+2019,branch,Police Services,Police Services,net_transfer_to_reserve,0,,,1083,printed,4191,54
+2019,branch,Police Services,Police Services,net_position,-357624,,,-357624,printed,4191,54
+2019,department,Police Services,,revenue,96957,,,94470,printed,4191,54
+2019,department,Police Services,,expense,454581,,,451011,printed,4191,54
+2019,department,Police Services,,net_transfer_to_reserve,0,,,1083,printed,4191,54
+2019,department,Police Services,,net_position,-357624,,,-357624,printed,4191,54
+2019,total,,,revenue,2973035,,,2916194,printed,4191,54
+2019,total,,,expense,2973035,,,2895989,printed,4191,54
+2019,total,,,net_position,0,,,20205,printed,4191,54
+2020,branch,Citizen Services,Community and Recreation Facilities,revenue,68127,-37649,30478,31017,printed,84632,33
+2020,branch,Citizen Services,Community and Recreation Facilities,expense,129757,-28559,101198,93144,printed,84632,33
+2020,branch,Citizen Services,Community and Recreation Facilities,net_position,-61630,-9090,-70720,-62127,printed,84632,33
+2020,branch,Citizen Services,Community Standards and Neighbourhoods,revenue,7424,0,7424,6410,printed,84632,33
+2020,branch,Citizen Services,Community Standards and Neighbourhoods,expense,52456,-1331,51125,47816,printed,84632,33
+2020,branch,Citizen Services,Community Standards and Neighbourhoods,net_position,-45032,1331,-43701,-41406,printed,84632,33
+2020,branch,Citizen Services,Fire Rescue Services,revenue,1367,0,1367,2887,printed,84632,33
+2020,branch,Citizen Services,Fire Rescue Services,expense,227035,-531,226504,230433,printed,84632,33
+2020,branch,Citizen Services,Fire Rescue Services,net_position,-225668,531,-225137,-227546,printed,84632,33
+2020,branch,Citizen Services,Integrated Strategic Development,revenue,46,0,46,0,printed,84632,33
+2020,branch,Citizen Services,Integrated Strategic Development,expense,6808,-454,6354,6203,printed,84632,33
+2020,branch,Citizen Services,Integrated Strategic Development,net_position,-6762,454,-6308,-6203,printed,84632,33
+2020,branch,Citizen Services,Social Development,revenue,46879,0,46879,41959,printed,84632,33
+2020,branch,Citizen Services,Social Development,expense,84282,-1874,82408,74779,printed,84632,33
+2020,branch,Citizen Services,Social Development,net_position,-37403,1874,-35529,-32820,printed,84632,33
+2020,department,Citizen Services,,revenue,123843,-37649,86194,82273,printed,84632,33
+2020,department,Citizen Services,,expense,500338,-32749,467589,452375,printed,84632,33
+2020,department,Citizen Services,,net_position,-376495,-4900,-381395,-370102,printed,84632,33
+2020,branch,City Operations,Business Performance and Customer Experience,revenue,0,0,0,0,printed,84632,33
+2020,branch,City Operations,Business Performance and Customer Experience,expense,2522,0,2522,2144,printed,84632,33
+2020,branch,City Operations,Business Performance and Customer Experience,net_position,-2522,0,-2522,-2144,printed,84632,33
+2020,branch,City Operations,Edmonton Transit,revenue,140815,-56674,84141,64057,printed,84632,33
+2020,branch,City Operations,Edmonton Transit,expense,370001,-23474,346527,342245,printed,84632,33
+2020,branch,City Operations,Edmonton Transit,net_position,-229186,-33200,-262386,-278188,printed,84632,33
+2020,branch,City Operations,Fleet and Facility Services,revenue,17141,0,17141,17785,printed,84632,33
+2020,branch,City Operations,Fleet and Facility Services,expense,85336,-6037,79299,75984,printed,84632,33
+2020,branch,City Operations,Fleet and Facility Services,net_position,-68195,6037,-62158,-58199,printed,84632,33
+2020,branch,City Operations,Parks and Road Services,revenue,50708,-13970,36738,34816,printed,84632,33
+2020,branch,City Operations,Parks and Road Services,expense,186515,-11040,175475,175321,printed,84632,33
+2020,branch,City Operations,Parks and Road Services,net_position,-135807,-2930,-138737,-140505,printed,84632,33
+2020,branch,City Operations,Snow and Ice Control,revenue,13,0,13,5,printed,84632,33
+2020,branch,City Operations,Snow and Ice Control,expense,60237,-507,59730,60668,printed,84632,33
+2020,branch,City Operations,Snow and Ice Control,net_position,-60224,507,-59717,-60663,printed,84632,33
+2020,branch,City Operations,41 Avenue/Queen Elizabeth Highway 2 Interchange,revenue,1406,0,1406,0,printed,84632,33
+2020,branch,City Operations,41 Avenue/Queen Elizabeth Highway 2 Interchange,expense,1406,0,1406,10,printed,84632,33
+2020,branch,City Operations,41 Avenue/Queen Elizabeth Highway 2 Interchange,net_position,0,0,0,-10,printed,84632,33
+2020,department,City Operations,,revenue,210083,-70644,139439,116663,printed,84632,33
+2020,department,City Operations,,expense,706017,-41058,664959,656372,printed,84632,33
+2020,department,City Operations,,net_position,-495934,-29586,-525520,-539709,printed,84632,33
+2020,branch,Communications and Engagement,Engagement,revenue,118,0,118,0,printed,84632,34
+2020,branch,Communications and Engagement,Engagement,expense,19392,-562,18830,17837,printed,84632,34
+2020,branch,Communications and Engagement,Engagement,net_position,-19274,562,-18712,-17837,printed,84632,34
+2020,branch,Communications and Engagement,External and Intergovernmental Relations,revenue,0,0,0,0,printed,84632,34
+2020,branch,Communications and Engagement,External and Intergovernmental Relations,expense,3289,-499,2790,1995,printed,84632,34
+2020,branch,Communications and Engagement,External and Intergovernmental Relations,net_position,-3289,499,-2790,-1995,printed,84632,34
+2020,branch,Communications and Engagement,Reputation and Brand,revenue,63,0,63,63,printed,84632,34
+2020,branch,Communications and Engagement,Reputation and Brand,expense,2650,-81,2569,2351,printed,84632,34
+2020,branch,Communications and Engagement,Reputation and Brand,net_position,-2587,81,-2506,-2288,printed,84632,34
+2020,branch,Communications and Engagement,Integrated Marketing Communications,revenue,1338,-43,1295,556,printed,84632,34
+2020,branch,Communications and Engagement,Integrated Marketing Communications,expense,10611,-522,10089,10377,printed,84632,34
+2020,branch,Communications and Engagement,Integrated Marketing Communications,net_position,-9273,479,-8794,-9821,printed,84632,34
+2020,department,Communications and Engagement,,revenue,1519,-43,1476,619,printed,84632,34
+2020,department,Communications and Engagement,,expense,35942,-1664,34278,32560,printed,84632,34
+2020,department,Communications and Engagement,,net_position,-34423,1621,-32802,-31941,printed,84632,34
+2020,branch,Employee Services,Workforce Safety and Employee Health,revenue,0,0,0,0,printed,84632,34
+2020,branch,Employee Services,Workforce Safety and Employee Health,expense,6419,-182,6237,6098,printed,84632,34
+2020,branch,Employee Services,Workforce Safety and Employee Health,net_position,-6419,182,-6237,-6098,printed,84632,34
+2020,branch,Employee Services,"Talent Acquisition, Service and Solutions",revenue,130,0,130,127,printed,84632,34
+2020,branch,Employee Services,"Talent Acquisition, Service and Solutions",expense,13239,-406,12833,12124,printed,84632,34
+2020,branch,Employee Services,"Talent Acquisition, Service and Solutions",net_position,-13109,406,-12703,-11997,printed,84632,34
+2020,branch,Employee Services,Organizational Design and Development,revenue,0,0,0,0,printed,84632,34
+2020,branch,Employee Services,Organizational Design and Development,expense,3747,-254,3493,3604,printed,84632,34
+2020,branch,Employee Services,Organizational Design and Development,net_position,-3747,254,-3493,-3604,printed,84632,34
+2020,branch,Employee Services,Employee Relations and Compensation,revenue,0,0,0,0,printed,84632,34
+2020,branch,Employee Services,Employee Relations and Compensation,expense,4330,-149,4181,4305,printed,84632,34
+2020,branch,Employee Services,Employee Relations and Compensation,net_position,-4330,149,-4181,-4305,printed,84632,34
+2020,department,Employee Services,,revenue,130,0,130,127,printed,84632,34
+2020,department,Employee Services,,expense,27735,-991,26744,26131,printed,84632,34
+2020,department,Employee Services,,net_position,-27605,991,-26614,-26004,printed,84632,34
+2020,branch,Financial and Corporate Services,Assessment and Taxation,revenue,0,0,0,0,printed,84632,34
+2020,branch,Financial and Corporate Services,Assessment and Taxation,expense,20948,-1157,19791,18918,printed,84632,34
+2020,branch,Financial and Corporate Services,Assessment and Taxation,net_position,-20948,1157,-19791,-18918,printed,84632,34
+2020,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,revenue,380,0,380,584,printed,84632,34
+2020,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,expense,14488,-420,14068,15933,printed,84632,34
+2020,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,net_position,-14108,420,-13688,-15349,printed,84632,34
+2020,branch,Financial and Corporate Services,Financial Services,revenue,1722,0,1722,1542,printed,84632,34
+2020,branch,Financial and Corporate Services,Financial Services,expense,38404,-879,37525,36818,printed,84632,34
+2020,branch,Financial and Corporate Services,Financial Services,net_position,-36682,879,-35803,-35276,printed,84632,34
+2020,branch,Financial and Corporate Services,Open City and Technology,revenue,394,0,394,522,printed,84632,34
+2020,branch,Financial and Corporate Services,Open City and Technology,expense,52702,-2243,50459,50248,printed,84632,34
+2020,branch,Financial and Corporate Services,Open City and Technology,net_position,-52308,2243,-50065,-49726,printed,84632,34
+2020,branch,Financial and Corporate Services,Real Estate,revenue,12165,0,12165,10162,printed,84632,34
+2020,branch,Financial and Corporate Services,Real Estate,expense,40883,-412,40471,35260,printed,84632,34
+2020,branch,Financial and Corporate Services,Real Estate,net_position,-28718,412,-28306,-25098,printed,84632,34
+2020,department,Financial and Corporate Services,,revenue,14661,0,14661,12810,printed,84632,34
+2020,department,Financial and Corporate Services,,expense,167425,-5111,162314,157177,printed,84632,34
+2020,department,Financial and Corporate Services,,net_position,-152764,5111,-147653,-144367,printed,84632,34
+2020,branch,Integrated Infrastructure Services,Building Great Neighbourhoods and Open Spaces,revenue,0,0,0,2,printed,84632,35
+2020,branch,Integrated Infrastructure Services,Building Great Neighbourhoods and Open Spaces,expense,2508,-41,2467,2747,printed,84632,35
+2020,branch,Integrated Infrastructure Services,Building Great Neighbourhoods and Open Spaces,net_position,-2508,41,-2467,-2745,printed,84632,35
+2020,branch,Integrated Infrastructure Services,Business Planning and Support,revenue,463,0,463,658,printed,84632,35
+2020,branch,Integrated Infrastructure Services,Business Planning and Support,expense,8715,-631,8084,7925,printed,84632,35
+2020,branch,Integrated Infrastructure Services,Business Planning and Support,net_position,-8252,631,-7621,-7267,printed,84632,35
+2020,branch,Integrated Infrastructure Services,Infrastructure Delivery,revenue,0,0,0,0,printed,84632,35
+2020,branch,Integrated Infrastructure Services,Infrastructure Delivery,expense,1765,-32,1733,1555,printed,84632,35
+2020,branch,Integrated Infrastructure Services,Infrastructure Delivery,net_position,-1765,32,-1733,-1555,printed,84632,35
+2020,branch,Integrated Infrastructure Services,Infrastructure Planning and Design,revenue,0,0,0,115,printed,84632,35
+2020,branch,Integrated Infrastructure Services,Infrastructure Planning and Design,expense,9537,-1005,8532,9398,printed,84632,35
+2020,branch,Integrated Infrastructure Services,Infrastructure Planning and Design,net_position,-9537,1005,-8532,-9283,printed,84632,35
+2020,branch,Integrated Infrastructure Services,LRT Expansion and Renewal,revenue,713,0,713,472,printed,84632,35
+2020,branch,Integrated Infrastructure Services,LRT Expansion and Renewal,expense,2510,-2,2508,2022,printed,84632,35
+2020,branch,Integrated Infrastructure Services,LRT Expansion and Renewal,net_position,-1797,2,-1795,-1550,printed,84632,35
+2020,department,Integrated Infrastructure Services,,revenue,1176,0,1176,1247,printed,84632,35
+2020,department,Integrated Infrastructure Services,,expense,25035,-1711,23324,23647,printed,84632,35
+2020,department,Integrated Infrastructure Services,,net_position,-23859,1711,-22148,-22400,printed,84632,35
+2020,branch,Urban Form and Corporate Strategic Development,City Planning,revenue,47598,0,47598,34342,printed,84632,35
+2020,branch,Urban Form and Corporate Strategic Development,City Planning,expense,65914,-2358,63556,48667,printed,84632,35
+2020,branch,Urban Form and Corporate Strategic Development,City Planning,net_position,-18316,2358,-15958,-14325,printed,84632,35
+2020,branch,Urban Form and Corporate Strategic Development,Corporate Strategy,revenue,850,0,850,133,printed,84632,35
+2020,branch,Urban Form and Corporate Strategic Development,Corporate Strategy,expense,6979,-727,6252,3880,printed,84632,35
+2020,branch,Urban Form and Corporate Strategic Development,Corporate Strategy,net_position,-6129,727,-5402,-3747,printed,84632,35
+2020,branch,Urban Form and Corporate Strategic Development,Development Services,revenue,72025,-15000,57025,57503,printed,84632,35
+2020,branch,Urban Form and Corporate Strategic Development,Development Services,expense,82288,-6223,76065,63169,printed,84632,35
+2020,branch,Urban Form and Corporate Strategic Development,Development Services,net_transfer_to_reserve,-4394,-10589,-14983,1192,printed,84632,35
+2020,branch,Urban Form and Corporate Strategic Development,Development Services,net_position,-5869,1812,-4057,-6858,printed,84632,35
+2020,branch,Urban Form and Corporate Strategic Development,Economic and Environmental Sustainability,revenue,3100,0,3100,1240,printed,84632,35
+2020,branch,Urban Form and Corporate Strategic Development,Economic and Environmental Sustainability,expense,34928,-1649,33279,23173,printed,84632,35
+2020,branch,Urban Form and Corporate Strategic Development,Economic and Environmental Sustainability,net_position,-31828,1649,-30179,-21933,printed,84632,35
+2020,department,Urban Form and Corporate Strategic Development,,revenue,123573,-15000,108573,93218,printed,84632,35
+2020,department,Urban Form and Corporate Strategic Development,,expense,185715,-21546,164169,140081,printed,84632,35
+2020,department,Urban Form and Corporate Strategic Development,,net_position,-62142,6546,-55596,-46863,printed,84632,35
+2020,branch,Office of the City Manager,City Manager,revenue,0,0,0,0,printed,84632,36
+2020,branch,Office of the City Manager,City Manager,expense,2025,-150,1875,1950,printed,84632,36
+2020,branch,Office of the City Manager,City Manager,net_position,-2025,150,-1875,-1950,printed,84632,36
+2020,branch,Office of the City Manager,Office of the City Clerk,revenue,733,0,733,671,printed,84632,36
+2020,branch,Office of the City Manager,Office of the City Clerk,expense,12419,-511,11908,13001,printed,84632,36
+2020,branch,Office of the City Manager,Office of the City Clerk,net_position,-11686,511,-11175,-12330,printed,84632,36
+2020,branch,Office of the City Manager,Legal Services,revenue,0,0,0,0,printed,84632,36
+2020,branch,Office of the City Manager,Legal Services,expense,12155,-316,11839,11837,printed,84632,36
+2020,branch,Office of the City Manager,Legal Services,net_position,-12155,316,-11839,-11837,printed,84632,36
+2020,department,Office of the City Manager,,revenue,733,0,733,671,printed,84632,36
+2020,department,Office of the City Manager,,expense,26599,-977,25622,26788,printed,84632,36
+2020,department,Office of the City Manager,,net_position,-25866,977,-24889,-26117,printed,84632,36
+2020,branch,Mayor and Councillor Offices,Mayor and Councillor Offices,revenue,12,0,12,26,printed,84632,36
+2020,branch,Mayor and Councillor Offices,Mayor and Councillor Offices,expense,6950,-695,6255,5875,printed,84632,36
+2020,branch,Mayor and Councillor Offices,Mayor and Councillor Offices,net_position,-6938,695,-6243,-5849,printed,84632,36
+2020,department,Mayor and Councillor Offices,,revenue,12,0,12,26,printed,84632,36
+2020,department,Mayor and Councillor Offices,,expense,6950,-695,6255,5875,printed,84632,36
+2020,department,Mayor and Councillor Offices,,net_position,-6938,695,-6243,-5849,printed,84632,36
+2020,branch,Office of the City Auditor,Office of the City Auditor,revenue,0,0,0,0,printed,84632,36
+2020,branch,Office of the City Auditor,Office of the City Auditor,expense,2661,0,2661,2789,printed,84632,36
+2020,branch,Office of the City Auditor,Office of the City Auditor,net_position,-2661,0,-2661,-2789,printed,84632,36
+2020,department,Office of the City Auditor,,revenue,0,0,0,0,printed,84632,36
+2020,department,Office of the City Auditor,,expense,2661,0,2661,2789,printed,84632,36
+2020,department,Office of the City Auditor,,net_position,-2661,0,-2661,-2789,printed,84632,36
+2020,branch,Boards and Authorities,Boards and Authorities,revenue,3271,0,3271,1,printed,84632,36
+2020,branch,Boards and Authorities,Boards and Authorities,expense,107342,0,107342,103525,printed,84632,36
+2020,branch,Boards and Authorities,Boards and Authorities,net_position,-104071,0,-104071,-103524,printed,84632,36
+2020,department,Boards and Authorities,,revenue,3271,0,3271,1,printed,84632,36
+2020,department,Boards and Authorities,,expense,107342,0,107342,103525,printed,84632,36
+2020,department,Boards and Authorities,,net_position,-104071,0,-104071,-103524,printed,84632,36
+2020,branch,Corporate Programs,Capital Project Financing,revenue,253686,0,253686,257981,printed,84632,37
+2020,branch,Corporate Programs,Capital Project Financing,expense,418983,-46520,372463,377101,printed,84632,37
+2020,branch,Corporate Programs,Capital Project Financing,net_position,-165297,46520,-118777,-119120,printed,84632,37
+2020,branch,Corporate Programs,Corporate Expenses,revenue,987,0,987,1008,printed,84632,37
+2020,branch,Corporate Programs,Corporate Expenses,expense,25919,10434,36353,22479,printed,84632,37
+2020,branch,Corporate Programs,Corporate Expenses,net_position,-24932,-10434,-35366,-21471,printed,84632,37
+2020,branch,Corporate Programs,Corporate Revenues,revenue,556605,-17041,539564,553605,printed,84632,37
+2020,branch,Corporate Programs,Corporate Revenues,expense,163268,0,163268,162771,printed,84632,37
+2020,branch,Corporate Programs,Corporate Revenues,net_position,393337,-17041,376296,390834,printed,84632,37
+2020,branch,Corporate Programs,Taxation Expense,revenue,5000,-2211,2789,5046,printed,84632,37
+2020,branch,Corporate Programs,Taxation Expense,expense,12300,0,12300,10900,printed,84632,37
+2020,branch,Corporate Programs,Taxation Expense,net_position,-7300,-2211,-9511,-5854,printed,84632,37
+2020,branch,Corporate Programs,Taxation Revenues,revenue,1696003,0,1696003,1694503,printed,84632,37
+2020,branch,Corporate Programs,Taxation Revenues,expense,0,0,0,0,printed,84632,37
+2020,branch,Corporate Programs,Taxation Revenues,net_position,1696003,0,1696003,1694503,printed,84632,37
+2020,branch,Corporate Programs,Traffic Safety and Automated Enforcement,revenue,45690,0,45690,49536,printed,84632,37
+2020,branch,Corporate Programs,Traffic Safety and Automated Enforcement,net_transfer_to_reserve,45690,0,45690,49536,printed,84632,37
+2020,branch,Corporate Programs,Traffic Safety and Automated Enforcement,net_position,0,0,0,0,printed,84632,37
+2020,branch,Corporate Programs,Neighbourhood Renewal Program - Dedicated Tax-Levy Contribution,revenue,0,0,0,0,printed,84632,37
+2020,branch,Corporate Programs,Neighbourhood Renewal Program - Dedicated Tax-Levy Contribution,expense,155946,0,155946,155946,printed,84632,37
+2020,branch,Corporate Programs,Neighbourhood Renewal Program - Dedicated Tax-Levy Contribution,net_position,-155946,0,-155946,-155946,printed,84632,37
+2020,branch,Corporate Programs,Valley Line LRT - Dedicated Tax-Levy Contribution,revenue,0,0,0,0,printed,84632,37
+2020,branch,Corporate Programs,Valley Line LRT - Dedicated Tax-Levy Contribution,expense,46100,0,46100,46100,printed,84632,37
+2020,branch,Corporate Programs,Valley Line LRT - Dedicated Tax-Levy Contribution,net_position,-46100,0,-46100,-46100,printed,84632,37
+2020,department,Corporate Programs,,revenue,2557971,-19252,2538719,2561679,printed,84632,37
+2020,department,Corporate Programs,,expense,868206,-36086,832120,824833,printed,84632,37
+2020,department,Corporate Programs,,net_position,1689765,16834,1706599,1736846,printed,84632,37
+2020,branch,Police Services,Police Services,revenue,96946,0,96946,92862,printed,84632,37
+2020,branch,Police Services,Police Services,expense,473953,0,473953,467620,printed,84632,37
+2020,branch,Police Services,Police Services,net_transfer_to_reserve,0,0,0,2249,printed,84632,37
+2020,branch,Police Services,Police Services,net_position,-377007,0,-377007,-377007,printed,84632,37
+2020,department,Police Services,,revenue,96946,0,96946,92862,printed,84632,37
+2020,department,Police Services,,expense,473953,0,473953,467620,printed,84632,37
+2020,department,Police Services,,net_transfer_to_reserve,0,0,0,2249,printed,84632,37
+2020,department,Police Services,,net_position,-377007,0,-377007,-377007,printed,84632,37
+2020,total,,,revenue,3133918,-142588,2991330,2962196,printed,84632,37
+2020,total,,,expense,3133918,-142588,2991330,2922022,printed,84632,37
+2020,total,,,net_position,0,0,0,40174,printed,84632,37
+2021,branch,Citizen Services,Community and Recreation Facilities,revenue,78099,-32860,45239,43413,printed,136571,33
+2021,branch,Citizen Services,Community and Recreation Facilities,expense,134970,-33360,101610,96652,printed,136571,33
+2021,branch,Citizen Services,Community and Recreation Facilities,net_position,-56871,500,-56371,-53239,printed,136571,33
+2021,branch,Citizen Services,Community Standards and Neighbourhoods,revenue,7399,0,7399,5851,printed,136571,33
+2021,branch,Citizen Services,Community Standards and Neighbourhoods,expense,44928,220,45148,42947,printed,136571,33
+2021,branch,Citizen Services,Community Standards and Neighbourhoods,net_position,-37529,-220,-37749,-37096,printed,136571,33
+2021,branch,Citizen Services,Fire Rescue Services,revenue,1517,0,1517,2224,printed,136571,33
+2021,branch,Citizen Services,Fire Rescue Services,expense,225743,414,226157,228369,printed,136571,33
+2021,branch,Citizen Services,Fire Rescue Services,net_position,-224226,-414,-224640,-226145,printed,136571,33
+2021,branch,Citizen Services,Integrated Strategic Development,revenue,46,0,46,0,printed,136571,33
+2021,branch,Citizen Services,Integrated Strategic Development,expense,4494,-114,4380,4622,printed,136571,33
+2021,branch,Citizen Services,Integrated Strategic Development,net_position,-4448,114,-4334,-4622,printed,136571,33
+2021,branch,Citizen Services,Social Development,revenue,84273,0,84273,68431,printed,136571,33
+2021,branch,Citizen Services,Social Development,expense,117487,-220,117267,99106,printed,136571,33
+2021,branch,Citizen Services,Social Development,net_position,-33214,220,-32994,-30675,printed,136571,33
+2021,department,Citizen Services,,revenue,171334,-32860,138474,119919,printed,136571,33
+2021,department,Citizen Services,,expense,527622,-33060,494562,471696,printed,136571,33
+2021,department,Citizen Services,,net_position,-356288,200,-356088,-351777,printed,136571,33
+2021,branch,City Operations,Edmonton Transit,revenue,155032,-63418,91614,67573,printed,136571,34
+2021,branch,City Operations,Edmonton Transit,expense,391021,-4816,386205,356974,printed,136571,34
+2021,branch,City Operations,Edmonton Transit,net_position,-235989,-58602,-294591,-289401,printed,136571,34
+2021,branch,City Operations,Fleet and Facility Services,revenue,17179,-550,16629,15156,printed,136571,34
+2021,branch,City Operations,Fleet and Facility Services,expense,75559,-968,74591,67949,printed,136571,34
+2021,branch,City Operations,Fleet and Facility Services,net_position,-58380,418,-57962,-52793,printed,136571,34
+2021,branch,City Operations,Parks and Road Services,revenue,52690,-10854,41836,34203,printed,136571,34
+2021,branch,City Operations,Parks and Road Services,expense,176826,305,177131,173563,printed,136571,34
+2021,branch,City Operations,Parks and Road Services,net_position,-124136,-11159,-135295,-139360,printed,136571,34
+2021,branch,City Operations,Snow and Ice Control,revenue,63,0,63,37,printed,136571,34
+2021,branch,City Operations,Snow and Ice Control,expense,58070,0,58070,53584,printed,136571,34
+2021,branch,City Operations,Snow and Ice Control,net_position,-58007,0,-58007,-53547,printed,136571,34
+2021,department,City Operations,,revenue,224964,-74822,150142,116969,printed,136571,34
+2021,department,City Operations,,expense,701476,-5479,695997,652070,printed,136571,34
+2021,department,City Operations,,net_position,-476512,-69343,-545855,-535101,printed,136571,34
+2021,branch,Communications and Engagement,Relationships and Customer Access,revenue,471,0,471,366,printed,136571,35
+2021,branch,Communications and Engagement,Relationships and Customer Access,expense,19989,0,19989,17747,printed,136571,35
+2021,branch,Communications and Engagement,Relationships and Customer Access,net_position,-19518,0,-19518,-17381,printed,136571,35
+2021,branch,Communications and Engagement,Reputation and Brand,revenue,129,0,129,29,printed,136571,35
+2021,branch,Communications and Engagement,Reputation and Brand,expense,7310,0,7310,6090,printed,136571,35
+2021,branch,Communications and Engagement,Reputation and Brand,net_position,-7181,0,-7181,-6061,printed,136571,35
+2021,branch,Communications and Engagement,"Research, Engagement and Communications",revenue,1100,0,1100,557,printed,136571,35
+2021,branch,Communications and Engagement,"Research, Engagement and Communications",expense,8757,-117,8640,7311,printed,136571,35
+2021,branch,Communications and Engagement,"Research, Engagement and Communications",net_position,-7657,117,-7540,-6754,printed,136571,35
+2021,department,Communications and Engagement,,revenue,1700,0,1700,952,printed,136571,35
+2021,department,Communications and Engagement,,expense,36056,-117,35939,31148,printed,136571,35
+2021,department,Communications and Engagement,,net_position,-34356,117,-34239,-30196,printed,136571,35
+2021,branch,Employee Services,Workforce Safety and Employee Health,revenue,35,0,35,35,printed,136571,35
+2021,branch,Employee Services,Workforce Safety and Employee Health,expense,6103,-7,6096,6442,printed,136571,35
+2021,branch,Employee Services,Workforce Safety and Employee Health,net_position,-6068,7,-6061,-6407,printed,136571,35
+2021,branch,Employee Services,"Talent Acquisition, Service and Solutions",revenue,90,0,90,90,printed,136571,35
+2021,branch,Employee Services,"Talent Acquisition, Service and Solutions",expense,13066,-174,12892,11701,printed,136571,35
+2021,branch,Employee Services,"Talent Acquisition, Service and Solutions",net_position,-12976,174,-12802,-11611,printed,136571,35
+2021,branch,Employee Services,Organizational Design and Development,revenue,57,0,57,57,printed,136571,35
+2021,branch,Employee Services,Organizational Design and Development,expense,4917,-70,4847,4352,printed,136571,35
+2021,branch,Employee Services,Organizational Design and Development,net_position,-4860,70,-4790,-4295,printed,136571,35
+2021,branch,Employee Services,Employee Relations and Compensation,revenue,29,0,29,29,printed,136571,35
+2021,branch,Employee Services,Employee Relations and Compensation,expense,4596,-3,4593,4959,printed,136571,35
+2021,branch,Employee Services,Employee Relations and Compensation,net_position,-4567,3,-4564,-4930,printed,136571,35
+2021,department,Employee Services,,revenue,211,0,211,211,printed,136571,35
+2021,department,Employee Services,,expense,28682,-254,28428,27454,printed,136571,35
+2021,department,Employee Services,,net_position,-28471,254,-28217,-27243,printed,136571,35
+2021,branch,Financial and Corporate Services,Assessment and Taxation,revenue,0,0,0,0,printed,136571,36
+2021,branch,Financial and Corporate Services,Assessment and Taxation,expense,18311,-51,18260,16697,printed,136571,36
+2021,branch,Financial and Corporate Services,Assessment and Taxation,net_position,-18311,51,-18260,-16697,printed,136571,36
+2021,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,revenue,707,0,707,1131,printed,136571,36
+2021,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,expense,13218,1518,14736,14689,printed,136571,36
+2021,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,net_position,-12511,-1518,-14029,-13558,printed,136571,36
+2021,branch,Financial and Corporate Services,Enterprise Commons,revenue,0,0,0,0,printed,136571,36
+2021,branch,Financial and Corporate Services,Enterprise Commons,expense,22951,0,22951,24722,printed,136571,36
+2021,branch,Financial and Corporate Services,Enterprise Commons,net_position,-22951,0,-22951,-24722,printed,136571,36
+2021,branch,Financial and Corporate Services,Financial Services,revenue,2485,0,2485,2075,printed,136571,36
+2021,branch,Financial and Corporate Services,Financial Services,expense,20405,-99,20306,18092,printed,136571,36
+2021,branch,Financial and Corporate Services,Financial Services,net_position,-17920,99,-17821,-16017,printed,136571,36
+2021,branch,Financial and Corporate Services,Open City and Technology,revenue,1397,0,1397,1528,printed,136571,36
+2021,branch,Financial and Corporate Services,Open City and Technology,expense,42810,-101,42709,43086,printed,136571,36
+2021,branch,Financial and Corporate Services,Open City and Technology,net_position,-41413,101,-41312,-41558,printed,136571,36
+2021,branch,Financial and Corporate Services,Real Estate,revenue,10853,0,10853,8660,printed,136571,36
+2021,branch,Financial and Corporate Services,Real Estate,expense,38830,-81,38749,34809,printed,136571,36
+2021,branch,Financial and Corporate Services,Real Estate,net_position,-27977,81,-27896,-26149,printed,136571,36
+2021,branch,Financial and Corporate Services,Service Innovation and Performance,revenue,230,0,230,221,printed,136571,36
+2021,branch,Financial and Corporate Services,Service Innovation and Performance,expense,12190,0,12190,11193,printed,136571,36
+2021,branch,Financial and Corporate Services,Service Innovation and Performance,net_position,-11960,0,-11960,-10972,printed,136571,36
+2021,department,Financial and Corporate Services,,revenue,15672,0,15672,13615,printed,136571,36
+2021,department,Financial and Corporate Services,,expense,168715,1186,169901,163288,printed,136571,36
+2021,department,Financial and Corporate Services,,net_position,-153043,-1186,-154229,-149673,printed,136571,36
+2021,branch,Integrated Infrastructure Services,Building Great Neighbourhoods,revenue,0,0,0,2,printed,136571,37
+2021,branch,Integrated Infrastructure Services,Building Great Neighbourhoods,expense,2456,-9,2447,2738,printed,136571,37
+2021,branch,Integrated Infrastructure Services,Building Great Neighbourhoods,net_position,-2456,9,-2447,-2736,printed,136571,37
+2021,branch,Integrated Infrastructure Services,Department Strategy,revenue,500,0,500,0,printed,136571,37
+2021,branch,Integrated Infrastructure Services,Department Strategy,expense,5988,-162,5826,4706,printed,136571,37
+2021,branch,Integrated Infrastructure Services,Department Strategy,net_position,-5488,162,-5326,-4706,printed,136571,37
+2021,branch,Integrated Infrastructure Services,Infrastructure Delivery,revenue,387,0,387,1325,printed,136571,37
+2021,branch,Integrated Infrastructure Services,Infrastructure Delivery,expense,2731,-5,2726,1314,printed,136571,37
+2021,branch,Integrated Infrastructure Services,Infrastructure Delivery,net_position,-2344,5,-2339,11,printed,136571,37
+2021,branch,Integrated Infrastructure Services,Infrastructure Planning and Design,revenue,1571,0,1571,1167,printed,136571,37
+2021,branch,Integrated Infrastructure Services,Infrastructure Planning and Design,expense,9863,-54,9809,11685,printed,136571,37
+2021,branch,Integrated Infrastructure Services,Infrastructure Planning and Design,net_position,-8292,54,-8238,-10518,printed,136571,37
+2021,branch,Integrated Infrastructure Services,LRT Expansion and Renewal,revenue,455,0,455,510,printed,136571,37
+2021,branch,Integrated Infrastructure Services,LRT Expansion and Renewal,expense,1127,-3,1124,379,printed,136571,37
+2021,branch,Integrated Infrastructure Services,LRT Expansion and Renewal,net_position,-672,3,-669,131,printed,136571,37
+2021,branch,Integrated Infrastructure Services,Blatchford Redevelopment Office,revenue,0,0,0,0,printed,136571,37
+2021,branch,Integrated Infrastructure Services,Blatchford Redevelopment Office,expense,173,0,173,169,printed,136571,37
+2021,branch,Integrated Infrastructure Services,Blatchford Redevelopment Office,net_position,-173,0,-173,-169,printed,136571,37
+2021,department,Integrated Infrastructure Services,,revenue,2913,0,2913,3004,printed,136571,37
+2021,department,Integrated Infrastructure Services,,expense,22338,-233,22105,20991,printed,136571,37
+2021,department,Integrated Infrastructure Services,,net_position,-19425,233,-19192,-17987,printed,136571,37
+2021,branch,Urban Planning and Economy,Planning and Environment Services,revenue,42457,0,42457,32615,printed,136571,38
+2021,branch,Urban Planning and Economy,Planning and Environment Services,expense,74692,-1519,73173,54490,printed,136571,38
+2021,branch,Urban Planning and Economy,Planning and Environment Services,net_position,-32235,1519,-30716,-21875,printed,136571,38
+2021,branch,Urban Planning and Economy,Development Services,revenue,83283,0,83283,69581,printed,136571,38
+2021,branch,Urban Planning and Economy,Development Services,expense,86173,-1,86172,61445,printed,136571,38
+2021,branch,Urban Planning and Economy,Development Services,net_transfer_to_reserve,2014,0,2014,13661,printed,136571,38
+2021,branch,Urban Planning and Economy,Development Services,net_position,-4904,1,-4903,-5525,printed,136571,38
+2021,branch,Urban Planning and Economy,Economic Investment Services,revenue,17812,0,17812,14270,printed,136571,38
+2021,branch,Urban Planning and Economy,Economic Investment Services,expense,29743,0,29743,24547,printed,136571,38
+2021,branch,Urban Planning and Economy,Economic Investment Services,net_position,-11931,0,-11931,-10277,printed,136571,38
+2021,department,Urban Planning and Economy,,revenue,141538,0,141538,102805,printed,136571,38
+2021,department,Urban Planning and Economy,,expense,190608,-1520,189088,140482,printed,136571,38
+2021,department,Urban Planning and Economy,,net_position,-49070,1520,-47550,-37677,printed,136571,38
+2021,branch,Office of the City Manager,City Manager,revenue,2900,0,2900,2923,printed,136571,39
+2021,branch,Office of the City Manager,City Manager,expense,5369,-10,5359,5004,printed,136571,39
+2021,branch,Office of the City Manager,City Manager,net_position,-2469,10,-2459,-2081,printed,136571,39
+2021,branch,Office of the City Manager,Office of the City Clerk,revenue,4320,0,4320,4524,printed,136571,39
+2021,branch,Office of the City Manager,Office of the City Clerk,expense,19018,291,19309,19557,printed,136571,39
+2021,branch,Office of the City Manager,Office of the City Clerk,net_position,-14698,-291,-14989,-15033,printed,136571,39
+2021,branch,Office of the City Manager,Legal Services,revenue,523,0,523,423,printed,136571,39
+2021,branch,Office of the City Manager,Legal Services,expense,12094,250,12344,11607,printed,136571,39
+2021,branch,Office of the City Manager,Legal Services,net_position,-11571,-250,-11821,-11184,printed,136571,39
+2021,department,Office of the City Manager,,revenue,7743,0,7743,7870,printed,136571,39
+2021,department,Office of the City Manager,,expense,36481,531,37012,36168,printed,136571,39
+2021,department,Office of the City Manager,,net_position,-28738,-531,-29269,-28298,printed,136571,39
+2021,branch,Mayor and Councillor Offices,Mayor and Councillor Offices,revenue,0,0,0,-19,printed,136571,39
+2021,branch,Mayor and Councillor Offices,Mayor and Councillor Offices,expense,6963,0,6963,5818,printed,136571,39
+2021,branch,Mayor and Councillor Offices,Mayor and Councillor Offices,net_position,-6963,0,-6963,-5837,printed,136571,39
+2021,department,Mayor and Councillor Offices,,revenue,0,0,0,-19,printed,136571,39
+2021,department,Mayor and Councillor Offices,,expense,6963,0,6963,5818,printed,136571,39
+2021,department,Mayor and Councillor Offices,,net_position,-6963,0,-6963,-5837,printed,136571,39
+2021,branch,Office of the City Auditor,Office of the City Auditor,revenue,0,0,0,0,printed,136571,39
+2021,branch,Office of the City Auditor,Office of the City Auditor,expense,2673,-3,2670,2603,printed,136571,39
+2021,branch,Office of the City Auditor,Office of the City Auditor,net_position,-2673,3,-2670,-2603,printed,136571,39
+2021,department,Office of the City Auditor,,revenue,0,0,0,0,printed,136571,39
+2021,department,Office of the City Auditor,,expense,2673,-3,2670,2603,printed,136571,39
+2021,department,Office of the City Auditor,,net_position,-2673,3,-2670,-2603,printed,136571,39
+2021,branch,Boards and Authorities,Boards and Authorities,revenue,13171,0,13171,12000,printed,136571,39
+2021,branch,Boards and Authorities,Boards and Authorities,expense,118837,-863,117974,116291,printed,136571,39
+2021,branch,Boards and Authorities,Boards and Authorities,net_position,-105666,863,-104803,-104291,printed,136571,39
+2021,department,Boards and Authorities,,revenue,13171,0,13171,12000,printed,136571,39
+2021,department,Boards and Authorities,,expense,118837,-863,117974,116291,printed,136571,39
+2021,department,Boards and Authorities,,net_position,-105666,863,-104803,-104291,printed,136571,39
+2021,branch,Corporate Programs,Capital Project Financing,revenue,236131,-2587,233544,263723,printed,136571,40
+2021,branch,Corporate Programs,Capital Project Financing,expense,418306,0,418306,448990,printed,136571,40
+2021,branch,Corporate Programs,Capital Project Financing,net_position,-182175,-2587,-184762,-185267,printed,136571,40
+2021,branch,Corporate Programs,Corporate Expenses,revenue,1209,0,1209,1286,printed,136571,40
+2021,branch,Corporate Programs,Corporate Expenses,expense,61618,0,61618,54113,printed,136571,40
+2021,branch,Corporate Programs,Corporate Expenses,net_position,-60409,0,-60409,-52827,printed,136571,40
+2021,branch,Corporate Programs,Corporate Revenues,revenue,404535,71157,475692,487533,printed,136571,40
+2021,branch,Corporate Programs,Corporate Revenues,expense,7350,0,7350,15348,printed,136571,40
+2021,branch,Corporate Programs,Corporate Revenues,net_position,397185,71157,468342,472185,printed,136571,40
+2021,branch,Corporate Programs,Taxation Expense,revenue,5000,-1000,4000,5088,printed,136571,40
+2021,branch,Corporate Programs,Taxation Expense,expense,12300,-300,12000,8584,printed,136571,40
+2021,branch,Corporate Programs,Taxation Expense,net_position,-7300,-700,-8000,-3496,printed,136571,40
+2021,branch,Corporate Programs,Taxation Revenues,revenue,1715248,0,1715248,1713302,printed,136571,40
+2021,branch,Corporate Programs,Taxation Revenues,expense,0,0,0,0,printed,136571,40
+2021,branch,Corporate Programs,Taxation Revenues,net_position,1715248,0,1715248,1713302,printed,136571,40
+2021,branch,Corporate Programs,Traffic Safety and Automated Enforcement,revenue,40880,0,40880,29109,printed,136571,40
+2021,branch,Corporate Programs,Traffic Safety and Automated Enforcement,net_transfer_to_reserve,40880,0,40880,29109,printed,136571,40
+2021,branch,Corporate Programs,Traffic Safety and Automated Enforcement,net_position,0,0,0,0,printed,136571,40
+2021,branch,Corporate Programs,Neighbourhood Renewal Program - Dedicated Tax-Levy Contribution,revenue,0,0,0,0,printed,136571,40
+2021,branch,Corporate Programs,Neighbourhood Renewal Program - Dedicated Tax-Levy Contribution,expense,161326,0,161326,161326,printed,136571,40
+2021,branch,Corporate Programs,Neighbourhood Renewal Program - Dedicated Tax-Levy Contribution,net_position,-161326,0,-161326,-161326,printed,136571,40
+2021,branch,Corporate Programs,Valley Line LRT - Dedicated Tax-Levy Contribution,revenue,0,0,0,0,printed,136571,40
+2021,branch,Corporate Programs,Valley Line LRT - Dedicated Tax-Levy Contribution,expense,51400,0,51400,51400,printed,136571,40
+2021,branch,Corporate Programs,Valley Line LRT - Dedicated Tax-Levy Contribution,net_position,-51400,0,-51400,-51400,printed,136571,40
+2021,department,Corporate Programs,,revenue,2403003,67570,2470573,2500041,printed,136571,40
+2021,department,Corporate Programs,,expense,753180,-300,752880,768870,printed,136571,40
+2021,department,Corporate Programs,,net_position,1649823,67870,1717693,1731171,printed,136571,40
+2021,branch,Police Services,Police Services,revenue,98965,0,98965,92034,printed,136571,41
+2021,branch,Police Services,Police Services,expense,487583,0,487583,480652,printed,136571,41
+2021,branch,Police Services,Police Services,net_transfer_to_reserve,0,0,0,0,printed,136571,41
+2021,branch,Police Services,Police Services,net_position,-388618,0,-388618,-388618,printed,136571,41
+2021,department,Police Services,,revenue,98965,0,98965,92034,printed,136571,41
+2021,department,Police Services,,expense,487583,0,487583,480652,printed,136571,41
+2021,department,Police Services,,net_transfer_to_reserve,0,0,0,0,printed,136571,41
+2021,department,Police Services,,net_position,-388618,0,-388618,-388618,printed,136571,41
+2021,total,,,revenue,3081214,-40112,3041102,2969401,printed,136571,41
+2021,total,,,expense,3081214,-40112,3041102,2917531,printed,136571,41
+2021,total,,,net_position,0,0,0,51870,printed,136571,41
+2022,branch,Community Services,Community Recreation and Culture,revenue,70136,-12965,57171,65050,printed,178634,38
+2022,branch,Community Services,Community Recreation and Culture,expense,140126,-1527,138599,133317,printed,178634,38
+2022,branch,Community Services,Community Recreation and Culture,net_position,-69990,-11438,-81428,-68267,printed,178634,38
+2022,branch,Community Services,Community Standards and Neighbourhoods,revenue,9996,0,9996,7353,printed,178634,38
+2022,branch,Community Services,Community Standards and Neighbourhoods,expense,50209,0,50209,48395,printed,178634,38
+2022,branch,Community Services,Community Standards and Neighbourhoods,net_position,-40213,0,-40213,-41042,printed,178634,38
+2022,branch,Community Services,Social Development,revenue,82127,0,82127,54760,printed,178634,38
+2022,branch,Community Services,Social Development,expense,128481,1400,129881,94304,printed,178634,38
+2022,branch,Community Services,Social Development,net_position,-46354,-1400,-47754,-39544,printed,178634,38
+2022,department,Community Services,,revenue,162259,-12965,149294,127163,printed,178634,38
+2022,department,Community Services,,expense,317816,873,318689,276016,printed,178634,38
+2022,department,Community Services,,net_position,-155557,-13838,-169395,-148853,printed,178634,38
+2022,branch,City Operations,Edmonton Transit,revenue,163794,-53716,110078,96989,printed,178634,38
+2022,branch,City Operations,Edmonton Transit,expense,399265,5965,405230,385296,printed,178634,38
+2022,branch,City Operations,Edmonton Transit,net_position,-235471,-59681,-295152,-288307,printed,178634,38
+2022,branch,City Operations,Fleet and Facility Services,revenue,4813,0,4813,8660,printed,178634,38
+2022,branch,City Operations,Fleet and Facility Services,expense,58314,500,58814,70509,printed,178634,38
+2022,branch,City Operations,Fleet and Facility Services,net_position,-53501,-500,-54001,-61849,printed,178634,38
+2022,branch,City Operations,Parks and Road Services,revenue,48910,-11264,37646,36419,printed,178634,38
+2022,branch,City Operations,Parks and Road Services,expense,183139,3635,186774,191819,printed,178634,38
+2022,branch,City Operations,Parks and Road Services,net_position,-134229,-14899,-149128,-155400,printed,178634,38
+2022,branch,City Operations,Snow and Ice Control,revenue,23108,0,23108,22964,printed,178634,38
+2022,branch,City Operations,Snow and Ice Control,expense,79474,0,79474,97571,printed,178634,38
+2022,branch,City Operations,Snow and Ice Control,net_position,-56366,0,-56366,-74607,printed,178634,38
+2022,department,City Operations,,revenue,240625,-64980,175645,165032,printed,178634,38
+2022,department,City Operations,,expense,720192,10100,730292,745195,printed,178634,38
+2022,department,City Operations,,net_position,-479567,-75080,-554647,-580163,printed,178634,38
+2022,branch,Communications and Engagement,Relationships and Customer Access,revenue,866,0,866,366,printed,178634,39
+2022,branch,Communications and Engagement,Relationships and Customer Access,expense,20415,0,20415,18352,printed,178634,39
+2022,branch,Communications and Engagement,Relationships and Customer Access,net_position,-19549,0,-19549,-17986,printed,178634,39
+2022,branch,Communications and Engagement,Reputation and Brand,revenue,848,0,848,305,printed,178634,39
+2022,branch,Communications and Engagement,Reputation and Brand,expense,7884,0,7884,7131,printed,178634,39
+2022,branch,Communications and Engagement,Reputation and Brand,net_position,-7036,0,-7036,-6826,printed,178634,39
+2022,branch,Communications and Engagement,"Research, Engagement and Communications",revenue,829,0,829,399,printed,178634,39
+2022,branch,Communications and Engagement,"Research, Engagement and Communications",expense,8372,0,8372,7654,printed,178634,39
+2022,branch,Communications and Engagement,"Research, Engagement and Communications",net_position,-7543,0,-7543,-7255,printed,178634,39
+2022,department,Communications and Engagement,,revenue,2543,0,2543,1070,printed,178634,39
+2022,department,Communications and Engagement,,expense,36671,0,36671,33137,printed,178634,39
+2022,department,Communications and Engagement,,net_position,-34128,0,-34128,-32067,printed,178634,39
+2022,branch,Employee Services,Workforce Safety and Employee Health,revenue,35,0,35,35,printed,178634,39
+2022,branch,Employee Services,Workforce Safety and Employee Health,expense,6631,0,6631,6856,printed,178634,39
+2022,branch,Employee Services,Workforce Safety and Employee Health,net_position,-6596,0,-6596,-6821,printed,178634,39
+2022,branch,Employee Services,"Talent Acquisition, Service and Solutions",revenue,90,0,90,92,printed,178634,39
+2022,branch,Employee Services,"Talent Acquisition, Service and Solutions",expense,13670,0,13670,12294,printed,178634,39
+2022,branch,Employee Services,"Talent Acquisition, Service and Solutions",net_position,-13580,0,-13580,-12202,printed,178634,39
+2022,branch,Employee Services,"HR Strategic Services, Learning & Organization Development",revenue,57,0,57,57,printed,178634,39
+2022,branch,Employee Services,"HR Strategic Services, Learning & Organization Development",expense,4977,0,4977,4566,printed,178634,39
+2022,branch,Employee Services,"HR Strategic Services, Learning & Organization Development",net_position,-4920,0,-4920,-4509,printed,178634,39
+2022,branch,Employee Services,Employee Relations and Compensation,revenue,29,0,29,29,printed,178634,39
+2022,branch,Employee Services,Employee Relations and Compensation,expense,4546,0,4546,4733,printed,178634,39
+2022,branch,Employee Services,Employee Relations and Compensation,net_position,-4517,0,-4517,-4704,printed,178634,39
+2022,department,Employee Services,,revenue,211,0,211,213,printed,178634,39
+2022,department,Employee Services,,expense,29824,0,29824,28449,printed,178634,39
+2022,department,Employee Services,,net_position,-29613,0,-29613,-28236,printed,178634,39
+2022,branch,Financial and Corporate Services,Assessment and Taxation,revenue,0,0,0,0,printed,178634,40
+2022,branch,Financial and Corporate Services,Assessment and Taxation,expense,18040,0,18040,17208,printed,178634,40
+2022,branch,Financial and Corporate Services,Assessment and Taxation,net_position,-18040,0,-18040,-17208,printed,178634,40
+2022,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,revenue,646,0,646,775,printed,178634,40
+2022,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,expense,13089,1500,14589,13746,printed,178634,40
+2022,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,net_position,-12443,-1500,-13943,-12971,printed,178634,40
+2022,branch,Financial and Corporate Services,Enterprise Commons,revenue,0,0,0,0,printed,178634,40
+2022,branch,Financial and Corporate Services,Enterprise Commons,expense,14525,0,14525,15389,printed,178634,40
+2022,branch,Financial and Corporate Services,Enterprise Commons,net_position,-14525,0,-14525,-15389,printed,178634,40
+2022,branch,Financial and Corporate Services,Financial Services,revenue,2513,0,2513,1460,printed,178634,40
+2022,branch,Financial and Corporate Services,Financial Services,expense,20589,0,20589,19708,printed,178634,40
+2022,branch,Financial and Corporate Services,Financial Services,net_position,-18076,0,-18076,-18248,printed,178634,40
+2022,branch,Financial and Corporate Services,Open City and Technology,revenue,1249,0,1249,1409,printed,178634,40
+2022,branch,Financial and Corporate Services,Open City and Technology,expense,48493,1939,50432,48780,printed,178634,40
+2022,branch,Financial and Corporate Services,Open City and Technology,net_position,-47244,-1939,-49183,-47371,printed,178634,40
+2022,branch,Financial and Corporate Services,Real Estate,revenue,8597,0,8597,6976,printed,178634,40
+2022,branch,Financial and Corporate Services,Real Estate,expense,38431,0,38431,36255,printed,178634,40
+2022,branch,Financial and Corporate Services,Real Estate,net_position,-29834,0,-29834,-29279,printed,178634,40
+2022,branch,Financial and Corporate Services,Service Innovation and Performance,revenue,230,0,230,160,printed,178634,40
+2022,branch,Financial and Corporate Services,Service Innovation and Performance,expense,12974,0,12974,13723,printed,178634,40
+2022,branch,Financial and Corporate Services,Service Innovation and Performance,net_position,-12744,0,-12744,-13563,printed,178634,40
+2022,department,Financial and Corporate Services,,revenue,13235,0,13235,10780,printed,178634,40
+2022,department,Financial and Corporate Services,,expense,166141,3439,169580,164809,printed,178634,40
+2022,department,Financial and Corporate Services,,net_position,-152906,-3439,-156345,-154029,printed,178634,40
+2022,branch,Integrated Infrastructure Services,Building Great Neighbourhoods,revenue,0,0,0,0,printed,178634,41
+2022,branch,Integrated Infrastructure Services,Building Great Neighbourhoods,expense,2366,0,2366,2443,printed,178634,41
+2022,branch,Integrated Infrastructure Services,Building Great Neighbourhoods,net_position,-2366,0,-2366,-2443,printed,178634,41
+2022,branch,Integrated Infrastructure Services,Infrastructure Delivery,revenue,887,0,887,735,printed,178634,41
+2022,branch,Integrated Infrastructure Services,Infrastructure Delivery,expense,7718,0,7718,3990,printed,178634,41
+2022,branch,Integrated Infrastructure Services,Infrastructure Delivery,net_position,-6831,0,-6831,-3255,printed,178634,41
+2022,branch,Integrated Infrastructure Services,Infrastructure Planning and Design,revenue,3116,0,3116,84,printed,178634,41
+2022,branch,Integrated Infrastructure Services,Infrastructure Planning and Design,expense,11754,0,11754,12247,printed,178634,41
+2022,branch,Integrated Infrastructure Services,Infrastructure Planning and Design,net_position,-8638,0,-8638,-12163,printed,178634,41
+2022,branch,Integrated Infrastructure Services,LRT Expansion and Renewal,revenue,455,0,455,692,printed,178634,41
+2022,branch,Integrated Infrastructure Services,LRT Expansion and Renewal,expense,1110,0,1110,1251,printed,178634,41
+2022,branch,Integrated Infrastructure Services,LRT Expansion and Renewal,net_position,-655,0,-655,-559,printed,178634,41
+2022,branch,Integrated Infrastructure Services,Blatchford Redevelopment Office,revenue,0,0,0,0,printed,178634,41
+2022,branch,Integrated Infrastructure Services,Blatchford Redevelopment Office,expense,173,0,173,109,printed,178634,41
+2022,branch,Integrated Infrastructure Services,Blatchford Redevelopment Office,net_position,-173,0,-173,-109,printed,178634,41
+2022,department,Integrated Infrastructure Services,,revenue,4458,0,4458,1511,printed,178634,41
+2022,department,Integrated Infrastructure Services,,expense,23121,0,23121,20040,printed,178634,41
+2022,department,Integrated Infrastructure Services,,net_position,-18663,0,-18663,-18529,printed,178634,41
+2022,branch,Urban Planning and Economy,Planning and Environment Services,revenue,38662,0,38662,38193,printed,178634,41
+2022,branch,Urban Planning and Economy,Planning and Environment Services,expense,72195,0,72195,69140,printed,178634,41
+2022,branch,Urban Planning and Economy,Planning and Environment Services,net_position,-33533,0,-33533,-30947,printed,178634,41
+2022,branch,Urban Planning and Economy,Development Services,revenue,78179,0,78179,73919,printed,178634,41
+2022,branch,Urban Planning and Economy,Development Services,expense,79579,0,79579,66634,printed,178634,41
+2022,branch,Urban Planning and Economy,Development Services,net_transfer_to_reserve,3840,0,3840,12739,printed,178634,41
+2022,branch,Urban Planning and Economy,Development Services,net_position,-5240,0,-5240,-5454,printed,178634,41
+2022,branch,Urban Planning and Economy,Economic Investment Services,revenue,21638,0,21638,12641,printed,178634,41
+2022,branch,Urban Planning and Economy,Economic Investment Services,expense,33934,0,33934,22840,printed,178634,41
+2022,branch,Urban Planning and Economy,Economic Investment Services,net_position,-12296,0,-12296,-10199,printed,178634,41
+2022,department,Urban Planning and Economy,,revenue,138479,0,138479,124753,printed,178634,41
+2022,department,Urban Planning and Economy,,expense,189548,0,189548,171353,printed,178634,41
+2022,department,Urban Planning and Economy,,net_position,-51069,0,-51069,-46600,printed,178634,41
+2022,branch,Office of the City Manager,City Manager,revenue,0,0,0,0,printed,178634,42
+2022,branch,Office of the City Manager,City Manager,expense,5954,0,5954,4501,printed,178634,42
+2022,branch,Office of the City Manager,City Manager,net_position,-5954,0,-5954,-4501,printed,178634,42
+2022,branch,Office of the City Manager,Office of the City Clerk,revenue,733,0,733,800,printed,178634,42
+2022,branch,Office of the City Manager,Office of the City Clerk,expense,14159,0,14159,13750,printed,178634,42
+2022,branch,Office of the City Manager,Office of the City Clerk,net_position,-13426,0,-13426,-12950,printed,178634,42
+2022,branch,Office of the City Manager,Fire Rescue Services,revenue,1517,0,1517,2797,printed,178634,42
+2022,branch,Office of the City Manager,Fire Rescue Services,expense,224589,1000,225589,224597,printed,178634,42
+2022,branch,Office of the City Manager,Fire Rescue Services,net_position,-223072,-1000,-224072,-221800,printed,178634,42
+2022,branch,Office of the City Manager,Legal Services,revenue,437,0,437,442,printed,178634,42
+2022,branch,Office of the City Manager,Legal Services,expense,12080,0,12080,11831,printed,178634,42
+2022,branch,Office of the City Manager,Legal Services,net_position,-11643,0,-11643,-11389,printed,178634,42
+2022,department,Office of the City Manager,,revenue,2687,0,2687,4039,printed,178634,42
+2022,department,Office of the City Manager,,expense,257782,0,257782,254679,printed,178634,42
+2022,department,Office of the City Manager,,net_position,-255095,0,-255095,-250640,printed,178634,42
+2022,branch,Mayor and Councillor Offices,Mayor and Councillor Offices,revenue,0,0,0,0,printed,178634,42
+2022,branch,Mayor and Councillor Offices,Mayor and Councillor Offices,expense,7014,0,7014,6390,printed,178634,42
+2022,branch,Mayor and Councillor Offices,Mayor and Councillor Offices,net_position,-7014,0,-7014,-6390,printed,178634,42
+2022,department,Mayor and Councillor Offices,,revenue,0,0,0,0,printed,178634,42
+2022,department,Mayor and Councillor Offices,,expense,7014,0,7014,6390,printed,178634,42
+2022,department,Mayor and Councillor Offices,,net_position,-7014,0,-7014,-6390,printed,178634,42
+2022,branch,Office of the City Auditor,Office of the City Auditor,revenue,0,0,0,0,printed,178634,42
+2022,branch,Office of the City Auditor,Office of the City Auditor,expense,2855,0,2855,2765,printed,178634,42
+2022,branch,Office of the City Auditor,Office of the City Auditor,net_position,-2855,0,-2855,-2765,printed,178634,42
+2022,department,Office of the City Auditor,,revenue,0,0,0,0,printed,178634,42
+2022,department,Office of the City Auditor,,expense,2855,0,2855,2765,printed,178634,42
+2022,department,Office of the City Auditor,,net_position,-2855,0,-2855,-2765,printed,178634,42
+2022,branch,Boards and Authorities,Boards and Authorities,revenue,16371,0,16371,9509,printed,178634,42
+2022,branch,Boards and Authorities,Boards and Authorities,expense,129659,0,129659,122554,printed,178634,42
+2022,branch,Boards and Authorities,Boards and Authorities,net_position,-113288,0,-113288,-113045,printed,178634,42
+2022,department,Boards and Authorities,,revenue,16371,0,16371,9509,printed,178634,42
+2022,department,Boards and Authorities,,expense,129659,0,129659,122554,printed,178634,42
+2022,department,Boards and Authorities,,net_position,-113288,0,-113288,-113045,printed,178634,42
+2022,branch,Corporate Programs,Capital Project Financing,revenue,240834,0,240834,243976,printed,178634,43
+2022,branch,Corporate Programs,Capital Project Financing,expense,414666,0,414666,417296,printed,178634,43
+2022,branch,Corporate Programs,Capital Project Financing,net_position,-173832,0,-173832,-173320,printed,178634,43
+2022,branch,Corporate Programs,Corporate Expenses,revenue,2507,0,2507,2488,printed,178634,43
+2022,branch,Corporate Programs,Corporate Expenses,expense,126451,-27258,99193,43732,printed,178634,43
+2022,branch,Corporate Programs,Corporate Expenses,net_position,-123944,27258,-96686,-41244,printed,178634,43
+2022,branch,Corporate Programs,Corporate Revenues,revenue,508624,65399,574023,588939,printed,178634,43
+2022,branch,Corporate Programs,Corporate Revenues,expense,67061,0,67061,67059,printed,178634,43
+2022,branch,Corporate Programs,Corporate Revenues,net_position,441563,65399,506962,521880,printed,178634,43
+2022,branch,Corporate Programs,Taxation Expense,revenue,5300,-300,5000,5647,printed,178634,43
+2022,branch,Corporate Programs,Taxation Expense,expense,12300,0,12300,12235,printed,178634,43
+2022,branch,Corporate Programs,Taxation Expense,net_position,-7000,-300,-7300,-6588,printed,178634,43
+2022,branch,Corporate Programs,Taxation Revenues,revenue,1777026,0,1777026,1776243,printed,178634,43
+2022,branch,Corporate Programs,Taxation Revenues,expense,0,0,0,85,printed,178634,43
+2022,branch,Corporate Programs,Taxation Revenues,net_position,1777026,0,1777026,1776158,printed,178634,43
+2022,branch,Corporate Programs,Traffic Safety and Automated Enforcement,revenue,35630,0,35630,29860,printed,178634,43
+2022,branch,Corporate Programs,Traffic Safety and Automated Enforcement,net_transfer_to_reserve,35630,0,35630,29860,printed,178634,43
+2022,branch,Corporate Programs,Traffic Safety and Automated Enforcement,net_position,0,0,0,0,printed,178634,43
+2022,branch,Corporate Programs,Neighbourhood Renewal Program - Dedicated Tax-Levy Contribution,revenue,0,0,0,0,printed,178634,43
+2022,branch,Corporate Programs,Neighbourhood Renewal Program - Dedicated Tax-Levy Contribution,expense,166626,0,166626,166626,printed,178634,43
+2022,branch,Corporate Programs,Neighbourhood Renewal Program - Dedicated Tax-Levy Contribution,net_position,-166626,0,-166626,-166626,printed,178634,43
+2022,branch,Corporate Programs,Valley Line LRT - Dedicated Tax-Levy Contribution,revenue,0,0,0,0,printed,178634,43
+2022,branch,Corporate Programs,Valley Line LRT - Dedicated Tax-Levy Contribution,expense,57100,0,57100,57100,printed,178634,43
+2022,branch,Corporate Programs,Valley Line LRT - Dedicated Tax-Levy Contribution,net_position,-57100,0,-57100,-57100,printed,178634,43
+2022,department,Corporate Programs,,revenue,2569921,65099,2635020,2647153,printed,178634,43
+2022,department,Corporate Programs,,expense,879834,-27258,852576,793993,printed,178634,43
+2022,department,Corporate Programs,,net_position,1690087,92357,1782444,1853160,printed,178634,43
+2022,branch,Police Services,Police Services,revenue,98295,0,98295,96958,printed,178634,44
+2022,branch,Police Services,Police Services,expense,488627,0,488627,484083,printed,178634,44
+2022,branch,Police Services,Police Services,net_transfer_to_reserve,0,0,0,3207,printed,178634,44
+2022,branch,Police Services,Police Services,net_position,-390332,0,-390332,-390332,printed,178634,44
+2022,department,Police Services,,revenue,98295,0,98295,96958,printed,178634,44
+2022,department,Police Services,,expense,488627,0,488627,484083,printed,178634,44
+2022,department,Police Services,,net_transfer_to_reserve,0,0,0,3207,printed,178634,44
+2022,department,Police Services,,net_position,-390332,0,-390332,-390332,printed,178634,44
+2022,total,,,revenue,3249084,-12846,3236238,3188181,printed,178634,44
+2022,total,,,expense,3249084,-12846,3236238,3106670,printed,178634,44
+2022,total,,,net_position,0,0,0,81511,printed,178634,44
+2023,branch,Community Services,Community Recreation and Culture,revenue,65254,,,73185,printed,215334,53
+2023,branch,Community Services,Community Recreation and Culture,expense,146492,,,149533,printed,215334,53
+2023,branch,Community Services,Community Recreation and Culture,net_position,-81238,,,-76348,printed,215334,53
+2023,branch,Community Services,Community Standards and Neighbourhoods,revenue,9840,,,7767,printed,215334,53
+2023,branch,Community Services,Community Standards and Neighbourhoods,expense,58660,,,55060,printed,215334,53
+2023,branch,Community Services,Community Standards and Neighbourhoods,net_position,-48820,,,-47293,printed,215334,53
+2023,branch,Community Services,Social Development,revenue,86849,,,58131,printed,215334,53
+2023,branch,Community Services,Social Development,expense,149269,,,118157,printed,215334,53
+2023,branch,Community Services,Social Development,net_position,-62420,,,-60026,printed,215334,53
+2023,department,Community Services,,revenue,161943,,,139083,printed,215334,53
+2023,department,Community Services,,expense,354421,,,322750,printed,215334,53
+2023,department,Community Services,,net_position,-192478,,,-183667,printed,215334,53
+2023,branch,City Operations,Edmonton Transit,revenue,132512,,,115857,printed,215334,53
+2023,branch,City Operations,Edmonton Transit,expense,420712,,,416164,printed,215334,53
+2023,branch,City Operations,Edmonton Transit,net_position,-288200,,,-300307,printed,215334,53
+2023,branch,City Operations,Fleet and Facility Services,revenue,8663,,,8074,printed,215334,53
+2023,branch,City Operations,Fleet and Facility Services,expense,74279,,,77037,printed,215334,53
+2023,branch,City Operations,Fleet and Facility Services,net_position,-65616,,,-68963,printed,215334,53
+2023,branch,City Operations,Parks and Road Services,revenue,55438,,,42570,printed,215334,53
+2023,branch,City Operations,Parks and Road Services,expense,207835,,,216685,printed,215334,53
+2023,branch,City Operations,Parks and Road Services,net_position,-152397,,,-174115,printed,215334,53
+2023,branch,City Operations,Snow and Ice Control,revenue,2401,,,2362,printed,215334,53
+2023,branch,City Operations,Snow and Ice Control,expense,63574,,,54917,printed,215334,53
+2023,branch,City Operations,Snow and Ice Control,net_position,-61173,,,-52555,printed,215334,53
+2023,department,City Operations,,revenue,199014,,,168863,printed,215334,53
+2023,department,City Operations,,expense,766400,,,764803,printed,215334,53
+2023,department,City Operations,,net_position,-567386,,,-595940,printed,215334,53
+2023,branch,Financial and Corporate Services,Assessment and Taxation,revenue,320,,,249,printed,215334,54
+2023,branch,Financial and Corporate Services,Assessment and Taxation,expense,19870,,,17812,printed,215334,54
+2023,branch,Financial and Corporate Services,Assessment and Taxation,net_position,-19550,,,-17563,printed,215334,54
+2023,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,revenue,400,,,573,printed,215334,54
+2023,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,expense,13031,,,15622,printed,215334,54
+2023,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,net_position,-12631,,,-15049,printed,215334,54
+2023,branch,Financial and Corporate Services,Enterprise Commons,revenue,0,,,0,printed,215334,54
+2023,branch,Financial and Corporate Services,Enterprise Commons,expense,15474,,,16281,printed,215334,54
+2023,branch,Financial and Corporate Services,Enterprise Commons,net_position,-15474,,,-16281,printed,215334,54
+2023,branch,Financial and Corporate Services,Financial Services,revenue,722,,,820,printed,215334,54
+2023,branch,Financial and Corporate Services,Financial Services,expense,22198,,,20493,printed,215334,54
+2023,branch,Financial and Corporate Services,Financial Services,net_position,-21476,,,-19673,printed,215334,54
+2023,branch,Financial and Corporate Services,Open City and Technology,revenue,553,,,506,printed,215334,54
+2023,branch,Financial and Corporate Services,Open City and Technology,expense,47922,,,45476,printed,215334,54
+2023,branch,Financial and Corporate Services,Open City and Technology,net_position,-47369,,,-44970,printed,215334,54
+2023,branch,Financial and Corporate Services,Real Estate,revenue,6936,,,6993,printed,215334,54
+2023,branch,Financial and Corporate Services,Real Estate,expense,39181,,,37762,printed,215334,54
+2023,branch,Financial and Corporate Services,Real Estate,net_position,-32245,,,-30769,printed,215334,54
+2023,branch,Financial and Corporate Services,Service Innovation and Performance,revenue,1613,,,1474,printed,215334,54
+2023,branch,Financial and Corporate Services,Service Innovation and Performance,expense,28067,,,26080,printed,215334,54
+2023,branch,Financial and Corporate Services,Service Innovation and Performance,net_position,-26454,,,-24606,printed,215334,54
+2023,department,Financial and Corporate Services,,revenue,10544,,,10615,printed,215334,54
+2023,department,Financial and Corporate Services,,expense,185743,,,179526,printed,215334,54
+2023,department,Financial and Corporate Services,,net_position,-175199,,,-168911,printed,215334,54
+2023,branch,Integrated Infrastructure Services,Building Great Neighbourhoods,revenue,0,,,0,printed,215334,55
+2023,branch,Integrated Infrastructure Services,Building Great Neighbourhoods,expense,2337,,,2290,printed,215334,55
+2023,branch,Integrated Infrastructure Services,Building Great Neighbourhoods,net_position,-2337,,,-2290,printed,215334,55
+2023,branch,Integrated Infrastructure Services,Infrastructure Delivery,revenue,1237,,,578,printed,215334,55
+2023,branch,Integrated Infrastructure Services,Infrastructure Delivery,expense,5540,,,3661,printed,215334,55
+2023,branch,Integrated Infrastructure Services,Infrastructure Delivery,net_position,-4303,,,-3083,printed,215334,55
+2023,branch,Integrated Infrastructure Services,Infrastructure Planning and Design,revenue,2876,,,2021,printed,215334,55
+2023,branch,Integrated Infrastructure Services,Infrastructure Planning and Design,expense,16629,,,15244,printed,215334,55
+2023,branch,Integrated Infrastructure Services,Infrastructure Planning and Design,net_position,-13753,,,-13223,printed,215334,55
+2023,branch,Integrated Infrastructure Services,LRT Expansion and Renewal,revenue,455,,,453,printed,215334,55
+2023,branch,Integrated Infrastructure Services,LRT Expansion and Renewal,expense,1149,,,852,printed,215334,55
+2023,branch,Integrated Infrastructure Services,LRT Expansion and Renewal,net_position,-694,,,-399,printed,215334,55
+2023,branch,Integrated Infrastructure Services,Blatchford Redevelopment Office,revenue,0,,,0,printed,215334,55
+2023,branch,Integrated Infrastructure Services,Blatchford Redevelopment Office,expense,209,,,180,printed,215334,55
+2023,branch,Integrated Infrastructure Services,Blatchford Redevelopment Office,net_position,-209,,,-180,printed,215334,55
+2023,department,Integrated Infrastructure Services,,revenue,4568,,,3052,printed,215334,55
+2023,department,Integrated Infrastructure Services,,expense,25864,,,22227,printed,215334,55
+2023,department,Integrated Infrastructure Services,,net_position,-21296,,,-19175,printed,215334,55
+2023,branch,Urban Planning and Economy,Planning and Environment Services,revenue,34927,,,48958,printed,215334,55
+2023,branch,Urban Planning and Economy,Planning and Environment Services,expense,74141,,,85881,printed,215334,55
+2023,branch,Urban Planning and Economy,Planning and Environment Services,net_position,-39214,,,-36923,printed,215334,55
+2023,branch,Urban Planning and Economy,Development Services,revenue,78316,,,70430,printed,215334,55
+2023,branch,Urban Planning and Economy,Development Services,expense,87687,,,72900,printed,215334,55
+2023,branch,Urban Planning and Economy,Development Services,net_transfer_to_reserve,-1330,,,5671,printed,215334,55
+2023,branch,Urban Planning and Economy,Development Services,net_position,-8041,,,-8141,printed,215334,55
+2023,branch,Urban Planning and Economy,Economic Investment Services,revenue,24033,,,11998,printed,215334,55
+2023,branch,Urban Planning and Economy,Economic Investment Services,expense,41777,,,24183,printed,215334,55
+2023,branch,Urban Planning and Economy,Economic Investment Services,net_position,-17744,,,-12185,printed,215334,55
+2023,department,Urban Planning and Economy,,revenue,137276,,,131386,printed,215334,55
+2023,department,Urban Planning and Economy,,expense,202275,,,188635,printed,215334,55
+2023,department,Urban Planning and Economy,,net_position,-64999,,,-57249,printed,215334,55
+2023,branch,Office of the City Manager,City Manager,revenue,2578,,,774,printed,215334,56
+2023,branch,Office of the City Manager,City Manager,expense,11153,,,9131,printed,215334,56
+2023,branch,Office of the City Manager,City Manager,net_position,-8575,,,-8357,printed,215334,56
+2023,branch,Office of the City Manager,Chief Communications Office,revenue,1077,,,448,printed,215334,56
+2023,branch,Office of the City Manager,Chief Communications Office,expense,10325,,,8949,printed,215334,56
+2023,branch,Office of the City Manager,Chief Communications Office,net_position,-9248,,,-8501,printed,215334,56
+2023,branch,Office of the City Manager,Office of the City Clerk,revenue,886,,,621,printed,215334,56
+2023,branch,Office of the City Manager,Office of the City Clerk,expense,16295,,,15622,printed,215334,56
+2023,branch,Office of the City Manager,Office of the City Clerk,net_position,-15409,,,-15001,printed,215334,56
+2023,branch,Office of the City Manager,Labour Relations and Total Compensation,revenue,0,,,1,printed,215334,56
+2023,branch,Office of the City Manager,Labour Relations and Total Compensation,expense,8229,,,8805,printed,215334,56
+2023,branch,Office of the City Manager,Labour Relations and Total Compensation,net_position,-8229,,,-8804,printed,215334,56
+2023,branch,Office of the City Manager,Talent Management,revenue,0,,,0,printed,215334,56
+2023,branch,Office of the City Manager,Talent Management,expense,13087,,,12509,printed,215334,56
+2023,branch,Office of the City Manager,Talent Management,net_position,-13087,,,-12509,printed,215334,56
+2023,branch,Office of the City Manager,Workforce Safety and Employee Health,revenue,0,,,0,printed,215334,56
+2023,branch,Office of the City Manager,Workforce Safety and Employee Health,expense,9173,,,8753,printed,215334,56
+2023,branch,Office of the City Manager,Workforce Safety and Employee Health,net_position,-9173,,,-8753,printed,215334,56
+2023,branch,Office of the City Manager,Legal Services,revenue,0,,,0,printed,215334,56
+2023,branch,Office of the City Manager,Legal Services,expense,13833,,,13289,printed,215334,56
+2023,branch,Office of the City Manager,Legal Services,net_position,-13833,,,-13289,printed,215334,56
+2023,branch,Office of the City Manager,Fire Rescue Services,revenue,1980,,,18998,printed,215334,56
+2023,branch,Office of the City Manager,Fire Rescue Services,expense,223274,,,245994,printed,215334,56
+2023,branch,Office of the City Manager,Fire Rescue Services,net_position,-221294,,,-226996,printed,215334,56
+2023,department,Office of the City Manager,,revenue,6521,,,20842,printed,215334,56
+2023,department,Office of the City Manager,,expense,305369,,,323052,printed,215334,56
+2023,department,Office of the City Manager,,net_position,-298848,,,-302210,printed,215334,56
+2023,branch,Mayor and Councillor Offices,Mayor and Councillor Offices,revenue,0,,,0,printed,215334,57
+2023,branch,Mayor and Councillor Offices,Mayor and Councillor Offices,expense,7052,,,6592,printed,215334,57
+2023,branch,Mayor and Councillor Offices,Mayor and Councillor Offices,net_position,-7052,,,-6592,printed,215334,57
+2023,department,Mayor and Councillor Offices,,revenue,0,,,0,printed,215334,57
+2023,department,Mayor and Councillor Offices,,expense,7052,,,6592,printed,215334,57
+2023,department,Mayor and Councillor Offices,,net_position,-7052,,,-6592,printed,215334,57
+2023,branch,Office of the City Auditor,Office of the City Auditor,revenue,0,,,0,printed,215334,57
+2023,branch,Office of the City Auditor,Office of the City Auditor,expense,2978,,,2501,printed,215334,57
+2023,branch,Office of the City Auditor,Office of the City Auditor,net_position,-2978,,,-2501,printed,215334,57
+2023,department,Office of the City Auditor,,revenue,0,,,0,printed,215334,57
+2023,department,Office of the City Auditor,,expense,2978,,,2501,printed,215334,57
+2023,department,Office of the City Auditor,,net_position,-2978,,,-2501,printed,215334,57
+2023,branch,Boards and Authorities,Boards and Authorities,revenue,88163,,,88185,printed,215334,57
+2023,branch,Boards and Authorities,Boards and Authorities,expense,210102,,,210114,printed,215334,57
+2023,branch,Boards and Authorities,Boards and Authorities,net_position,-121939,,,-121929,printed,215334,57
+2023,department,Boards and Authorities,,revenue,88163,,,88185,printed,215334,57
+2023,department,Boards and Authorities,,expense,210102,,,210114,printed,215334,57
+2023,department,Boards and Authorities,,net_position,-121939,,,-121929,printed,215334,57
+2023,branch,Corporate Programs,Capital Project Financing,revenue,272968,,,244891,printed,215334,58
+2023,branch,Corporate Programs,Capital Project Financing,expense,465056,,,449218,printed,215334,58
+2023,branch,Corporate Programs,Capital Project Financing,net_position,-192088,,,-204327,printed,215334,58
+2023,branch,Corporate Programs,Corporate Expenditures,revenue,3185,,,1926,printed,215334,58
+2023,branch,Corporate Programs,Corporate Expenditures,expense,100095,,,118072,printed,215334,58
+2023,branch,Corporate Programs,Corporate Expenditures,net_position,-96910,,,-116146,printed,215334,58
+2023,branch,Corporate Programs,Corporate Revenues,revenue,502644,,,495154,printed,215334,58
+2023,branch,Corporate Programs,Corporate Revenues,expense,93,,,97,printed,215334,58
+2023,branch,Corporate Programs,Corporate Revenues,net_position,502551,,,495057,printed,215334,58
+2023,branch,Corporate Programs,Taxation Expenditures,revenue,5432,,,7194,printed,215334,58
+2023,branch,Corporate Programs,Taxation Expenditures,expense,13092,,,16250,printed,215334,58
+2023,branch,Corporate Programs,Taxation Expenditures,net_position,-7660,,,-9056,printed,215334,58
+2023,branch,Corporate Programs,Taxation Revenues,revenue,1900313,,,1898464,printed,215334,58
+2023,branch,Corporate Programs,Taxation Revenues,expense,0,,,0,printed,215334,58
+2023,branch,Corporate Programs,Taxation Revenues,net_position,1900313,,,1898464,printed,215334,58
+2023,branch,Corporate Programs,Traffic Safety and Automated Enforcement,revenue,23369,,,29259,printed,215334,58
+2023,branch,Corporate Programs,Traffic Safety and Automated Enforcement,net_transfer_to_reserve,23369,,,29259,printed,215334,58
+2023,branch,Corporate Programs,Traffic Safety and Automated Enforcement,net_position,0,,,0,printed,215334,58
+2023,branch,Corporate Programs,Neighbourhood Renewal Program - Dedicated Tax-Levy Contribution,revenue,0,,,0,printed,215334,58
+2023,branch,Corporate Programs,Neighbourhood Renewal Program - Dedicated Tax-Levy Contribution,expense,174386,,,174386,printed,215334,58
+2023,branch,Corporate Programs,Neighbourhood Renewal Program - Dedicated Tax-Levy Contribution,net_position,-174386,,,-174386,printed,215334,58
+2023,branch,Corporate Programs,Valley Line LRT - Dedicated Tax-Levy Contribution,revenue,0,,,0,printed,215334,58
+2023,branch,Corporate Programs,Valley Line LRT - Dedicated Tax-Levy Contribution,expense,57100,,,57100,printed,215334,58
+2023,branch,Corporate Programs,Valley Line LRT - Dedicated Tax-Levy Contribution,net_position,-57100,,,-57100,printed,215334,58
+2023,department,Corporate Programs,,revenue,2707911,,,2676888,printed,215334,58
+2023,department,Corporate Programs,,expense,833191,,,844382,printed,215334,58
+2023,department,Corporate Programs,,net_position,1874720,,,1832506,printed,215334,58
+2023,branch,Police Services,Police Services,revenue,78525,,,85345,printed,215334,59
+2023,branch,Police Services,Police Services,expense,501070,,,509304,printed,215334,59
+2023,branch,Police Services,Police Services,net_transfer_to_reserve,0,,,-1414,printed,215334,59
+2023,branch,Police Services,Police Services,net_position,-422545,,,-422545,printed,215334,59
+2023,department,Police Services,,revenue,78525,,,85345,printed,215334,59
+2023,department,Police Services,,expense,501070,,,509304,printed,215334,59
+2023,department,Police Services,,net_transfer_to_reserve,0,,,-1414,printed,215334,59
+2023,department,Police Services,,net_position,-422545,,,-422545,printed,215334,59
+2023,total,,,revenue,3394465,,,3324259,printed,215334,59
+2023,total,,,expense,3394465,,,3372472,printed,215334,59
+2023,total,,,net_position,0,,,-48213,printed,215334,59
+2024,branch,Community Services,Community Recreation and Culture,revenue,68953,,,78851,printed,252517,59
+2024,branch,Community Services,Community Recreation and Culture,expense,157848,,,164089,printed,252517,59
+2024,branch,Community Services,Community Recreation and Culture,net_position,-88895,,,-85238,printed,252517,59
+2024,branch,Community Services,Community Standards and Neighbourhoods,revenue,6877,,,7264,printed,252517,59
+2024,branch,Community Services,Community Standards and Neighbourhoods,expense,60172,,,61366,printed,252517,59
+2024,branch,Community Services,Community Standards and Neighbourhoods,net_position,-53295,,,-54102,printed,252517,59
+2024,branch,Community Services,Social Development,revenue,69461,,,60421,printed,252517,59
+2024,branch,Community Services,Social Development,expense,137073,,,125879,printed,252517,59
+2024,branch,Community Services,Social Development,net_position,-67612,,,-65458,printed,252517,59
+2024,department,Community Services,,revenue,145291,,,146536,printed,252517,59
+2024,department,Community Services,,expense,355093,,,351334,printed,252517,59
+2024,department,Community Services,,net_position,-209802,,,-204798,printed,252517,59
+2024,branch,City Operations,Edmonton Transit,revenue,151734,,,151905,printed,252517,59
+2024,branch,City Operations,Edmonton Transit,expense,447202,,,475906,printed,252517,59
+2024,branch,City Operations,Edmonton Transit,net_position,-295468,,,-324001,printed,252517,59
+2024,branch,City Operations,Fleet and Facility Services,revenue,7845,,,10167,printed,252517,59
+2024,branch,City Operations,Fleet and Facility Services,expense,71980,,,81076,printed,252517,59
+2024,branch,City Operations,Fleet and Facility Services,net_position,-64135,,,-70909,printed,252517,59
+2024,branch,City Operations,Parks and Road Services,revenue,64714,,,52906,printed,252517,59
+2024,branch,City Operations,Parks and Road Services,expense,227151,,,232944,printed,252517,59
+2024,branch,City Operations,Parks and Road Services,net_position,-162437,,,-180038,printed,252517,59
+2024,branch,City Operations,Snow and Ice Control,revenue,2143,,,2116,printed,252517,59
+2024,branch,City Operations,Snow and Ice Control,expense,67090,,,72086,printed,252517,59
+2024,branch,City Operations,Snow and Ice Control,net_position,-64947,,,-69970,printed,252517,59
+2024,department,City Operations,,revenue,226436,,,217094,printed,252517,59
+2024,department,City Operations,,expense,813423,,,862012,printed,252517,59
+2024,department,City Operations,,net_position,-586987,,,-644918,printed,252517,59
+2024,branch,Financial and Corporate Services,Assessment and Taxation,revenue,0,,,0,printed,252517,60
+2024,branch,Financial and Corporate Services,Assessment and Taxation,expense,21020,,,19917,printed,252517,60
+2024,branch,Financial and Corporate Services,Assessment and Taxation,net_position,-21020,,,-19917,printed,252517,60
+2024,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,revenue,400,,,690,printed,252517,60
+2024,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,expense,15492,,,14999,printed,252517,60
+2024,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,net_position,-15092,,,-14309,printed,252517,60
+2024,branch,Financial and Corporate Services,Enterprise Commons,revenue,0,,,0,printed,252517,60
+2024,branch,Financial and Corporate Services,Enterprise Commons,expense,3302,,,3343,printed,252517,60
+2024,branch,Financial and Corporate Services,Enterprise Commons,net_position,-3302,,,-3343,printed,252517,60
+2024,branch,Financial and Corporate Services,Financial Services,revenue,722,,,897,printed,252517,60
+2024,branch,Financial and Corporate Services,Financial Services,expense,22606,,,23493,printed,252517,60
+2024,branch,Financial and Corporate Services,Financial Services,net_position,-21884,,,-22596,printed,252517,60
+2024,branch,Financial and Corporate Services,Open City and Technology,revenue,553,,,466,printed,252517,60
+2024,branch,Financial and Corporate Services,Open City and Technology,expense,51183,,,51011,printed,252517,60
+2024,branch,Financial and Corporate Services,Open City and Technology,net_position,-50630,,,-50545,printed,252517,60
+2024,branch,Financial and Corporate Services,Real Estate,revenue,5907,,,5861,printed,252517,60
+2024,branch,Financial and Corporate Services,Real Estate,expense,36504,,,36472,printed,252517,60
+2024,branch,Financial and Corporate Services,Real Estate,net_position,-30597,,,-30611,printed,252517,60
+2024,branch,Financial and Corporate Services,Service Innovation and Performance,revenue,267,,,866,printed,252517,60
+2024,branch,Financial and Corporate Services,Service Innovation and Performance,expense,30293,,,27822,printed,252517,60
+2024,branch,Financial and Corporate Services,Service Innovation and Performance,net_position,-30026,,,-26956,printed,252517,60
+2024,department,Financial and Corporate Services,,revenue,7849,,,8780,printed,252517,60
+2024,department,Financial and Corporate Services,,expense,180400,,,177057,printed,252517,60
+2024,department,Financial and Corporate Services,,net_position,-172551,,,-168277,printed,252517,60
+2024,branch,Integrated Infrastructure Services,Building Great Neighbourhoods,revenue,0,,,0,printed,252517,61
+2024,branch,Integrated Infrastructure Services,Building Great Neighbourhoods,expense,2919,,,3144,printed,252517,61
+2024,branch,Integrated Infrastructure Services,Building Great Neighbourhoods,net_position,-2919,,,-3144,printed,252517,61
+2024,branch,Integrated Infrastructure Services,Infrastructure Delivery,revenue,387,,,379,printed,252517,61
+2024,branch,Integrated Infrastructure Services,Infrastructure Delivery,expense,5385,,,4285,printed,252517,61
+2024,branch,Integrated Infrastructure Services,Infrastructure Delivery,net_position,-4998,,,-3906,printed,252517,61
+2024,branch,Integrated Infrastructure Services,Infrastructure Planning and Design,revenue,3402,,,2961,printed,252517,61
+2024,branch,Integrated Infrastructure Services,Infrastructure Planning and Design,expense,19652,,,21306,printed,252517,61
+2024,branch,Integrated Infrastructure Services,Infrastructure Planning and Design,net_position,-16250,,,-18345,printed,252517,61
+2024,branch,Integrated Infrastructure Services,LRT Expansion and Renewal,revenue,455,,,378,printed,252517,61
+2024,branch,Integrated Infrastructure Services,LRT Expansion and Renewal,expense,1365,,,754,printed,252517,61
+2024,branch,Integrated Infrastructure Services,LRT Expansion and Renewal,net_position,-910,,,-376,printed,252517,61
+2024,branch,Integrated Infrastructure Services,Blatchford Redevelopment Office,revenue,0,,,26,printed,252517,61
+2024,branch,Integrated Infrastructure Services,Blatchford Redevelopment Office,expense,253,,,252,printed,252517,61
+2024,branch,Integrated Infrastructure Services,Blatchford Redevelopment Office,net_position,-253,,,-226,printed,252517,61
+2024,department,Integrated Infrastructure Services,,revenue,4244,,,3744,printed,252517,61
+2024,department,Integrated Infrastructure Services,,expense,29574,,,29741,printed,252517,61
+2024,department,Integrated Infrastructure Services,,net_position,-25330,,,-25997,printed,252517,61
+2024,branch,Urban Planning and Economy,Planning and Environment Services,revenue,37543,,,29947,printed,252517,61
+2024,branch,Urban Planning and Economy,Planning and Environment Services,expense,79702,,,63108,printed,252517,61
+2024,branch,Urban Planning and Economy,Planning and Environment Services,net_position,-42159,,,-33161,printed,252517,61
+2024,branch,Urban Planning and Economy,Development Services,revenue,80150,,,81244,printed,252517,61
+2024,branch,Urban Planning and Economy,Development Services,expense,89374,,,77512,printed,252517,61
+2024,branch,Urban Planning and Economy,Development Services,net_transfer_to_reserve,227,,,12110,printed,252517,61
+2024,branch,Urban Planning and Economy,Development Services,net_position,-9451,,,-8378,printed,252517,61
+2024,branch,Urban Planning and Economy,Economic Investment Services,revenue,16443,,,8764,printed,252517,61
+2024,branch,Urban Planning and Economy,Economic Investment Services,expense,33537,,,20856,printed,252517,61
+2024,branch,Urban Planning and Economy,Economic Investment Services,net_position,-17094,,,-12092,printed,252517,61
+2024,department,Urban Planning and Economy,,revenue,134136,,,119955,printed,252517,61
+2024,department,Urban Planning and Economy,,expense,202840,,,173586,printed,252517,61
+2024,department,Urban Planning and Economy,,net_position,-68704,,,-53631,printed,252517,61
+2024,branch,Office of the City Manager,City Manager,revenue,3998,,,148,printed,252517,62
+2024,branch,Office of the City Manager,City Manager,expense,16279,,,11536,printed,252517,62
+2024,branch,Office of the City Manager,City Manager,net_position,-12281,,,-11388,printed,252517,62
+2024,branch,Office of the City Manager,Chief Communications Office,revenue,447,,,113,printed,252517,62
+2024,branch,Office of the City Manager,Chief Communications Office,expense,9714,,,8087,printed,252517,62
+2024,branch,Office of the City Manager,Chief Communications Office,net_position,-9267,,,-7974,printed,252517,62
+2024,branch,Office of the City Manager,Office of the City Clerk,revenue,1974,,,1598,printed,252517,62
+2024,branch,Office of the City Manager,Office of the City Clerk,expense,19457,,,18531,printed,252517,62
+2024,branch,Office of the City Manager,Office of the City Clerk,net_position,-17483,,,-16933,printed,252517,62
+2024,branch,Office of the City Manager,Labour Relations and Total Compensation,revenue,0,,,0,printed,252517,62
+2024,branch,Office of the City Manager,Labour Relations and Total Compensation,expense,9549,,,10017,printed,252517,62
+2024,branch,Office of the City Manager,Labour Relations and Total Compensation,net_position,-9549,,,-10017,printed,252517,62
+2024,branch,Office of the City Manager,Talent Management,revenue,0,,,53,printed,252517,62
+2024,branch,Office of the City Manager,Talent Management,expense,13033,,,12372,printed,252517,62
+2024,branch,Office of the City Manager,Talent Management,net_position,-13033,,,-12319,printed,252517,62
+2024,branch,Office of the City Manager,Workforce Safety and Employee Health,revenue,0,,,24,printed,252517,62
+2024,branch,Office of the City Manager,Workforce Safety and Employee Health,expense,9491,,,9976,printed,252517,62
+2024,branch,Office of the City Manager,Workforce Safety and Employee Health,net_position,-9491,,,-9952,printed,252517,62
+2024,branch,Office of the City Manager,Legal Services,revenue,0,,,0,printed,252517,62
+2024,branch,Office of the City Manager,Legal Services,expense,14651,,,14198,printed,252517,62
+2024,branch,Office of the City Manager,Legal Services,net_position,-14651,,,-14198,printed,252517,62
+2024,branch,Office of the City Manager,Fire Rescue Services,revenue,1517,,,15739,printed,252517,62
+2024,branch,Office of the City Manager,Fire Rescue Services,expense,222394,,,243121,printed,252517,62
+2024,branch,Office of the City Manager,Fire Rescue Services,net_position,-220877,,,-227382,printed,252517,62
+2024,department,Office of the City Manager,,revenue,7936,,,17675,printed,252517,62
+2024,department,Office of the City Manager,,expense,314568,,,327838,printed,252517,62
+2024,department,Office of the City Manager,,net_position,-306632,,,-310163,printed,252517,62
+2024,branch,Mayor and Councillor Offices,Mayor and Councillor Offices,revenue,0,,,0,printed,252517,63
+2024,branch,Mayor and Councillor Offices,Mayor and Councillor Offices,expense,7367,,,6856,printed,252517,63
+2024,branch,Mayor and Councillor Offices,Mayor and Councillor Offices,net_position,-7367,,,-6856,printed,252517,63
+2024,department,Mayor and Councillor Offices,,revenue,0,,,0,printed,252517,63
+2024,department,Mayor and Councillor Offices,,expense,7367,,,6856,printed,252517,63
+2024,department,Mayor and Councillor Offices,,net_position,-7367,,,-6856,printed,252517,63
+2024,branch,Office of the City Auditor,Office of the City Auditor,revenue,0,,,0,printed,252517,63
+2024,branch,Office of the City Auditor,Office of the City Auditor,expense,3070,,,2513,printed,252517,63
+2024,branch,Office of the City Auditor,Office of the City Auditor,net_position,-3070,,,-2513,printed,252517,63
+2024,department,Office of the City Auditor,,revenue,0,,,0,printed,252517,63
+2024,department,Office of the City Auditor,,expense,3070,,,2513,printed,252517,63
+2024,department,Office of the City Auditor,,net_position,-3070,,,-2513,printed,252517,63
+2024,branch,Boards and Authorities,Boards and Authorities,revenue,9811,,,8656,printed,252517,63
+2024,branch,Boards and Authorities,Boards and Authorities,expense,135711,,,135112,printed,252517,63
+2024,branch,Boards and Authorities,Boards and Authorities,net_position,-125900,,,-126456,printed,252517,63
+2024,department,Boards and Authorities,,revenue,9811,,,8656,printed,252517,63
+2024,department,Boards and Authorities,,expense,135711,,,135112,printed,252517,63
+2024,department,Boards and Authorities,,net_position,-125900,,,-126456,printed,252517,63
+2024,branch,Corporate Programs,Capital Project Financing,revenue,274310,,,281060,printed,252517,64
+2024,branch,Corporate Programs,Capital Project Financing,expense,500864,,,509133,printed,252517,64
+2024,branch,Corporate Programs,Capital Project Financing,net_position,-226554,,,-228073,printed,252517,64
+2024,branch,Corporate Programs,Corporate Expenditures,revenue,6103,,,3773,printed,252517,64
+2024,branch,Corporate Programs,Corporate Expenditures,expense,153157,,,109375,printed,252517,64
+2024,branch,Corporate Programs,Corporate Expenditures,net_position,-147054,,,-105602,printed,252517,64
+2024,branch,Corporate Programs,Corporate Revenues,revenue,497963,,,496725,printed,252517,64
+2024,branch,Corporate Programs,Corporate Revenues,expense,95,,,771,printed,252517,64
+2024,branch,Corporate Programs,Corporate Revenues,net_position,497868,,,495954,printed,252517,64
+2024,branch,Corporate Programs,Taxation Expenditures,revenue,5510,,,9078,printed,252517,64
+2024,branch,Corporate Programs,Taxation Expenditures,expense,16039,,,26549,printed,252517,64
+2024,branch,Corporate Programs,Taxation Expenditures,net_position,-10529,,,-17471,printed,252517,64
+2024,branch,Corporate Programs,Taxation Revenues,revenue,2107295,,,2112864,printed,252517,64
+2024,branch,Corporate Programs,Taxation Revenues,expense,0,,,55,printed,252517,64
+2024,branch,Corporate Programs,Taxation Revenues,net_position,2107295,,,2112809,printed,252517,64
+2024,branch,Corporate Programs,Traffic Safety and Automated Enforcement,revenue,20838,,,24691,printed,252517,64
+2024,branch,Corporate Programs,Traffic Safety and Automated Enforcement,net_transfer_to_reserve,20838,,,24691,printed,252517,64
+2024,branch,Corporate Programs,Traffic Safety and Automated Enforcement,net_position,0,,,0,printed,252517,64
+2024,branch,Corporate Programs,Neighbourhood Renewal Program - Dedicated Tax-Levy Contribution,revenue,0,,,0,printed,252517,64
+2024,branch,Corporate Programs,Neighbourhood Renewal Program - Dedicated Tax-Levy Contribution,expense,174386,,,174386,printed,252517,64
+2024,branch,Corporate Programs,Neighbourhood Renewal Program - Dedicated Tax-Levy Contribution,net_position,-174386,,,-174386,printed,252517,64
+2024,branch,Corporate Programs,Valley Line LRT - Dedicated Tax-Levy Contribution,revenue,0,,,0,printed,252517,64
+2024,branch,Corporate Programs,Valley Line LRT - Dedicated Tax-Levy Contribution,expense,57100,,,57100,printed,252517,64
+2024,branch,Corporate Programs,Valley Line LRT - Dedicated Tax-Levy Contribution,net_position,-57100,,,-57100,printed,252517,64
+2024,department,Corporate Programs,,revenue,2912019,,,2928191,printed,252517,64
+2024,department,Corporate Programs,,expense,922479,,,902060,printed,252517,64
+2024,department,Corporate Programs,,net_position,1989540,,,2026131,printed,252517,64
+2024,branch,Police Services,Police Services,revenue,92978,,,97823,printed,252517,65
+2024,branch,Police Services,Police Services,expense,560053,,,563872,printed,252517,65
+2024,branch,Police Services,Police Services,net_transfer_to_reserve,0,,,1026,printed,252517,65
+2024,branch,Police Services,Police Services,net_position,-467075,,,-467075,printed,252517,65
+2024,department,Police Services,,revenue,92978,,,97823,printed,252517,65
+2024,department,Police Services,,expense,560053,,,563872,printed,252517,65
+2024,department,Police Services,,net_transfer_to_reserve,0,,,1026,printed,252517,65
+2024,department,Police Services,,net_position,-467075,,,-467075,printed,252517,65
+2024,total,,,revenue,3540700,,,3548454,printed,252517,65
+2024,total,,,expense,3524578,,,3533007,printed,252517,65
+2024,total,,,net_position,16122,,,15447,printed,252517,65
+2025,branch,Community Services,Community Recreation and Culture,revenue,80137,,,87240,printed,291514,55
+2025,branch,Community Services,Community Recreation and Culture,expense,176609,,,184371,printed,291514,55
+2025,branch,Community Services,Community Recreation and Culture,net_position,-96472,,,-97131,printed,291514,55
+2025,branch,Community Services,Community Standards,revenue,6704,,,6451,printed,291514,55
+2025,branch,Community Services,Community Standards,expense,56186,,,57400,printed,291514,55
+2025,branch,Community Services,Community Standards,net_position,-49482,,,-50949,printed,291514,55
+2025,branch,Community Services,Fire Rescue Services,revenue,3263,,,5442,printed,291514,55
+2025,branch,Community Services,Fire Rescue Services,expense,266566,,,276028,printed,291514,55
+2025,branch,Community Services,Fire Rescue Services,net_position,-263303,,,-270586,printed,291514,55
+2025,branch,Community Services,Social Development,revenue,66770,,,65123,printed,291514,55
+2025,branch,Community Services,Social Development,expense,139369,,,135048,printed,291514,55
+2025,branch,Community Services,Social Development,net_position,-72599,,,-69925,printed,291514,55
+2025,department,Community Services,,revenue,156874,,,164256,printed,291514,55
+2025,department,Community Services,,expense,638730,,,652847,printed,291514,55
+2025,department,Community Services,,net_position,-481856,,,-488591,printed,291514,55
+2025,branch,City Operations,Edmonton Transit Service,revenue,156287,,,156819,printed,291514,55
+2025,branch,City Operations,Edmonton Transit Service,expense,482556,,,489859,printed,291514,55
+2025,branch,City Operations,Edmonton Transit Service,net_position,-326269,,,-333040,printed,291514,55
+2025,branch,City Operations,Fleet and Facility Services,revenue,10663,,,9663,printed,291514,55
+2025,branch,City Operations,Fleet and Facility Services,expense,93273,,,92623,printed,291514,55
+2025,branch,City Operations,Fleet and Facility Services,net_position,-82610,,,-82960,printed,291514,55
+2025,branch,City Operations,Parks and Road Services,revenue,55993,,,46320,printed,291514,55
+2025,branch,City Operations,Parks and Road Services,expense,259510,,,267217,printed,291514,55
+2025,branch,City Operations,Parks and Road Services,net_position,-203517,,,-220897,printed,291514,55
+2025,branch,City Operations,Snow and Ice Control,revenue,967,,,935,printed,291514,55
+2025,branch,City Operations,Snow and Ice Control,expense,67554,,,76648,printed,291514,55
+2025,branch,City Operations,Snow and Ice Control,net_position,-66587,,,-75713,printed,291514,55
+2025,department,City Operations,,revenue,223910,,,213737,printed,291514,55
+2025,department,City Operations,,expense,902893,,,926347,printed,291514,55
+2025,department,City Operations,,net_position,-678983,,,-712610,printed,291514,55
+2025,branch,Financial and Corporate Services,Assessment and Taxation,revenue,0,,,0,printed,291514,56
+2025,branch,Financial and Corporate Services,Assessment and Taxation,expense,21631,,,20710,printed,291514,56
+2025,branch,Financial and Corporate Services,Assessment and Taxation,net_position,-21631,,,-20710,printed,291514,56
+2025,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,revenue,715,,,880,printed,291514,56
+2025,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,expense,16564,,,16057,printed,291514,56
+2025,branch,Financial and Corporate Services,Corporate Procurement and Supply Services,net_position,-15849,,,-15177,printed,291514,56
+2025,branch,Financial and Corporate Services,Enterprise Commons,revenue,0,,,0,printed,291514,56
+2025,branch,Financial and Corporate Services,Enterprise Commons,expense,19379,,,19516,printed,291514,56
+2025,branch,Financial and Corporate Services,Enterprise Commons,net_position,-19379,,,-19516,printed,291514,56
+2025,branch,Financial and Corporate Services,Financial Services,revenue,722,,,959,printed,291514,56
+2025,branch,Financial and Corporate Services,Financial Services,expense,23928,,,24375,printed,291514,56
+2025,branch,Financial and Corporate Services,Financial Services,net_position,-23206,,,-23416,printed,291514,56
+2025,branch,Financial and Corporate Services,Open City and Technology,revenue,553,,,494,printed,291514,56
+2025,branch,Financial and Corporate Services,Open City and Technology,expense,54958,,,58305,printed,291514,56
+2025,branch,Financial and Corporate Services,Open City and Technology,net_position,-54405,,,-57811,printed,291514,56
+2025,branch,Financial and Corporate Services,Real Estate,revenue,5889,,,5774,printed,291514,56
+2025,branch,Financial and Corporate Services,Real Estate,expense,38093,,,38308,printed,291514,56
+2025,branch,Financial and Corporate Services,Real Estate,net_position,-32204,,,-32534,printed,291514,56
+2025,branch,Financial and Corporate Services,Service Innovation and Performance,revenue,77,,,360,printed,291514,56
+2025,branch,Financial and Corporate Services,Service Innovation and Performance,expense,31361,,,29113,printed,291514,56
+2025,branch,Financial and Corporate Services,Service Innovation and Performance,net_position,-31284,,,-28753,printed,291514,56
+2025,department,Financial and Corporate Services,,revenue,7956,,,8467,printed,291514,56
+2025,department,Financial and Corporate Services,,expense,205914,,,206384,printed,291514,56
+2025,department,Financial and Corporate Services,,net_position,-197958,,,-197917,printed,291514,56
+2025,branch,Integrated Infrastructure Services,Building Great Neighbourhoods,revenue,0,,,0,printed,291514,57
+2025,branch,Integrated Infrastructure Services,Building Great Neighbourhoods,expense,2100,,,1868,printed,291514,57
+2025,branch,Integrated Infrastructure Services,Building Great Neighbourhoods,net_position,-2100,,,-1868,printed,291514,57
+2025,branch,Integrated Infrastructure Services,Infrastructure Delivery,revenue,387,,,508,printed,291514,57
+2025,branch,Integrated Infrastructure Services,Infrastructure Delivery,expense,8100,,,6971,printed,291514,57
+2025,branch,Integrated Infrastructure Services,Infrastructure Delivery,net_position,-7713,,,-6463,printed,291514,57
+2025,branch,Integrated Infrastructure Services,Infrastructure Planning and Design,revenue,2078,,,2054,printed,291514,57
+2025,branch,Integrated Infrastructure Services,Infrastructure Planning and Design,expense,20734,,,21535,printed,291514,57
+2025,branch,Integrated Infrastructure Services,Infrastructure Planning and Design,net_position,-18656,,,-19481,printed,291514,57
+2025,branch,Integrated Infrastructure Services,LRT Expansion and Renewal,revenue,1455,,,1409,printed,291514,57
+2025,branch,Integrated Infrastructure Services,LRT Expansion and Renewal,expense,2186,,,1661,printed,291514,57
+2025,branch,Integrated Infrastructure Services,LRT Expansion and Renewal,net_position,-731,,,-252,printed,291514,57
+2025,branch,Integrated Infrastructure Services,Blatchford Redevelopment Office,revenue,0,,,0,printed,291514,57
+2025,branch,Integrated Infrastructure Services,Blatchford Redevelopment Office,expense,221,,,443,printed,291514,57
+2025,branch,Integrated Infrastructure Services,Blatchford Redevelopment Office,net_position,-221,,,-443,printed,291514,57
+2025,department,Integrated Infrastructure Services,,revenue,3920,,,3971,printed,291514,57
+2025,department,Integrated Infrastructure Services,,expense,33341,,,32478,printed,291514,57
+2025,department,Integrated Infrastructure Services,,net_position,-29421,,,-28507,printed,291514,57
+2025,branch,Urban Planning and Economy,Planning and Environment Services,revenue,25192,,,19300,printed,291514,57
+2025,branch,Urban Planning and Economy,Planning and Environment Services,expense,64516,,,54482,printed,291514,57
+2025,branch,Urban Planning and Economy,Planning and Environment Services,net_position,-39324,,,-35182,printed,291514,57
+2025,branch,Urban Planning and Economy,Development Services,revenue,93566,,,90800,printed,291514,57
+2025,branch,Urban Planning and Economy,Development Services,expense,101236,,,82963,printed,291514,57
+2025,branch,Urban Planning and Economy,Development Services,net_transfer_to_reserve,-235,,,14528,printed,291514,57
+2025,branch,Urban Planning and Economy,Development Services,net_position,-7435,,,-6691,printed,291514,57
+2025,branch,Urban Planning and Economy,Economic Investment Services,revenue,12203,,,4883,printed,291514,57
+2025,branch,Urban Planning and Economy,Economic Investment Services,expense,30383,,,16068,printed,291514,57
+2025,branch,Urban Planning and Economy,Economic Investment Services,net_position,-18180,,,-11185,printed,291514,57
+2025,department,Urban Planning and Economy,,revenue,130961,,,114983,printed,291514,57
+2025,department,Urban Planning and Economy,,expense,195900,,,168041,printed,291514,57
+2025,department,Urban Planning and Economy,,net_position,-64939,,,-53058,printed,291514,57
+2025,branch,Office of the City Manager,City Manager,revenue,3975,,,170,printed,291514,58
+2025,branch,Office of the City Manager,City Manager,expense,14082,,,8897,printed,291514,58
+2025,branch,Office of the City Manager,City Manager,net_position,-10107,,,-8727,printed,291514,58
+2025,branch,Office of the City Manager,Office of the Chief Communications Officer,revenue,327,,,0,printed,291514,58
+2025,branch,Office of the City Manager,Office of the Chief Communications Officer,expense,9562,,,9224,printed,291514,58
+2025,branch,Office of the City Manager,Office of the Chief Communications Officer,net_position,-9235,,,-9224,printed,291514,58
+2025,branch,Office of the City Manager,Office of the City Clerk,revenue,6983,,,4789,printed,291514,58
+2025,branch,Office of the City Manager,Office of the City Clerk,expense,28976,,,26766,printed,291514,58
+2025,branch,Office of the City Manager,Office of the City Clerk,net_position,-21993,,,-21977,printed,291514,58
+2025,branch,Office of the City Manager,Corporate HR Programs & Services,revenue,0,,,1,printed,291514,58
+2025,branch,Office of the City Manager,Corporate HR Programs & Services,expense,15447,,,15279,printed,291514,58
+2025,branch,Office of the City Manager,Corporate HR Programs & Services,net_position,-15447,,,-15278,printed,291514,58
+2025,branch,Office of the City Manager,HR Client Services,revenue,0,,,0,printed,291514,58
+2025,branch,Office of the City Manager,HR Client Services,expense,11762,,,11773,printed,291514,58
+2025,branch,Office of the City Manager,HR Client Services,net_position,-11762,,,-11773,printed,291514,58
+2025,branch,Office of the City Manager,Workforce Safety and Employee Health,revenue,0,,,0,printed,291514,58
+2025,branch,Office of the City Manager,Workforce Safety and Employee Health,expense,5867,,,6653,printed,291514,58
+2025,branch,Office of the City Manager,Workforce Safety and Employee Health,net_position,-5867,,,-6653,printed,291514,58
+2025,branch,Office of the City Manager,Legal Services,revenue,0,,,0,printed,291514,58
+2025,branch,Office of the City Manager,Legal Services,expense,15454,,,15924,printed,291514,58
+2025,branch,Office of the City Manager,Legal Services,net_position,-15454,,,-15924,printed,291514,58
+2025,department,Office of the City Manager,,revenue,11285,,,4960,printed,291514,58
+2025,department,Office of the City Manager,,expense,101150,,,94516,printed,291514,58
+2025,department,Office of the City Manager,,net_position,-89865,,,-89556,printed,291514,58
+2025,branch,Mayor and Councillor Offices,Mayor and Councillor Offices,revenue,0,,,0,printed,291514,59
+2025,branch,Mayor and Councillor Offices,Mayor and Councillor Offices,expense,7914,,,7650,printed,291514,59
+2025,branch,Mayor and Councillor Offices,Mayor and Councillor Offices,net_position,-7914,,,-7650,printed,291514,59
+2025,department,Mayor and Councillor Offices,,revenue,0,,,0,printed,291514,59
+2025,department,Mayor and Councillor Offices,,expense,7914,,,7650,printed,291514,59
+2025,department,Mayor and Councillor Offices,,net_position,-7914,,,-7650,printed,291514,59
+2025,branch,Office of the City Auditor,Office of the City Auditor,revenue,0,,,0,printed,291514,59
+2025,branch,Office of the City Auditor,Office of the City Auditor,expense,3159,,,2916,printed,291514,59
+2025,branch,Office of the City Auditor,Office of the City Auditor,net_position,-3159,,,-2916,printed,291514,59
+2025,department,Office of the City Auditor,,revenue,0,,,0,printed,291514,59
+2025,department,Office of the City Auditor,,expense,3159,,,2916,printed,291514,59
+2025,department,Office of the City Auditor,,net_position,-3159,,,-2916,printed,291514,59
+2025,branch,Boards and Authorities,Boards and Authorities,revenue,86356,,,85330,printed,291514,59
+2025,branch,Boards and Authorities,Boards and Authorities,expense,217820,,,216682,printed,291514,59
+2025,branch,Boards and Authorities,Boards and Authorities,net_position,-131464,,,-131352,printed,291514,59
+2025,department,Boards and Authorities,,revenue,86356,,,85330,printed,291514,59
+2025,department,Boards and Authorities,,expense,217820,,,216682,printed,291514,59
+2025,department,Boards and Authorities,,net_position,-131464,,,-131352,printed,291514,59
+2025,branch,Corporate Programs,Capital Project Financing,revenue,273599,,,298373,printed,291514,60
+2025,branch,Corporate Programs,Capital Project Financing,expense,558529,,,584187,printed,291514,60
+2025,branch,Corporate Programs,Capital Project Financing,net_position,-284930,,,-285814,printed,291514,60
+2025,branch,Corporate Programs,Corporate Expenditures,revenue,8360,,,6311,printed,291514,60
+2025,branch,Corporate Programs,Corporate Expenditures,expense,106400,,,78308,printed,291514,60
+2025,branch,Corporate Programs,Corporate Expenditures,net_position,-98040,,,-71997,printed,291514,60
+2025,branch,Corporate Programs,Corporate Revenues,revenue,525895,,,545071,printed,291514,60
+2025,branch,Corporate Programs,Corporate Revenues,expense,97,,,97,printed,291514,60
+2025,branch,Corporate Programs,Corporate Revenues,net_position,525798,,,544974,printed,291514,60
+2025,branch,Corporate Programs,Taxation Expenditures,revenue,5593,,,10096,printed,291514,60
+2025,branch,Corporate Programs,Taxation Expenditures,expense,18739,,,14652,printed,291514,60
+2025,branch,Corporate Programs,Taxation Expenditures,net_position,-13146,,,-4556,printed,291514,60
+2025,branch,Corporate Programs,Taxation Revenues,revenue,2288426,,,2293261,printed,291514,60
+2025,branch,Corporate Programs,Taxation Revenues,expense,0,,,110,printed,291514,60
+2025,branch,Corporate Programs,Taxation Revenues,net_position,2288426,,,2293151,printed,291514,60
+2025,branch,Corporate Programs,Traffic Safety and Automated Enforcement,revenue,5898,,,8218,printed,291514,60
+2025,branch,Corporate Programs,Traffic Safety and Automated Enforcement,net_transfer_to_reserve,5898,,,8218,printed,291514,60
+2025,branch,Corporate Programs,Traffic Safety and Automated Enforcement,net_position,0,,,0,printed,291514,60
+2025,branch,Corporate Programs,Neighbourhood Renewal Program - Dedicated Tax-Levy Contribution,revenue,0,,,0,printed,291514,60
+2025,branch,Corporate Programs,Neighbourhood Renewal Program - Dedicated Tax-Levy Contribution,expense,174386,,,174386,printed,291514,60
+2025,branch,Corporate Programs,Neighbourhood Renewal Program - Dedicated Tax-Levy Contribution,net_position,-174386,,,-174386,printed,291514,60
+2025,branch,Corporate Programs,Valley Line LRT - Dedicated Tax-Levy Contribution,revenue,0,,,0,printed,291514,60
+2025,branch,Corporate Programs,Valley Line LRT - Dedicated Tax-Levy Contribution,expense,57100,,,57100,printed,291514,60
+2025,branch,Corporate Programs,Valley Line LRT - Dedicated Tax-Levy Contribution,net_position,-57100,,,-57100,printed,291514,60
+2025,department,Corporate Programs,,revenue,3107771,,,3161330,printed,291514,60
+2025,department,Corporate Programs,,expense,921149,,,917058,printed,291514,60
+2025,department,Corporate Programs,,net_position,2186622,,,2244272,printed,291514,60
+2025,branch,Police Services,Police Services,revenue,97235,,,102859,printed,291514,61
+2025,branch,Police Services,Police Services,expense,598298,,,608717,printed,291514,61
+2025,branch,Police Services,Police Services,net_transfer_to_reserve,0,,,-4795,printed,291514,61
+2025,branch,Police Services,Police Services,net_position,-501063,,,-501063,printed,291514,61
+2025,department,Police Services,,revenue,97235,,,102859,printed,291514,61
+2025,department,Police Services,,expense,598298,,,608717,printed,291514,61
+2025,department,Police Services,,net_transfer_to_reserve,0,,,-4795,printed,291514,61
+2025,department,Police Services,,net_position,-501063,,,-501063,printed,291514,61
+2025,total,,,revenue,3826268,,,3859893,printed,291514,61
+2025,total,,,expense,3826268,,,3828841,printed,291514,61
+2025,total,,,net_position,0,,,31052,printed,291514,61
